@@ -1,0 +1,14 @@
+#!/bin/sh
+# Run a Theory Pedagogy Assistant script with the dedicated local runtime.
+# Usage: scripts/tpa artifact_lab.py doctor
+# Falls back to python3 when the runtime is absent (doctor then reports what is missing).
+here=$(cd "$(dirname "$0")" && pwd)
+runtime="$HOME/.local/share/theory-pedagogy-assistant-runtime"
+py="$runtime/.venv/bin/python"
+[ -x "$py" ] || py=python3
+if [ -z "$JAMES_NODE_MODULES" ] && [ -d "$runtime/node/node_modules/pptxgenjs" ]; then
+  JAMES_NODE_MODULES="$runtime/node/node_modules"; export JAMES_NODE_MODULES
+fi
+script="$1"; shift
+case "$script" in */*) ;; *) script="$here/$script" ;; esac
+exec "$py" -B "$script" "$@"

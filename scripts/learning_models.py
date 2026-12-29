@@ -1,0 +1,150 @@
+#!/usr/bin/env python3
+"""Personal Error Model and Professor Evidence Model for Caplin & Theory Pedagogy Studio."""
+from __future__ import annotations
+
+import re
+
+
+def record_correction(conn, original_claim_id, correcting_claim_id, category, note=""):
+    row = conn.execute(
+        "SELECT id FROM corrections WHERE original_claim_id=? AND correcting_claim_id=? AND category=?",
+        (original_claim_id, correcting_claim_id, category),
+    ).fetchone()
+    if row:
+        return row[0]
+    cur = conn.execute(
+        "INSERT INTO corrections(original_claim_id,correcting_claim_id,category,note) VALUES(?,?,?,?)",
+        (original_claim_id, correcting_claim_id, category, note),
+    )
+    conn.commit()
+    return cur.lastrowid
+
+
+def derive_learning_patterns(conn):
+    out = []
+    cats = conn.execute(
+        "SELECT category,COUNT(*) n,MAX(created_at) last FROM corrections GROUP BY category HAVING COUNT(*)>=2"
+    ).fetchall()
+    for category, n, last in cats:
+        wording = (
+            f"In {n} prior exercises and independent corrections, the analysis needed extra checking for "
+            f"{category}; check the relevant course or formal evidence before labeling."
+        )
+        check = f"Before deciding, what course or score evidence tests {category}?"
+        conn.execute(
+            "INSERT INTO learning_patterns(category,occurrence_count,confidence,wording,socratic_check,last_observed) "
+            "VALUES(?,?,?,?,?,?) ON CONFLICT(category) DO UPDATE SET "
+            "occurrence_count=excluded.occurrence_count,confidence=excluded.confidence,"
+            "wording=excluded.wording,socratic_check=excluded.socratic_check,last_observed=excluded.last_observed",
+            (category, n, min(0.95, 0.5 + 0.1 * n), wording, check, last),
+        )
+        pid = conn.execute("SELECT id FROM learning_patterns WHERE category=?", (category,)).fetchone()[0]
+        for r in conn.execute("SELECT id FROM corrections WHERE category=?", (category,)):
+            conn.execute("INSERT OR IGNORE INTO learning_pattern_evidence(pattern_id,correction_id) VALUES(?,?)", (pid, r[0]))
+        out.append(dict(conn.execute("SELECT * FROM learning_patterns WHERE id=?", (pid,)).fetchone()))
+    conn.commit()
+    return out
+
+
+def relevant_learning_patterns(conn, concept_names):
+    names = {x.casefold() for x in concept_names}
+    return [
+        dict(r)
+        for r in conn.execute("SELECT * FROM learning_patterns")
+        if any(n in r["category"].casefold() for n in names)
+    ]
+
+
+def derive_professor_patterns(conn, category):
+    """Require >= 2 directly relevant, independent instructor evidence instances.
+
+    Never widen a failed category lookup to unrelated claims; clean up stale
+    patterns if support drops below 2; preserve counterexamples.
+    """
+    normalized = " ".join(category.casefold().replace("-", " ").split())
+    if not normalized:
+        raise ValueError("professor concept category cannot be empty")
+    concept_ids = {
+        row[0]
+        for row in conn.execute("SELECT id FROM concepts WHERE lower(trim(name))=?", (normalized,))
+    }
+    links: dict[int, set[int]] = {}
+    for claim_id, concept_id in conn.execute("SELECT claim_id,concept_id FROM claim_concepts"):
+        links.setdefault(claim_id, set()).add(concept_id)
+
+    candidates = conn.execute(
+        """SELECT id,source_id,lecture_segment_id,locator,text,stance,verification
+           FROM claims
+           WHERE authority='instructor'
+             AND (verification IS NULL OR verification IN ('verified','probable','transcript'))
+             AND stance IN ('support','counterexample')
+           ORDER BY id"""
+    ).fetchall()
+
+    word_rx = re.compile(r"(?<![a-z0-9_])" + re.escape(normalized) + r"(?![a-z0-9_])")
+    scoped = []
+    for row in candidates:
+        claim_id = row["id"]
+        source_id = row["source_id"]
+        seg_id = row["lecture_segment_id"]
+        locator = row["locator"]
+        statement = row["text"] or ""
+        stance = row["stance"]
+        is_linked = bool(links.get(claim_id, set()) & concept_ids)
+        norm_text = " ".join(statement.casefold().replace("-", " ").split())
+        is_named = bool(word_rx.search(norm_text))
+        if stance == "support" and not (is_linked or is_named):
+            continue
+        if is_linked or is_named or stance == "counterexample":
+            scoped.append((claim_id, source_id, seg_id, locator, stance))
+
+    independent: dict[tuple, int] = {}
+    for cid, source_id, seg_id, locator, stance in scoped:
+        if stance == "support":
+            if source_id is not None or seg_id is not None or locator is not None:
+                key = (source_id or "", seg_id if seg_id is not None else (locator or cid))
+            else:
+                key = ("claim", cid)
+            independent.setdefault(key, cid)
+
+    support = sorted(independent.values())
+    old = conn.execute("SELECT id FROM professor_patterns WHERE category=?", (category,)).fetchone()
+    if len(support) < 2:
+        if old:
+            conn.execute("DELETE FROM professor_pattern_evidence WHERE pattern_id=?", (old[0],))
+            conn.execute("DELETE FROM professor_patterns WHERE id=?", (old[0],))
+            conn.commit()
+        return []
+
+    wording = (
+        f"Across {len(support)} independent instructor/course passages, "
+        f"the professor discusses {category}; inspect the linked source before applying this to a particular piece."
+    )
+    conn.execute(
+        "INSERT INTO professor_patterns(category,support_count,wording) VALUES(?,?,?) "
+        "ON CONFLICT(category) DO UPDATE SET support_count=excluded.support_count,wording=excluded.wording",
+        (category, len(support), wording),
+    )
+    pid = conn.execute("SELECT id FROM professor_patterns WHERE category=?", (category,)).fetchone()[0]
+    conn.execute("DELETE FROM professor_pattern_evidence WHERE pattern_id=?", (pid,))
+    for cid in support:
+        conn.execute("INSERT INTO professor_pattern_evidence VALUES(?,?,?)", (pid, cid, "support"))
+    for cid, _, _, _, stance in scoped:
+        if stance == "counterexample":
+            conn.execute(
+                "INSERT OR IGNORE INTO professor_pattern_evidence VALUES(?,?,?)",
+                (pid, cid, "counterexample"),
+            )
+    conn.commit()
+    return [dict(conn.execute("SELECT * FROM professor_patterns WHERE id=?", (pid,)).fetchone())]
+
+
+def professor_evidence(conn, pattern_id):
+    rows = conn.execute(
+        "SELECT claim_id,relation FROM professor_pattern_evidence WHERE pattern_id=?",
+        (pattern_id,),
+    ).fetchall()
+    return {
+        "support_claim_ids": [r[0] for r in rows if r[1] == "support"],
+        "counterexample_claim_ids": [r[0] for r in rows if r[1] == "counterexample"],
+    }

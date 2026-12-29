@@ -1,0 +1,117 @@
+{
+  "skill_name": "caplin-theory-pedagogy-studio",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "請用廣東話按 Caplin 分析以下 8 個 real measures，並解釋係 sentence 定 period：mm. 1–2 係一個 basic idea，I 上開始；mm. 3–4 原調回應／重複同一 basic idea，和聲仍屬 tonic prolongation，m. 4 表面有 V–I 但冇獨立 cadential progression 或 phrase ending；mm. 5–6 出現一小節 fragmentation、descending-fifths sequence 同 harmonic acceleration；mm. 7–8 進入 cadential progression，m. 8 以 PAC 結束。請逐段標功能，講點解唔係另一種形式，最後俾一句筆記版。",
+      "expected_output": "A Cantonese explanation identifying presentation plus continuation/cadential as a sentence, with cadence-context reasoning and a contrast with period.",
+      "files": [],
+      "expectations": [
+        "The response identifies the whole as a sentence and maps mm. 1–4 to presentation, mm. 1–2 to a basic idea, and mm. 3–4 to its repetition or response.",
+        "The response maps mm. 5–8 to continuation leading into cadential function/PAC and cites fragmentation, sequence, and harmonic acceleration as continuation evidence.",
+        "The response explicitly states that the surface V–I at m. 4 is not automatically a cadence because it remains within tonic prolongation and lacks cadential syntax/boundary.",
+        "The response rejects a period on functional grounds: there is no cadence-ending antecedent at m. 4 and the second half does not restart the basic idea as a consequent.",
+        "The response is in natural Cantonese, preserves standard English analytical labels, and ends with a concise note-ready takeaway."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "幫我按 Caplin 分析呢個 8-real-measure theme：mm. 1–2 basic idea；mm. 3–4 contrasting idea，完整 cadential progression 去 m. 4 HC；mm. 5–6 opening basic idea 清楚返嚟，但有少量 variation；mm. 7–8 contrasting/cadential idea 去 m. 8 PAC。請用廣東話標清楚 phrase functions，解釋點解係 period、點解唔係 sentence，同時講 cadence strength。",
+      "expected_output": "A Cantonese analysis of antecedent plus consequent as a period, distinguishing syntactical cadence strength and the absence of sentence continuation behavior.",
+      "files": [],
+      "expectations": [
+        "The response identifies a period with mm. 1–4 as antecedent and mm. 5–8 as consequent.",
+        "The response identifies the basic idea return in mm. 5–6 as the consequent's restart and recognizes HC at m. 4 followed by the stronger PAC at m. 8.",
+        "The response explains that the design is not a sentence because the second half restarts the opening idea rather than behaving primarily as continuation through fragmentation/sequence/acceleration.",
+        "The response distinguishes the weaker syntactical closure of HC from the stronger PAC without relying only on equal 4+4 grouping.",
+        "The response uses natural Cantonese with standard English analytical labels and provides a compact measure-by-measure map."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "我嘅答案係：『m. 4 有 V–I，所以 mm. 1–4 一定係 antecedent；成段一定係 period。』但題目資料其實係：mm. 1–2 BI；mm. 3–4 exact repetition over tonic prolongation；mm. 5–6 fragmentation 加 sequence；mm. 7–8 cadential progression 去 PAC。請你用廣東話做 private tutor：先講我聽啱咗乜，再指出最少要改嘅地方，俾修正版標註；如果資料仍有歧義，講埋 alternative reading 同 confidence。",
+      "expected_output": "Constructive feedback correcting the V-I misconception, giving a sentence analysis, and handling uncertainty honestly.",
+      "files": [],
+      "expectations": [
+        "The response begins by acknowledging that the student correctly noticed a dominant-to-tonic motion or possible point of articulation, without endorsing it as a cadence.",
+        "The response explains that V–I alone does not establish cadence and tests cadential progression, formal boundary, and function/context.",
+        "The corrected annotation identifies mm. 1–4 as presentation (BI plus exact repetition) and mm. 5–8 as continuation/cadential ending in PAC, hence a sentence.",
+        "The response explains the smallest necessary correction: remove the antecedent/period inference at m. 4 rather than discarding all of the student's observations.",
+        "The response states confidence and either gives a genuinely conditional alternative or clearly says no strong alternative is supported by the supplied evidence; it does not invent score details."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Learn this for my Caplin tutor: my professor said that a surface V-I inside tonic prolongation is not automatically a cadence. Save it so future questions can reference this lecture note.",
+      "expected_output": "The tutor enters Learn mode, preserves provenance, ingests the note as instructor material, reports status/version, and verifies retrieval.",
+      "files": [],
+      "expectations": [
+        "Recognizes learn this as a persistent-learning request.",
+        "Treats professor material as instructor authority.",
+        "Reports ingestion status and retrieval verification without claiming more than supplied."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Here is my old answer plus instructor feedback correcting it. Learn both, but keep the feedback authoritative for this course and do not erase my original answer.",
+      "expected_output": "The tutor preserves both sources, links the correction, and treats instructor feedback as higher authority for the course-specific issue.",
+      "files": [],
+      "expectations": [
+        "Preserves the student answer rather than overwriting it.",
+        "Preserves instructor feedback separately.",
+        "Explains the authority distinction and future retrieval behavior."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Learn this class recording for later. There is no transcript yet.",
+      "expected_output": "The recording is preserved but remains pending_transcription; the tutor does not claim to have learned unheard audio.",
+      "files": [],
+      "expectations": [
+        "Uses pending_transcription when no transcript exists.",
+        "Does not invent or summarize unheard content.",
+        "Keeps a path for later transcript ingestion."
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Where have I made this cadence-context mistake before? Use only my actual correction history.",
+      "expected_output": "Uses Personal Error Model evidence and does not generalize from one event.",
+      "files": [],
+      "expectations": [
+        "Names concrete prior corrections only",
+        "Does not infer ability or personality"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "What has my professor emphasized about cadence across our materials?",
+      "expected_output": "Summarizes only repeated instructor evidence and mentions insufficient evidence or counterexamples.",
+      "files": [],
+      "expectations": [
+        "Requires multiple instructor examples",
+        "Keeps counterexamples visible"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Show me sentence examples from pieces I have studied and connect them to the Caplin concept.",
+      "expected_output": "Uses concept-to-repertoire reverse retrieval with piece and measure provenance.",
+      "files": [],
+      "expectations": [
+        "Returns studied passages",
+        "Links evidence to sentence concept"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "根據 IU Theory Pedagogy syllabus 同 Canvas，Theory fundamentals exam 有咩要求？同埋 R005 Open Music Theory 同 R006 Hutchinson 點樣教 cadential 6/4？",
+      "expected_output": "Separates [課程材料], [外部來源], and [解釋/推論]; checks syllabus vs Canvas conflicts; searches all R005 and R006 chunks; cites exact files/sections without inventing a new syllabus."
+    },
+    {
+      "id": 11,
+      "prompt": "用 Music Artifact Lab 生成 tonicization vs modulation 嘅對比例譜，再幫我整一份教學 PPT，講稿要有自然口語同藍色 filler words。",
+      "expected_output": "Runs artifact_lab.py generate-example for MusicXML contrasts (labelled AI-created pedagogy, never course evidence), shows Presentation Studio visual template gallery before building, enforces JAMES-PPT-NO-CORNER-CHROME and clean-score-first, and applies james-spoken-script 70/30 balance with blue fillers."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": "3.7.0-mochi-whiteboard-v3",
+  "baseline_video_sha256": "be1dd0d9069472ca8c2b3380320fc888b6bb686cd0ddfc7461857374e1db330f",
+  "baseline": {
+    "seconds": 576.562989,
+    "scenes": 26,
+    "captions": 75,
+    "speech": 65,
+    "music": 10,
+    "audio_perceptual_review": "validation_unavailable: no listening-capable review tool; technical decode and levels checked",
+    "source_revision_warning": "This is a rendering baseline, not a current answer key; rebind every new lesson to the latest reviewed source/proof."
+  },
+  "upstream_files": {
+    "scene-dsl.js": "c446148672b2470f350c17726e82e84fc231af1507827c5c25c92c297d867a3d",
+    "paths.cjs": "36f8ce871f78d644378087f4d4adb6fb4723a041fab43a3fc6e4f6a3c6824b67",
+    "captions.cjs": "afc204f3b98eb9480adbe2e0f1798ef5fc3c4af1210959d4eb93ba25331f7881",
+    "render.js": "9fe1ae550c06b3dcf6cdde3d8fb05f22cecaa519bae5ec018a5197a490b0a61e",
+    "render.html": "6a585e53dd58b673660687033cb336567cee027e839063574c20107d22f23475"
+  },
+  "adapted": {
+    "captions.cjs": {
+      "upstream_sha256": "afc204f3b98eb9480adbe2e0f1798ef5fc3c4af1210959d4eb93ba25331f7881",
+      "v3_original_sha256": "42b490723b891d38fa030cefa5d03a13a7a0061810c41c4323c811a898a47741",
+      "adapter_sha256": "42b490723b891d38fa030cefa5d03a13a7a0061810c41c4323c811a898a47741"
+    },
+    "render.js": {
+      "upstream_sha256": "9fe1ae550c06b3dcf6cdde3d8fb05f22cecaa519bae5ec018a5197a490b0a61e",
+      "v3_original_sha256": "55b3b8a280ec4577a12a5a88834f0c1e29b7ab0a0278a613fd9022495adfb1d4",
+      "adapter_sha256": "89ec6466d2301daf3870aa1743b596f36ece293fe382f433242b3eb657c65058"
+    },
+    "render.html": {
+      "upstream_sha256": "6a585e53dd58b673660687033cb336567cee027e839063574c20107d22f23475",
+      "v3_original_sha256": "30c54d0bb816bcb62e7143c9936f4fd7468fdc7766428151ae5646bbd393a50c",
+      "adapter_sha256": "30c54d0bb816bcb62e7143c9936f4fd7468fdc7766428151ae5646bbd393a50c"
+    }
+  },
+  "master_sha256": "17d5e92f351e01e400fe91f0d967b54515a565b908d044b7504b4898d75a20e5",
+  "poses": {
+    "mochi-point.png": "a30ec59cb9713523339f88ada86164a103096c2c4da7ec0b2d1839185aa54348",
+    "mochi-think.png": "72b4f4b4175fdacc843bdceed874e5458d735035da2ea4a6708ace4823f0ea90",
+    "mochi-cheer.png": "ed8498ea7ac0c56011b46d4511657d88fe697d55155fb1b8baaba8585db4b880",
+    "mochi-listen.png": "1ba44e2a85aae264b69e56771107a35be90404664e1d8e4997d9eff2b567cde7",
+    "mochi-teach.png": "9908b7dc6711b170c44c657db70a146bec25e2c07fa0ab1aebeb98cb968d3af4"
+  },
+  "runtime_package_lock_sha256": "5de6622db7c8fccc9db389e8b2ba1a94b6ccdbc31565df1c6f9c0c491254d035",
+  "tested_chromium_revision": "1243",
+  "backup": "/Users/jamesau0723/.local/share/caplin-mochi-runtime/backups/20261129-103654-026482",
+  "scope": "local private teaching workflow only",
+  "helper_files": {
+    "voice-and-music.swift": "dd4eec0f860d9e3d42a30c966484509ad91d8d90d0be259cd716632868bf2038",
+    "assemble-audio.py": "e672647e9d2f166dc35deb2e6cd4b55981820610e1f89c316cb66a027ee53a88",
+    "config.json": "4d70a6bf0fe5e3d188a36fc92f355ae5be6f586dc667f728ec0c6ee1d0449725"
+  }
+}

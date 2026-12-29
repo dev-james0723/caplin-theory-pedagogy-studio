@@ -1,0 +1,60 @@
+{
+  "validation_workspace": "/Users/jamesau0723/.local/share/caplin-mochi-runtime/validation-20261129-104109",
+  "pilot": {
+    "status": "technical_pilot_pass_visual_frame_review_complete",
+    "duration": 17.333333,
+    "video_sha256": "2660d39dfd7af86225cf577d7df0969cfbc124627a4010403a409da56e4d337d",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": "24/1",
+    "sample_rate": "48000",
+    "captions": 3,
+    "audio_windows": [
+      {
+        "kind": "speech",
+        "startSample": 0,
+        "endSample": 323584
+      },
+      {
+        "kind": "speech",
+        "startSample": 338000,
+        "endSample": 569936
+      },
+      {
+        "kind": "music",
+        "startSample": 608000,
+        "endSample": 783200,
+        "label": "LISTEN: sampled-piano pedagogical realization"
+      }
+    ],
+    "levels": {
+      "mean_volume": -26.2,
+      "max_volume": -7.0
+    },
+    "full_decode": "PASS",
+    "blocked_generic_tts": "PASS",
+    "visual_review": "Actual four exported start/mid/listen/end frames inspected; progressive reveal, score readability, pose switch, captions and layout pass; continuous playback not performed.",
+    "perceptual_listening": "validation_unavailable",
+    "scope": "reusable skill adapter smoke test; not a newly completed lesson",
+    "full_render_gate_missing_receipt": "PASS",
+    "current_revision_pilot_gate": "PASS",
+    "voice": "Swift interpreter; exact enhanced Nora quality 2",
+    "compiled_voice_attempt": "failed lookup; preserved earlier failure"
+  },
+  "pilot_gate": {
+    "status": "technical_pilot_pass_visual_review_recorded",
+    "scene": "pilot-q18",
+    "input_fingerprint": "e269bbe359fbd08bfeaea7002b0ea32b456d160178f65ee3399021eb02641c76",
+    "video_sha256": "2660d39dfd7af86225cf577d7df0969cfbc124627a4010403a409da56e4d337d",
+    "duration": 17.333333,
+    "visual_review_attestation": "Actual exported start/mid/listen/end frames inspected: original Q18 worked score readable, progressive pen/stroke reveal visible, captions clear and canonical teaching-to-listening pose switched; listening frame has no active pen or collision. Not continuous playback.",
+    "perceptual_review": "validation_unavailable",
+    "note": "Visual/perceptual claims are reviewer attestations, not inferred from media checks. This gate is not final music validation."
+  },
+  "backup": "/Users/jamesau0723/.local/share/caplin-mochi-runtime/backups/20261129-103654-026482",
+  "uai_learning": "saved_and_readback; candidate tier, projected and read back",
+  "codex_cli": "not invoked",
+  "full_previous_lesson": "not regenerated"
+}

@@ -6,8 +6,8 @@ here=$(cd "$(dirname "$0")" && pwd)
 runtime="$HOME/.local/share/theory-pedagogy-assistant-runtime"
 py="$runtime/.venv/bin/python"
 [ -x "$py" ] || py=python3
-if [ -z "$JAMES_NODE_MODULES" ] && [ -d "$runtime/node/node_modules/pptxgenjs" ]; then
-  JAMES_NODE_MODULES="$runtime/node/node_modules"; export JAMES_NODE_MODULES
+if [ -z "$KYNLO_NODE_MODULES" ] && [ -d "$runtime/node/node_modules/pptxgenjs" ]; then
+  KYNLO_NODE_MODULES="$runtime/node/node_modules"; export KYNLO_NODE_MODULES
 fi
 script="$1"; shift
 case "$script" in */*) ;; *) script="$here/$script" ;; esac

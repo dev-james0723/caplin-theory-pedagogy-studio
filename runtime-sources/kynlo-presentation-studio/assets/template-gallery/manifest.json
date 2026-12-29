@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-29T11:35:00.755Z",
+  "guizang_commit": "c91369c449d34755d320a8b81d0734000d99d1ab",
+  "preview_basis": "Actual output of the shared slide renderer; sample content is illustrative, not course evidence.",
+  "themes": [
+    {
+      "code": "E1",
+      "style": "editorial",
+      "theme": "monocle-classic",
+      "label": "墨水經典",
+      "english_label": "Monocle Classic",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/monocle-classic-1.png",
+          "sha256": "7c292a3b87a623c9bcae34bdceb1ef4560f508222c35db3a015bf1602038152d",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/monocle-classic-2.png",
+          "sha256": "226fd2ce04da8230de4dabae4c4ee0227dad7badcb07f0985da0160420354c5d",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/monocle-classic-3.png",
+          "sha256": "5dbcfb72d09fc85c68a90b572c6add4b165c2d4dbbfa163e5dcab6690e6fdf20",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E2",
+      "style": "editorial",
+      "theme": "indigo-porcelain",
+      "label": "靛藍瓷",
+      "english_label": "Indigo Porcelain",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/indigo-porcelain-1.png",
+          "sha256": "abcb5098baf487cc61aaa0719ee0af3a3362ecd5f9bfdb8f672cfd1a6480b762",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/indigo-porcelain-2.png",
+          "sha256": "34782633611f0a2a4fb76f0a83427a505b7645c3c54a6eeadc66374f4afbef12",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/indigo-porcelain-3.png",
+          "sha256": "7b3f12ec0b3d35dfbdee06d55376f6e25454316fb37aa5489fbfc8d510f754a2",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E3",
+      "style": "editorial",
+      "theme": "forest-ink",
+      "label": "森林墨",
+      "english_label": "Forest Ink",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/forest-ink-1.png",
+          "sha256": "012a53e6cc1386f49d9da818354fc9acd29d08271497cd589afe9a7e19dac5cc",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/forest-ink-2.png",
+          "sha256": "d076729ed6d49aee0164c50eb08481fe1ef4ba46b561c51ab1fe20bf874e5ed0",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/forest-ink-3.png",
+          "sha256": "086b0d996446f8e8cff294fc00cb795781dfa5029103296a40d26c96a32c60f9",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E4",
+      "style": "editorial",
+      "theme": "kraft-paper",
+      "label": "牛皮紙",
+      "english_label": "Kraft Paper",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/kraft-paper-1.png",
+          "sha256": "725c9dcdab90350cc97af5f1694c952c8a67a294243b59dfaf60c9e70de42227",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/kraft-paper-2.png",
+          "sha256": "fca2d113f4cfdcded526982170bc082540a6cd735f5667697688145edfd5cf08",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/kraft-paper-3.png",
+          "sha256": "f5424eefd6b4de8b4ed32af06a414bfbd1d8cdeb8efe691f1972f466b2a1403f",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E5",
+      "style": "editorial",
+      "theme": "dune",
+      "label": "沙丘",
+      "english_label": "Dune",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/dune-1.png",
+          "sha256": "11c58bc858da2a2b2b9d1bab36865c064509cae0be5986d07b6aa63c3810413c",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/dune-2.png",
+          "sha256": "bd3baf3e81ed5489dcc3cd87b13bc6a618659e9d8ac3e51dbc376dbe8b204b9d",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/dune-3.png",
+          "sha256": "d702ba049009981b54f00826d5dae600c784b7ee1c74a982c25f55f7ed0426a9",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "S1",
+      "style": "swiss",
+      "theme": "ikb",
+      "label": "克萊因藍",
+      "english_label": "International Klein Blue",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/ikb-1.png",
+          "sha256": "6b91fb3407c9ec472750a16632101f3446f081228b069caf24b68722eadc37a4",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/ikb-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/ikb-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "S2",
+      "style": "swiss",
+      "theme": "lemon-yellow",
+      "label": "檸檬黃",
+      "english_label": "Lemon Yellow",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/lemon-yellow-1.png",
+          "sha256": "5af8e3c4f0903b10c025182a1fe841f5f9a6456c48fee7cb46b361c5e5461aed",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/lemon-yellow-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/lemon-yellow-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "S3",
+      "style": "swiss",
+      "theme": "lemon-green",
+      "label": "檸檬綠",
+      "english_label": "Lemon Green",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/lemon-green-1.png",
+          "sha256": "f41e938201043199a2f09f1cc4a238f283f4cccf9aaef88f2ee63c457e2cc426",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/lemon-green-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/lemon-green-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "S4",
+      "style": "swiss",
+      "theme": "safety-orange",
+      "label": "安全橙",
+      "english_label": "Safety Orange",
+      "source_label": "Guizang",
+      "previews": [
+        {
+          "file": "previews/safety-orange-1.png",
+          "sha256": "2f9fafb7cef9a691a8fc37eb12cd32a3ec943f9b6d24a9ba94c3836fdc9e81e6",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/safety-orange-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/safety-orange-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "N1",
+      "style": "opensource",
+      "theme": "sc-paper-ink",
+      "label": "紙與墨",
+      "english_label": "Paper & Ink",
+      "source_label": "SlideCraft",
+      "previews": [
+        {
+          "file": "previews/sc-paper-ink-1.png",
+          "sha256": "dabb49e0170ba44285bd7bfe438f70504080ef051ba0dbcdedfb73df9a51af22",
+          "slide_id": "paper-cover"
+        },
+        {
+          "file": "previews/sc-paper-ink-2.png",
+          "sha256": "46e92dc4ace053cfe98504625593d22b35e3b7266c5f222d3781f82da56c55bd",
+          "slide_id": "paper-quote"
+        },
+        {
+          "file": "previews/sc-paper-ink-3.png",
+          "sha256": "71a03fd08343d6bd260d9d6b767761c417a9b1efc7e37a42317b751e2a2fccf7",
+          "slide_id": "paper-compare"
+        }
+      ]
+    },
+    {
+      "code": "N2",
+      "style": "opensource",
+      "theme": "sc-swiss-modern",
+      "label": "現代瑞士",
+      "english_label": "Swiss Modern",
+      "source_label": "SlideCraft",
+      "previews": [
+        {
+          "file": "previews/sc-swiss-modern-1.png",
+          "sha256": "1de05647372ecbb2063dc770cfe2e26cc7eb67456369e11a3df8d82a4f7160ab",
+          "slide_id": "swiss-cover"
+        },
+        {
+          "file": "previews/sc-swiss-modern-2.png",
+          "sha256": "a0a49414894eef6b2d5c5381c5d06102f0848fa4f85f91688d52f9397a08cb95",
+          "slide_id": "swiss-idea"
+        },
+        {
+          "file": "previews/sc-swiss-modern-3.png",
+          "sha256": "b4d4df62136fafaf72bde066edc6c44d7e691a587e7f3630874c5104fd3b85cc",
+          "slide_id": "swiss-steps"
+        }
+      ]
+    },
+    {
+      "code": "N3",
+      "style": "opensource",
+      "theme": "sc-notebook-tabs",
+      "label": "筆記分頁",
+      "english_label": "Notebook Tabs",
+      "source_label": "SlideCraft",
+      "previews": [
+        {
+          "file": "previews/sc-notebook-tabs-1.png",
+          "sha256": "6f913609352a37053dbf3877f6e6f6ea0a140685bfb63acc3183ff7d0bc99fa0",
+          "slide_id": "notebook-cover"
+        },
+        {
+          "file": "previews/sc-notebook-tabs-2.png",
+          "sha256": "a143405ed9f46fdd948bae1266c3376b55c6c498c5ed5847e73d6156355b783d",
+          "slide_id": "notebook-idea"
+        },
+        {
+          "file": "previews/sc-notebook-tabs-3.png",
+          "sha256": "17b2b68e7e15fafa20359d503f227be0a43ad7e7d5fabc8459c3696573de4e56",
+          "slide_id": "notebook-table"
+        }
+      ]
+    },
+    {
+      "code": "N4",
+      "style": "opensource",
+      "theme": "sc-electric-studio",
+      "label": "藍白工作室",
+      "english_label": "Electric Studio",
+      "source_label": "SlideCraft",
+      "previews": [
+        {
+          "file": "previews/sc-electric-studio-1.png",
+          "sha256": "0b697524784441dbf804ca401c5023b330326705c799c16e7c76713554ca354d",
+          "slide_id": "electric-cover"
+        },
+        {
+          "file": "previews/sc-electric-studio-2.png",
+          "sha256": "7a30b0f632d5f9b4cb938af0ebd8a2a736391216be8937ea015dd0b68fcec44e",
+          "slide_id": "electric-idea"
+        },
+        {
+          "file": "previews/sc-electric-studio-3.png",
+          "sha256": "a99eeaf6552e0860954aceca14200a4b579c7f1362d8ba9caea2ea760b1d9416",
+          "slide_id": "electric-compare"
+        }
+      ]
+    },
+    {
+      "code": "N5",
+      "style": "opensource",
+      "theme": "ed-white-red",
+      "label": "白紙紅線",
+      "english_label": "Editorial White",
+      "source_label": "editorial-pptx-deck",
+      "previews": [
+        {
+          "file": "previews/ed-white-red-1.png",
+          "sha256": "ed1e60f9ed122ba96dee774a009d31fc2d36f26c5664481769b9eff78f2235f5",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/ed-white-red-2.png",
+          "sha256": "a61c3ffa9742e63eab363a204aba5303f04d5314019bbc0b17d956bf1f194a12",
+          "slide_id": "editorial-columns"
+        },
+        {
+          "file": "previews/ed-white-red-3.png",
+          "sha256": "711d27b0a4b5e7caecaff19218fa7de7f6f120b6375feb57c961c8e717716f8e",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "A1",
+      "style": "academic",
+      "theme": "academic-clean",
+      "label": "乾淨譜例",
+      "english_label": "Academic clean-score",
+      "source_label": "Kynlo Labs",
+      "previews": [
+        {
+          "file": "previews/academic-clean-1.png",
+          "sha256": "ced62d88b68691b381ce9445936f6c61c26e17caf6aea8b809794c33fa8eab20",
+          "slide_id": "opening"
+        },
+        {
+          "file": "previews/academic-clean-2.png",
+          "sha256": "14ccd84ea23247fb336682bc78c4fb4ea35bb6ad51d8aaa02ce8a91aabff7264",
+          "slide_id": "clean-score"
+        },
+        {
+          "file": "previews/academic-clean-3.png",
+          "sha256": "83b20e5bf5053b3424fd3707f1ddbff76cb816b9ffef6ab9d07098c8153d21cc",
+          "slide_id": "summary"
+        }
+      ]
+    }
+  ],
+  "boards": {
+    "editorial": "board-editorial.png",
+    "swiss": "board-swiss.png",
+    "opensource": "board-opensource.png",
+    "academic": "board-academic.png"
+  },
+  "files": {
+    "previews/monocle-classic-1.png": "7c292a3b87a623c9bcae34bdceb1ef4560f508222c35db3a015bf1602038152d",
+    "previews/monocle-classic-2.png": "226fd2ce04da8230de4dabae4c4ee0227dad7badcb07f0985da0160420354c5d",
+    "previews/monocle-classic-3.png": "5dbcfb72d09fc85c68a90b572c6add4b165c2d4dbbfa163e5dcab6690e6fdf20",
+    "previews/indigo-porcelain-1.png": "abcb5098baf487cc61aaa0719ee0af3a3362ecd5f9bfdb8f672cfd1a6480b762",
+    "previews/indigo-porcelain-2.png": "34782633611f0a2a4fb76f0a83427a505b7645c3c54a6eeadc66374f4afbef12",
+    "previews/indigo-porcelain-3.png": "7b3f12ec0b3d35dfbdee06d55376f6e25454316fb37aa5489fbfc8d510f754a2",
+    "previews/forest-ink-1.png": "012a53e6cc1386f49d9da818354fc9acd29d08271497cd589afe9a7e19dac5cc",
+    "previews/forest-ink-2.png": "d076729ed6d49aee0164c50eb08481fe1ef4ba46b561c51ab1fe20bf874e5ed0",
+    "previews/forest-ink-3.png": "086b0d996446f8e8cff294fc00cb795781dfa5029103296a40d26c96a32c60f9",
+    "previews/kraft-paper-1.png": "725c9dcdab90350cc97af5f1694c952c8a67a294243b59dfaf60c9e70de42227",
+    "previews/kraft-paper-2.png": "fca2d113f4cfdcded526982170bc082540a6cd735f5667697688145edfd5cf08",
+    "previews/kraft-paper-3.png": "f5424eefd6b4de8b4ed32af06a414bfbd1d8cdeb8efe691f1972f466b2a1403f",
+    "previews/dune-1.png": "11c58bc858da2a2b2b9d1bab36865c064509cae0be5986d07b6aa63c3810413c",
+    "previews/dune-2.png": "bd3baf3e81ed5489dcc3cd87b13bc6a618659e9d8ac3e51dbc376dbe8b204b9d",
+    "previews/dune-3.png": "d702ba049009981b54f00826d5dae600c784b7ee1c74a982c25f55f7ed0426a9",
+    "previews/ikb-1.png": "6b91fb3407c9ec472750a16632101f3446f081228b069caf24b68722eadc37a4",
+    "previews/ikb-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/ikb-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/lemon-yellow-1.png": "5af8e3c4f0903b10c025182a1fe841f5f9a6456c48fee7cb46b361c5e5461aed",
+    "previews/lemon-yellow-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/lemon-yellow-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/lemon-green-1.png": "f41e938201043199a2f09f1cc4a238f283f4cccf9aaef88f2ee63c457e2cc426",
+    "previews/lemon-green-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/lemon-green-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/safety-orange-1.png": "2f9fafb7cef9a691a8fc37eb12cd32a3ec943f9b6d24a9ba94c3836fdc9e81e6",
+    "previews/safety-orange-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/safety-orange-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/sc-paper-ink-1.png": "dabb49e0170ba44285bd7bfe438f70504080ef051ba0dbcdedfb73df9a51af22",
+    "previews/sc-paper-ink-2.png": "46e92dc4ace053cfe98504625593d22b35e3b7266c5f222d3781f82da56c55bd",
+    "previews/sc-paper-ink-3.png": "71a03fd08343d6bd260d9d6b767761c417a9b1efc7e37a42317b751e2a2fccf7",
+    "previews/sc-swiss-modern-1.png": "1de05647372ecbb2063dc770cfe2e26cc7eb67456369e11a3df8d82a4f7160ab",
+    "previews/sc-swiss-modern-2.png": "a0a49414894eef6b2d5c5381c5d06102f0848fa4f85f91688d52f9397a08cb95",
+    "previews/sc-swiss-modern-3.png": "b4d4df62136fafaf72bde066edc6c44d7e691a587e7f3630874c5104fd3b85cc",
+    "previews/sc-notebook-tabs-1.png": "6f913609352a37053dbf3877f6e6f6ea0a140685bfb63acc3183ff7d0bc99fa0",
+    "previews/sc-notebook-tabs-2.png": "a143405ed9f46fdd948bae1266c3376b55c6c498c5ed5847e73d6156355b783d",
+    "previews/sc-notebook-tabs-3.png": "17b2b68e7e15fafa20359d503f227be0a43ad7e7d5fabc8459c3696573de4e56",
+    "previews/sc-electric-studio-1.png": "0b697524784441dbf804ca401c5023b330326705c799c16e7c76713554ca354d",
+    "previews/sc-electric-studio-2.png": "7a30b0f632d5f9b4cb938af0ebd8a2a736391216be8937ea015dd0b68fcec44e",
+    "previews/sc-electric-studio-3.png": "a99eeaf6552e0860954aceca14200a4b579c7f1362d8ba9caea2ea760b1d9416",
+    "previews/ed-white-red-1.png": "ed1e60f9ed122ba96dee774a009d31fc2d36f26c5664481769b9eff78f2235f5",
+    "previews/ed-white-red-2.png": "a61c3ffa9742e63eab363a204aba5303f04d5314019bbc0b17d956bf1f194a12",
+    "previews/ed-white-red-3.png": "711d27b0a4b5e7caecaff19218fa7de7f6f120b6375feb57c961c8e717716f8e",
+    "previews/academic-clean-1.png": "ced62d88b68691b381ce9445936f6c61c26e17caf6aea8b809794c33fa8eab20",
+    "previews/academic-clean-2.png": "14ccd84ea23247fb336682bc78c4fb4ea35bb6ad51d8aaa02ce8a91aabff7264",
+    "previews/academic-clean-3.png": "83b20e5bf5053b3424fd3707f1ddbff76cb816b9ffef6ab9d07098c8153d21cc",
+    "index.html": "e8c97e993ec8d26b806302eebf27c07ee2431db4446639c2d2094627cb5295aa",
+    "board-editorial.png": "14d5fdc56c82167aa0eb0e1c49c5b0b23a431fc0fcd6a87ce61001cf743e788e",
+    "board-swiss.png": "90d95c63dacc312ee751c0e46f385987c5e6134906e8b438d92fec0a42ac655e",
+    "board-opensource.png": "27a25841d40b1835b21e73df00742178a6ff0ff48edb1206b53b2e46e0ddf5bf",
+    "board-academic.png": "224d0358f46155383d35c6e360b1bc60b5584bda115955c9e30d597cc4202529"
+  },
+  "source_fingerprints": {
+    "scripts/render-dual.mjs": "7eb9fb2074110d0a7c2b5f9a60193dee5126ae242d6b46d087c303ea86100ccf",
+    "scripts/template-selection.mjs": "7bb17295c9c07169e23c2c7c28be82f352d9c04387c60e1635e6f73cbce5482d",
+    "scripts/build-template-gallery.mjs": "a902d1131b27344a4cfc6ca3606ea0cae98b32c5340e53b7fea2ea421ee8dfc5",
+    "scripts/template-gallery.mjs": "539757ee0a29d88488fb27b635110424649697189e1405a7c32f3957752aa5bd",
+    "assets/template-gallery-shell.html": "9e5aaf3441a2dba27685c6533ecde924d6a1a55047709afa64961e739d6449c0",
+    "assets/guizang-style-catalog.json": "9ddaaa0a02f56864a52b946d87d9102efb7e979a2e28cd4ffe0308ea06260386",
+    "examples/guizang-editorial.spec.json": "3c7258bebbaf3b7a87a562510b0dd662e731af531c547db6ca4c9264b2150399",
+    "examples/guizang-swiss.spec.json": "40975ad99a849378ce6642be4d26e0d5b0f59db45fe560ccf413b3e732b73d7d",
+    "examples/listening-example.spec.json": "9e73b4e640fd7099c6ad9b9ccbec1d0db42f2d4c3c5e3ac20ef03b1af8eb8285",
+    "examples/sc-paper-ink.spec.json": "3e5c858f6f634d3f53598f114ed4198b6d0092bf05b823edddc0dbcf1996f048",
+    "examples/sc-swiss-modern.spec.json": "e2032de78b8fb606be97797aaaf93714d83497bd9ee583a40c2c8a9b2c94c28b",
+    "examples/sc-notebook-tabs.spec.json": "c99a26e6c8f67c7cb0ef8109b2538f0c8e86db422b1fa93c33f45d7350dba427",
+    "examples/sc-electric-studio.spec.json": "14d0bee73c4f77cc3c2aa7599b18720895e383d2a8ae23227ccb426842f9c1d3",
+    "examples/ed-white-red.spec.json": "166031afc938ebb28fb8ffcbe63d6fe3a42b55f80de7eabaffc0ca6018e5f8ed",
+    "vendor/open-source/slidecraft/LICENSE": "fde3ee5021a2b0c664d9a9944e6d55933c916c8d022cbe19b2507ec80d69b9ee",
+    "vendor/open-source/slidecraft/references/STYLE_PRESETS.md": "bb0e9105e92421820b38b391bb8b8ea6df2346e5d6ebe0d7cdf7062ea068d0c2",
+    "vendor/open-source/slidecraft/SOURCE.json": "50422ad7545b76381eeed4b3bd544c24563d636fbc8cd68e2563230904d0b395",
+    "vendor/open-source/editorial-pptx-deck/LICENSE": "458e831883c78ad0b3a2e8954b532b3f0e34f153adc41ea9fecb8ad812f8b421",
+    "vendor/open-source/editorial-pptx-deck/shared/tokens.css": "66192d991352df9b6ff85f5a1dbb9f57a884de03aa79b0aeda28c78cb5dbae34",
+    "vendor/open-source/editorial-pptx-deck/SOURCE.json": "dca29b8dc7adea1a9a7378d7e2aa9e1c662e0f9cdcd5535be8989329243dac5c",
+    "vendor/guizang-ppt-skill/assets/template.html": "e97ae73269d34afa683bb051c85957d68cd6447b26e3a192f96fea382174488e",
+    "vendor/guizang-ppt-skill/assets/template-swiss.html": "97f3a70df0933a31e79710216edc65eca872625c41caac744512c6dcad7342ef",
+    "examples/assets/listening-example.musicxml": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+    "examples/assets/listening-example.png": "6b337580935222a62ce72d733ad5ce025d16690cb86333c5453d1a3229617524",
+    "examples/assets/listening-example.svg": "0af80d382b4c3e8ad8c8b5808089ec0d025aa3960cac5bc723168fcedc16974c"
+  },
+  "network_requests": [],
+  "browser_errors": []
+}

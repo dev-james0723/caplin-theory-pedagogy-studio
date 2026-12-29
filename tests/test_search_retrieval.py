@@ -27,9 +27,9 @@ class RetrievalTests(unittest.TestCase):
         from unittest.mock import patch
         with tempfile.TemporaryDirectory() as td:
             new=Path(td)/'studio'; legacy=Path(td)/'legacy'
-            with patch.dict(os.environ,{'CAPLIN_PEDAGOGY_STUDIO_STORE':str(new)},clear=True):
+            with patch.dict(os.environ,{'KYNLO_PEDAGOGY_STUDIO_STORE':str(new)},clear=True):
                 self.assertEqual(learning_store.default_all_store_roots(),[new])
-            with patch.dict(os.environ,{'CAPLIN_PEDAGOGY_STUDIO_STORE':str(new),'CAPLIN_TUTOR_STORE':str(legacy)},clear=True):
+            with patch.dict(os.environ,{'KYNLO_PEDAGOGY_STUDIO_STORE':str(new),'KYNLO_TUTOR_STORE':str(legacy)},clear=True):
                 self.assertEqual(learning_store.default_all_store_roots(),[new,legacy])
 
     def test_legacy_kb_and_learned_store_are_searched_together(self):

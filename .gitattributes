@@ -2,7 +2,7 @@
 * -text
 # Preserve verbatim upstream licensing/source bytes and unified-diff context.
 runtime-sources/assignment-engine-portability.patch whitespace=-blank-at-eol
-runtime-sources/james-simplistic-ppt-skill/vendor/** whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+runtime-sources/kynlo-presentation-studio/vendor/** whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 runtime-sources/pptxgenjs-cjs-runtime/dist/** whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
 runtime-sources/score-harmony-analyzer/VALIDATION.md whitespace=-blank-at-eol
 runtime-sources/simon-skills/whiteboard-video/assets/fonts/OFL.txt whitespace=-blank-at-eol

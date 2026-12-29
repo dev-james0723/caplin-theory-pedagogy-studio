@@ -1,12 +1,12 @@
 # Terms of use
 
-**Caplin Theory Pedagogy Studio v1.1.1**
+**Kynlo Labs — Music Theory Studio v1.2.0**
 
-Publisher: James Au
+Publisher: Kynlo Labs (a brand of Kynlo Limited)
 
 ## What Studio provides
 
-Caplin Theory Pedagogy Studio is a free desktop-only educational plugin for music theory tutoring, score and audio analysis, learning packs, presentations, and related learning workflows. Some components require separately installed local software, models, or a supported operating system. Google Gemini audio analysis is optional and uses a user's own authorized account and credential. Studio does not sell products or process payments. Independent providers' terms apply to their services.
+Kynlo Labs — Music Theory Studio is a free desktop-only educational plugin for music theory tutoring, score and audio analysis, learning packs, presentations, and related learning workflows. Some components require separately installed local software, models, or a supported operating system. Google Gemini audio analysis is optional and uses a user's own authorized account and credential. Studio does not sell products or process payments. Independent providers' terms apply to their services.
 
 ## Use of source material and outputs
 
@@ -20,4 +20,4 @@ Studio's owner-authored distribution is made available under the GNU Affero Gene
 
 ## Privacy and support
 
-See the [Studio privacy policy](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/blob/main/PRIVACY.md) for information about local files, optional external services, and user controls. Report problems through the [Studio support page](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/blob/main/SUPPORT.md). Studio is independently published by James Au.
+See the [Studio privacy policy](https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/PRIVACY.md) for information about local files, optional external services, and user controls. Report problems through the [Studio support page](https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/SUPPORT.md). Studio is independently published by Kynlo Labs.

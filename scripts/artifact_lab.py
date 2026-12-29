@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified music-artifact entrypoint for Caplin & Theory Pedagogy Studio."""
+"""Unified music-artifact entrypoint for Kynlo Labs — Music Theory Studio."""
 from __future__ import annotations
 
 import argparse
@@ -34,9 +34,9 @@ SCORE_ANALYZER_ROOT = Path(
         str(Path.home() / ".codex/skills/score-harmony-analyzer"),
     )
 ).expanduser()
-CAPLIN_ROOT = Path(
+KYNLO_ROOT = Path(
     os.environ.get(
-        "CAPLIN_TUTOR_ROOT",
+        "KYNLO_TUTOR_ROOT",
         str(SKILL_ROOT),
     )
 ).expanduser()
@@ -224,7 +224,7 @@ def _render_wav(musicxml: Path, destination: Path, *, kind: str = "wav") -> dict
 
 def doctor() -> dict[str, object]:
     score_script = SCORE_ANALYZER_ROOT / "scripts" / "score_harmony.py"
-    lecture_script = CAPLIN_ROOT / "scripts" / "lecture_audio_pipeline.py"
+    lecture_script = KYNLO_ROOT / "scripts" / "lecture_audio_pipeline.py"
     framework = _framework_status()
     return {
         "status": "ready"
@@ -379,9 +379,9 @@ def map_lecture(
     allow_external_google: bool = False,
     google_context_hint: str | None = None,
 ) -> dict[str, object]:
-    lecture_script = CAPLIN_ROOT / "scripts" / "lecture_audio_pipeline.py"
+    lecture_script = KYNLO_ROOT / "scripts" / "lecture_audio_pipeline.py"
     if not lecture_script.is_file():
-        raise RuntimeError("Caplin lecture-audio pipeline is unavailable")
+        raise RuntimeError("Studio lecture-audio pipeline is unavailable")
     output = _require_new_directory(output)
     runtime_output = output / "runtime"
     command = [

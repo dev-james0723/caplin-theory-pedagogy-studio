@@ -1,5 +1,5 @@
 #!/bin/sh
-# Run a Caplin & Theory Pedagogy Studio script with the dedicated local runtime.
+# Run a Kynlo Labs — Music Theory Studio script with the dedicated local runtime.
 # Usage: scripts/ctps artifact_lab.py doctor
 here=$(cd "$(dirname "$0")" && pwd)
 exec "$here/tpa" "$@"

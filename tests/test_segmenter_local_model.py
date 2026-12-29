@@ -40,7 +40,7 @@ class LocalSegmenterModelTests(unittest.TestCase):
             executable = root / "segmenter/.venv/bin/python"
             executable.parent.mkdir(parents=True)
             executable.touch()
-            with patch.dict(os.environ, {"CAPLIN_SEGMENTER_MODEL": str(root / "missing.hdf5")}), \
+            with patch.dict(os.environ, {"KYNLO_SEGMENTER_MODEL": str(root / "missing.hdf5")}), \
                     patch.object(pipeline, "_run") as run:
                 with self.assertRaisesRegex(RuntimeError, "offline model missing"):
                     pipeline._segment(root / "recording.wav", root)
@@ -49,7 +49,7 @@ class LocalSegmenterModelTests(unittest.TestCase):
     def test_readiness_includes_local_model_presence(self):
         with tempfile.TemporaryDirectory() as td:
             model = Path(td) / "local.hdf5"
-            with patch.dict(os.environ, {"CAPLIN_SEGMENTER_MODEL": str(model)}), \
+            with patch.dict(os.environ, {"KYNLO_SEGMENTER_MODEL": str(model)}), \
                     patch("audio_score_listener._probe_module", return_value={"available": True}):
                 absent = doctor()
                 self.assertFalse(absent["ready"]["segment_speech_music"])
@@ -86,7 +86,7 @@ class LocalSegmenterModelTests(unittest.TestCase):
                         patch.object(sys, "argv", command[2:]), redirect_stdout(output):
                     exec(command[2], {})
                 return subprocess.CompletedProcess(command, 0, output.getvalue(), "")
-            with patch.dict(os.environ, {"CAPLIN_SEGMENTER_MODEL": str(model)}), \
+            with patch.dict(os.environ, {"KYNLO_SEGMENTER_MODEL": str(model)}), \
                     patch.object(pipeline, "_run", side_effect=run):
                 regions = pipeline._segment(root / "recording.wav", root)
             self.assertEqual(["speech", "music"], [r["kind"] for r in regions])

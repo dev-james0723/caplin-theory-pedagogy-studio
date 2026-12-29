@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
-  <title id="title">Caplin score-analysis evidence chain</title>
+  <title id="title">Kynlo Labs — Music Theory Studio score-analysis evidence chain</title>
   <desc id="desc">A five-stage workflow from visible score evidence to movement-level formal function, with a warning not to classify by bar count alone.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
@@ -16,7 +16,7 @@
     </style>
   </defs>
   <rect width="1400" height="760" fill="#0f172a"/>
-  <text x="70" y="78" class="title">Caplin 樂譜分析：由證據去到形式功能</text>
+  <text x="70" y="78" class="title">Kynlo Labs 樂譜分析：由證據去到形式功能</text>
   <text x="70" y="118" class="subtitle">Score evidence → phrase function → theme type → movement function</text>
 
   <rect class="box" x="55" y="205" width="235" height="250" fill="#1d4ed8"/>

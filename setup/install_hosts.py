@@ -12,10 +12,10 @@ from typing import Callable
 import install_sources
 
 REPO = Path(__file__).resolve().parents[1]
-MARKETPLACE = "caplin-theory-studio"
-PLUGIN = "caplin-theory-pedagogy-studio"
+MARKETPLACE = "kynlo-labs-studio"
+PLUGIN = "kynlo-music-theory-studio"
 PLUGIN_ID = f"{PLUGIN}@{MARKETPLACE}"
-OFFICIAL_REPO = "dev-james0723/caplin-theory-pedagogy-studio"
+OFFICIAL_REPO = "kynlo-labs/kynlo-music-theory-studio"
 HOSTS = ("codex", "claude-code", "perplexity-computer")
 
 
@@ -114,7 +114,7 @@ def plugin_source_readback(host: str, plugin: dict, repo: Path) -> dict:
     expected = repo / "plugins" / PLUGIN
     actual = Path(loaded).expanduser()
     for relative in (".claude-plugin/plugin.json", "plugin.json",
-                     "skills/setup/SKILL.md", "skills/caplin-studio/SKILL.md"):
+                     "skills/setup/SKILL.md", "skills/kynlo-studio/SKILL.md"):
         try:
             if (actual / relative).read_bytes() != (expected / relative).read_bytes():
                 return {"source_readback": "mismatch", "plugin_source": str(actual)}
@@ -221,7 +221,7 @@ def install_cli_host(host: str, repo: Path, approved: bool, runner: Callable = c
         result = {**after, "status": "already_installed" if before["status"] == "installed_verified" else "installed_verified"}
         if host == "claude-code":
             result["standalone_skill"] = link_claude_skill(home or Path.home(), repo)
-            result["onboarding"] = "In a new local Claude Code session, invoke /caplin-theory-pedagogy-studio:setup."
+            result["onboarding"] = "In a new local Claude Code session, invoke /kynlo-music-theory-studio:setup."
         else:
             result["onboarding"] = "Open a new local Codex session, select the Studio plugin, and run its Setup skill."
         return result

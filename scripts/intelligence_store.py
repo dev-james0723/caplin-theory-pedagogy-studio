@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified structured SQLite knowledge graph for Caplin & Theory Pedagogy Studio."""
+"""Unified structured SQLite knowledge graph for Kynlo Labs — Music Theory Studio."""
 from __future__ import annotations
 
 import json
@@ -13,14 +13,14 @@ SCHEMA_VERSION = 2
 def _root(store_root=None, domain: str | None = None) -> Path:
     if store_root:
         return Path(store_root).expanduser()
-    if domain == "caplin":
-        return Path(os.environ.get("CAPLIN_TUTOR_STORE", Path.home() / ".local/share/caplin-form-tutor")).expanduser()
+    if domain == "form":
+        return Path(os.environ.get("KYNLO_TUTOR_STORE", Path.home() / ".local/share/kynlo-form-tutor")).expanduser()
     if domain == "pedagogy":
         return Path(os.environ.get("THEORY_PEDAGOGY_STORE", Path.home() / ".local/share/theory-pedagogy-assistant")).expanduser()
     return Path(
         os.environ.get(
-            "CAPLIN_PEDAGOGY_STUDIO_STORE",
-            Path.home() / ".local/share/caplin-theory-pedagogy-studio",
+            "KYNLO_PEDAGOGY_STUDIO_STORE",
+            Path.home() / ".local/share/kynlo-music-theory-studio",
         )
     ).expanduser()
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Persistent, provenance-aware unified learning store for Caplin & Theory Pedagogy Studio."""
+"""Persistent, provenance-aware unified learning store for Kynlo Labs — Music Theory Studio."""
 from __future__ import annotations
 
 import hashlib
@@ -19,19 +19,19 @@ AUDIO_VIDEO_SUFFIXES = {".m4a", ".mp3", ".wav", ".aac", ".flac", ".mp4", ".mov",
 
 
 def default_store_root(domain: str | None = None) -> Path:
-    shared = os.environ.get("CAPLIN_PEDAGOGY_STUDIO_STORE")
+    shared = os.environ.get("KYNLO_PEDAGOGY_STUDIO_STORE")
     if shared:
         return Path(shared).expanduser()
-    key = {"caplin": "CAPLIN_TUTOR_STORE", "pedagogy": "THEORY_PEDAGOGY_STORE"}.get(domain)
+    key = {"form": "KYNLO_TUTOR_STORE", "pedagogy": "THEORY_PEDAGOGY_STORE"}.get(domain)
     configured = os.environ.get(key) if key else None
-    return Path(configured).expanduser() if configured else Path.home() / ".local/share/caplin-theory-pedagogy-studio"
+    return Path(configured).expanduser() if configured else Path.home() / ".local/share/kynlo-music-theory-studio"
 
 
 def default_all_store_roots(domain: str = "all") -> list[Path]:
     # Existing recipients can opt into their legacy stores explicitly; never
     # discover a course or learned-data folder merely because it exists.
     candidates = [default_store_root(domain if domain != "all" else None)]
-    keys = ("CAPLIN_TUTOR_STORE", "THEORY_PEDAGOGY_STORE") if domain == "all" else (("CAPLIN_TUTOR_STORE",) if domain == "caplin" else ("THEORY_PEDAGOGY_STORE",))
+    keys = ("KYNLO_TUTOR_STORE", "THEORY_PEDAGOGY_STORE") if domain == "all" else (("KYNLO_TUTOR_STORE",) if domain == "form" else ("THEORY_PEDAGOGY_STORE",))
     for key in keys:
         configured = os.environ.get(key)
         if configured:

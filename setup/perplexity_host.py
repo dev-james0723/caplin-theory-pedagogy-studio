@@ -15,9 +15,9 @@ import zipfile
 
 
 REPO = Path(__file__).resolve().parents[1]
-REPOSITORY_URL = "https://github.com/dev-james0723/caplin-theory-pedagogy-studio"
-PLUGIN_PATH = "plugins/caplin-theory-pedagogy-studio"
-PLUGIN_NAME = "caplin-theory-pedagogy-studio"
+REPOSITORY_URL = "https://github.com/kynlo-labs/kynlo-music-theory-studio"
+PLUGIN_PATH = "plugins/kynlo-music-theory-studio"
+PLUGIN_NAME = "kynlo-music-theory-studio"
 PLUGINS_URL = "https://www.perplexity.ai/plugins"
 IMPORT_DOC = "https://www.perplexity.ai/help-center/en/articles/2026100802-create-or-upload-a-custom-plugin"
 CLI_DOC = "https://www.perplexity.ai/help-center/en/articles/2026121102-use-computer-from-your-terminal-with-the-perplexity-cli"
@@ -75,7 +75,7 @@ def _package(repo_root: Path) -> tuple[Path, dict, list[tuple[Path, int]]]:
         raise ValueError("portable plugin folder is missing or unsafe")
     manifest = json.loads(_child(root, "plugin.json").read_text(encoding="utf-8"))
     if not isinstance(manifest, dict) or manifest.get("name") != PLUGIN_NAME:
-        raise ValueError("the package is not Caplin Theory Pedagogy Studio")
+        raise ValueError("the package is not Kynlo Labs — Music Theory Studio")
     version = manifest.get("version")
     description = manifest.get("description", "")
     if not isinstance(version, str) or not VERSION_PATTERN.fullmatch(version):
@@ -107,7 +107,7 @@ def _package(repo_root: Path) -> tuple[Path, dict, list[tuple[Path, int]]]:
         raise ValueError("package exceeds the Perplexity 20 MB uncompressed limit")
     skills = [_skill_name(path) for path in sorted((root / "skills").glob("*/SKILL.md"))]
     if (not skills or len(skills) > MAX_SKILLS or len(set(skills)) != len(skills)
-            or not {"setup", "caplin-studio"}.issubset(skills)):
+            or not {"setup", "kynlo-studio"}.issubset(skills)):
         raise ValueError("required Studio skills missing or duplicated, or too many skills")
     if sum(relative.name == "SKILL.md" for relative, _ in files) != len(skills):
         raise ValueError("unexpected nested skill manifest")
@@ -164,7 +164,7 @@ def inspect_perplexity(repo_root: str | Path = REPO, *, device: str = "here") ->
         "steps": [
             "Sign into Perplexity Computer and confirm your plan and any organization plugin permissions.",
             "Open Plugins, select Add custom, then Import plugin from GitHub; use the version-matching public plugin folder URL, or Upload plugin or skill with the prepared ZIP.",
-            "Verify the Studio plugin appears under Installed and contains caplin-studio and setup. For an existing copy, use More actions → Replace file and review the proposed update before proceeding.",
+            "Verify the Studio plugin appears under Installed and contains kynlo-studio and setup. For an existing copy, use More actions → Replace file and review the proposed update before proceeding.",
             "Select this computer's local execution device using /devices in a Computer session. The CLI can start on this device with --device here. Do not run Studio setup on Perplexity Cloud.",
             "Invoke the Studio setup skill and paste the matching English or Traditional Chinese Setup Prompt; complete any user-owned local permissions and runtime checks.",
         ],

@@ -1,6 +1,6 @@
 # Support
 
-Caplin Theory Pedagogy Studio is published by James Au. Use [GitHub Issues](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/issues) for setup questions, reproducible errors, correction requests, and accessibility feedback.
+Kynlo Labs — Music Theory Studio is published by Kynlo Labs. Use [GitHub Issues](https://github.com/kynlo-labs/kynlo-music-theory-studio/issues) for setup questions, reproducible errors, correction requests, and accessibility feedback.
 
 For a setup or renderer issue, include only the information needed to reproduce it:
 
@@ -12,4 +12,4 @@ For a setup or renderer issue, include only the information needed to reproduce 
 
 GitHub issue reports may be public. Keep keys, account information, private course materials, personal recordings, and sensitive documents out of issue reports and attachments. For a sensitive privacy concern, open a general inquiry requesting a suitable follow-up channel without including confidential information.
 
-Read the [project documentation](https://github.com/dev-james0723/caplin-theory-pedagogy-studio), [privacy policy](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/blob/main/PRIVACY.md), and [terms of use](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/blob/main/TERMS.md) before sharing material for support.
+Read the [project documentation](https://github.com/kynlo-labs/kynlo-music-theory-studio), [privacy policy](https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/PRIVACY.md), and [terms of use](https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/TERMS.md) before sharing material for support.

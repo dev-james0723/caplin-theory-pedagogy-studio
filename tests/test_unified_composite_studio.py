@@ -14,18 +14,18 @@ import search_knowledge
 class UnifiedCompositeStudioTests(unittest.TestCase):
     def test_frontmatter_and_both_lineages_present(self):
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-        self.assertIn("name: caplin-theory-pedagogy-studio", skill)
-        self.assertIn('version: "1.1.1"', skill)
-        self.assertIn("JAMES-SPOKEN-SCRIPT", skill)
-        self.assertIn("JAMES-PPT-NO-CORNER-CHROME", skill)
+        self.assertIn("name: kynlo-music-theory-studio", skill)
+        self.assertIn('version: "1.2.0"', skill)
+        self.assertIn("KYNLO-SPOKEN-SCRIPT", skill)
+        self.assertIn("KYNLO-PPT-NO-CORNER-CHROME", skill)
         self.assertIn("MOCHI-WB-V3-20261129", skill)
         self.assertIn("R005", skill)
         self.assertIn("R006", skill)
         self.assertIn("BI′", skill)
         self.assertIn("self-proof.pdf", skill)
 
-    def test_unified_search_finds_bundled_caplin_knowledge_maps(self):
-        hits = search_knowledge.rank("continuation fragmentation", domain="caplin")
+    def test_unified_search_finds_bundled_form_knowledge_maps(self):
+        hits = search_knowledge.rank("continuation fragmentation", domain="form")
         self.assertTrue(len(hits) > 0)
         self.assertTrue(any("knowledge-pages-" in h.path.name for h in hits))
 

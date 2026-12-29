@@ -7,7 +7,7 @@ import numpy as np
 from music21 import converter, chord, note
 
 DEFAULT_INDEX = Path(os.environ.get(
-    "CAPLIN_REPERTOIRE_INDEX", "~/.local/share/caplin-form-tutor/repertoire/index.json"
+    "KYNLO_REPERTOIRE_INDEX", "~/.local/share/kynlo-form-tutor/repertoire/index.json"
 )).expanduser()
 SCHEMA=1
 

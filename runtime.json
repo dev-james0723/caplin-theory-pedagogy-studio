@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "installation_revision": "2026-12-29-portable-1.1.0",
-  "framework_root": "~/.local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework",
-  "framework_repository": "https://github.com/dev-james0723/tutor-framework",
+  "framework_root": "~/.local/share/kynlo-music-theory-studio/runtime/tutor-framework",
+  "framework_repository": "https://github.com/kynlo-labs/tutor-framework",
   "framework_commit": "4962379278ade82269e72fe901cfde51c73ca688",
   "framework_tree": "0627f83a80a6becff61ec00732e3fc08cb91bbf5",
   "python_runtime": "~/.local/share/theory-pedagogy-assistant-runtime/.venv/bin/python",
   "notes": "Recipe for recipient-local configuration; verify pinned checkout and runtime before use.",
-  "assignment_framework_root": "~/.local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework-assignment",
+  "assignment_framework_root": "~/.local/share/kynlo-music-theory-studio/runtime/tutor-framework-assignment",
   "assignment_framework_commit": "8a4635e5cbef4058444a906e27d606cb952e4ecb",
   "assignment_framework_tree": "2f145e0da7f523bdba3ee9d50986fa2aedd02e42",
   "assignment_patch": "assignment-engine-portability.patch"

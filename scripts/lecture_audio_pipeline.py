@@ -103,13 +103,13 @@ def local_model_only(fname, *args, **kwargs):
 
 segmenter.get_file = local_model_only
 result = segmenter.Segmenter(detect_gender=False)(sys.argv[1])
-print("CAPLIN_SEGMENTS=" + json.dumps(result))
+print("KYNLO_SEGMENTS=" + json.dumps(result))
 '''
     proc = _run([str(python), "-c", code, str(audio_path), str(model_path), SEGMENTER_MODEL_NAME], timeout=240)
     if proc.returncode != 0:
         raise RuntimeError(f"segmentation failed: {proc.stderr.strip()[-500:]}")
     marker = next(
-        (line for line in reversed(proc.stdout.splitlines()) if line.startswith("CAPLIN_SEGMENTS=")),
+        (line for line in reversed(proc.stdout.splitlines()) if line.startswith("KYNLO_SEGMENTS=")),
         None,
     )
     if marker is None:

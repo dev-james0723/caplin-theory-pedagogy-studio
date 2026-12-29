@@ -7,8 +7,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE_ROOTS = {
     "score-harmony-analyzer": "runtime-sources/score-harmony-analyzer",
-    "james-simplistic-ppt-skill": "runtime-sources/james-simplistic-ppt-skill",
-    "james-spoken-script": "runtime-sources/james-spoken-script",
+    "kynlo-presentation-studio": "runtime-sources/kynlo-presentation-studio",
+    "kynlo-spoken-script": "runtime-sources/kynlo-spoken-script",
     "whiteboard-video": "runtime-sources/simon-skills/whiteboard-video",
     "video-common": "runtime-sources/simon-skills/video-common",
     "mochi-node-lock": "runtime-sources/mochi-node-lock",
@@ -49,6 +49,6 @@ for folder in ('plugins','setup'):
             entries.append(record(p))
 entries.sort(key=lambda item:item['source'])
 assert len({item['source'] for item in entries})==len(entries)
-manifest={'studio_version':'1.1.1','upstream_base_commit':'bf7b30f4bed36cec0f00e286d524ada923688c00','upstream_base_tree':'47c83ce9551291fd1137a8908fad1fe7fec502a2','external_assets':json.loads((ROOT/'setup/external-assets.json').read_text())['assets'],'files':entries}
+manifest={'studio_version':'1.2.0','upstream_base_commit':'b80b192a418a8fd856de5902fcccfd69ad9a70b4','upstream_base_tree':'f97b4d031e20e92f290f4459628d6b9dd1a0e3d8','external_assets':json.loads((ROOT/'setup/external-assets.json').read_text())['assets'],'files':entries}
 (ROOT/'setup/source-package-manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
 print('Verified manifest sources:',len(entries),'bytes:',sum(e['size'] for e in entries))

@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "title": "Listening and looking · visual sample",
+  "style": "opensource",
+  "theme": "ed-white-red",
+  "slides": [
+    {
+      "id": "editorial-cover",
+      "title": "A closer look",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "red-bar",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            68,
+            56,
+            5,
+            76
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "section",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            88,
+            56,
+            950,
+            25
+          ],
+          "size": 16,
+          "text": "KYNLO LABS / PRESENTATION  /  01",
+          "color": "accent"
+        },
+        {
+          "id": "hero",
+          "type": "text",
+          "style": "title",
+          "box": [
+            80,
+            204,
+            1080,
+            120
+          ],
+          "size": 75,
+          "text": "A closer look"
+        },
+        {
+          "id": "sub",
+          "type": "text",
+          "style": "body",
+          "box": [
+            82,
+            364,
+            1000,
+            80
+          ],
+          "size": 30,
+          "text": "Listen, observe, then explain."
+        },
+        {
+          "id": "bottom-rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            80,
+            568,
+            1120,
+            1
+          ],
+          "fill": "none",
+          "stroke": "paperTint",
+          "stroke_width": 1
+        }
+      ]
+    },
+    {
+      "id": "editorial-columns",
+      "title": "Two perspectives",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "red-bar",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            68,
+            56,
+            5,
+            76
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "section",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            88,
+            56,
+            950,
+            25
+          ],
+          "size": 16,
+          "text": "FIELD NOTE  /  02",
+          "color": "accent"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            88,
+            151,
+            1050,
+            92
+          ],
+          "size": 52,
+          "text": "Two perspectives"
+        },
+        {
+          "id": "rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            80,
+            278,
+            1120,
+            1
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 1
+        },
+        {
+          "id": "left-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            80,
+            322,
+            480,
+            30
+          ],
+          "size": 16,
+          "text": "01  /  LISTEN",
+          "color": "accent"
+        },
+        {
+          "id": "right-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            690,
+            322,
+            480,
+            30
+          ],
+          "size": 16,
+          "text": "02  /  READ",
+          "color": "accent"
+        },
+        {
+          "id": "left-body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            80,
+            384,
+            475,
+            95
+          ],
+          "size": 29,
+          "text": "What sounds stable?"
+        },
+        {
+          "id": "right-body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            690,
+            384,
+            475,
+            95
+          ],
+          "size": 29,
+          "text": "What does the score show?"
+        }
+      ]
+    },
+    {
+      "id": "editorial-compare",
+      "title": "Observation and support",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "red-bar",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            68,
+            56,
+            5,
+            76
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "section",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            88,
+            56,
+            950,
+            25
+          ],
+          "size": 16,
+          "text": "FIELD NOTE  /  03",
+          "color": "accent"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            88,
+            145,
+            1050,
+            92
+          ],
+          "size": 50,
+          "text": "Observation and support"
+        },
+        {
+          "id": "comparison",
+          "type": "table",
+          "box": [
+            80,
+            284,
+            1120,
+            250
+          ],
+          "rows": [
+            [
+              "Observation",
+              "Evidence"
+            ],
+            [
+              "A sound stands out",
+              "Locate the relevant note"
+            ],
+            [
+              "A pattern repeats",
+              "Compare the phrases"
+            ]
+          ],
+          "header": true,
+          "size": 22
+        }
+      ]
+    }
+  ]
+}

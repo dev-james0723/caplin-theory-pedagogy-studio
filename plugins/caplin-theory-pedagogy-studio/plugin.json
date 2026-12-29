@@ -50,7 +50,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Adds recipient-local Setup and portability checks to the unified Caplin and theory pedagogy workflows. Includes companion source installers and pinned runtime guidance, separates local and optional external audio paths, and records reproducible component verification. Platform-specific runtimes remain subject to setup and validation. Setup now opens the offline interactive tutorial with example prompts for all nine workflows, including illustrated Mochi lessons. The native Mochi route requires a fresh supported-host pilot before claiming video readiness."
+        "release_notes": "Adds recipient-local Setup and portability checks to the unified Caplin and theory pedagogy workflows. Includes companion source installers and pinned runtime guidance, separates local and optional external audio paths, and records reproducible component verification. Platform-specific runtimes remain subject to setup and validation. Setup now opens the offline English/Traditional Chinese interactive tutorial with example prompts for all nine workflows, including illustrated Mochi lessons. The native Mochi route requires a fresh supported-host pilot before claiming video readiness."
       }
     }
   },

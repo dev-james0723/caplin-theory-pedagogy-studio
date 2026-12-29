@@ -39,16 +39,16 @@
     },
     {
       "source": "README.md",
-      "size": 8604,
-      "sha256": "3a028bc058d1323d07cbd1fcd741fb593013d22fb7472981ac6e9cb34dd5615c",
+      "size": 8666,
+      "sha256": "864b1f2309de0dd10c6f31bc694ae86d2a24846480084ff2ba25d3b74b0a3fea",
       "executable": false,
       "package": "studio",
       "target": "README.md"
     },
     {
       "source": "README.zh-Hant.md",
-      "size": 4764,
-      "sha256": "f36c0eec83729002eb07c93da86780c69a06aa300d95147e05ef2a1b52c59e14",
+      "size": 4855,
+      "sha256": "5526c026fe5f55c14444d177b497ff35f593efff370ac5db84e103b54fe415dd",
       "executable": false,
       "package": "studio",
       "target": "README.zh-Hant.md"
@@ -275,11 +275,19 @@
     },
     {
       "source": "guide/index.html",
-      "size": 34342,
-      "sha256": "1ab8347ffd1e581ee16842a50cd4eb4be45b8c29b37ed10a35c6157caa2c55e5",
+      "size": 56068,
+      "sha256": "301ab5a4a4f89863111babdcf7e3b474f40026e22c791fba31c78e68184d3ce8",
       "executable": false,
       "package": "guide",
       "target": "index.html"
+    },
+    {
+      "source": "guide/zh-hant.html",
+      "size": 368,
+      "sha256": "8a7688af5578fca5351f73e48fabbd8ed0c0dff65e649c8e375b9de9308a00db",
+      "executable": false,
+      "package": "guide",
+      "target": "zh-hant.html"
     },
     {
       "source": "learning-pack-runtime.json",
@@ -309,8 +317,8 @@
     },
     {
       "source": "plugins/caplin-theory-pedagogy-studio/plugin.json",
-      "size": 3852,
-      "sha256": "398635d5bf18465cd3c5640826e6364b1074ad5bef1c7b473908cfbde88a950d",
+      "size": 3880,
+      "sha256": "e6d512c7ea82f4f64ab6147453afc57d127a43d44c15862c22fe13d0a42c6058",
       "executable": false
     },
     {
@@ -321,8 +329,8 @@
     },
     {
       "source": "plugins/caplin-theory-pedagogy-studio/skills/setup/SKILL.md",
-      "size": 5020,
-      "sha256": "2cff0e7974da7314613f60cf90fad700808fdd078667f2195b734d3546ae75e4",
+      "size": 5217,
+      "sha256": "edb4242bcf76f1fbe5346c69ea286f4f6260b4f6a14b54f4a1ff888a82acc6d2",
       "executable": false
     },
     {
@@ -2867,14 +2875,20 @@
     },
     {
       "source": "setup/RELEASE_CHECKLIST.md",
-      "size": 4129,
-      "sha256": "77ef465326947ba8880cfd0f224db00574a2c909b2390eeabd16ef6d74d5c146",
+      "size": 4261,
+      "sha256": "7579b78b54369c65536f2b30b38ce6734c36d4232d110ceb4f762d2350d195d8",
       "executable": false
     },
     {
       "source": "setup/SETUP_PROMPT.md",
       "size": 3237,
       "sha256": "3db7e0dec1285f2edeb28a6cdb6f29f0e7658ce9973ebd7ac5e1b63d534f9e7c",
+      "executable": false
+    },
+    {
+      "source": "setup/SETUP_PROMPT.zh-Hant.md",
+      "size": 3121,
+      "sha256": "85a1c9fce5b8a67ac74b3e6214d2ca7a195642107616158db7aa08fa66d800ea",
       "executable": false
     },
     {
@@ -2891,8 +2905,8 @@
     },
     {
       "source": "setup/install_sources.py",
-      "size": 9972,
-      "sha256": "3a332156ecbb77dfa9b34723491eb614a24f4cfd18a9fa337795feced79e819f",
+      "size": 10243,
+      "sha256": "e230968ca16683c270ba6535f67df14e503c8a3fcee94d7147e3a025f845708f",
       "executable": false
     },
     {
@@ -2903,8 +2917,8 @@
     },
     {
       "source": "setup/test_install_sources.py",
-      "size": 2249,
-      "sha256": "799c57353dce0152766c225b820bb3a184c83fbaf9201198e080e2a2eed73438",
+      "size": 2925,
+      "sha256": "b979bdc7ded82a97492591292ea0488f0de76f445c4d9d34f36980bda467e1c2",
       "executable": false
     },
     {

@@ -6,9 +6,9 @@
 
 ## 安裝 v1.1.0
 
-分享本 GitHub repository 連同 [英文 Setup Prompt](setup/SETUP_PROMPT.md)。用戶可在 Codex 登記 marketplace 並安裝 `caplin-theory-pedagogy-studio@caplin-theory-studio`，然後在本機對話執行 Setup skill。安裝程序會開啟 [互動式 HTML 教材](guide/index.html)，介紹九個功能及 Mochi Video 用法，並引導用戶以自己的 Google Gemini API key 進行選擇性的音訊分析。
+分享本 GitHub repository 連同 [繁體中文 Setup Prompt](setup/SETUP_PROMPT.zh-Hant.md) 或 [英文 Setup Prompt](setup/SETUP_PROMPT.md)。用戶可在 Codex 登記 marketplace 並安裝 `caplin-theory-pedagogy-studio@caplin-theory-studio`，然後在本機對話執行 Setup skill。安裝程序會開啟 [互動式 HTML 教材](guide/index.html)，介紹九個功能及 Mochi Video 用法，並引導用戶以自己的 Google Gemini API key 進行選擇性的音訊分析。
 
-手動安裝：先下載核實版本，再於 repository 根目錄執行 `python3 -B setup/install_sources.py --install --only guide --open-guide`，跟住 `python3 -B setup/install_sources.py --install`，按 [runtime 指引](setup/runtime-installation.md) 完成所有依賴及實際驗收。完整 Mochi 影片路徑需要兼容 macOS 及新的 pilot 驗證。
+手動安裝：先下載核實版本，再於 repository 根目錄執行 `python3 -B setup/install_sources.py --install --only guide --open-guide --guide-language zh-Hant-HK`，跟住 `python3 -B setup/install_sources.py --install`，按 [runtime 指引](setup/runtime-installation.md) 完成所有依賴及實際驗收。完整 Mochi 影片路徑需要兼容 macOS 及新的 pilot 驗證。
 
 
 ## 核心整合能力

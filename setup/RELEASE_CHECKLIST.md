@@ -6,7 +6,7 @@ The public repository baseline was commit `86b9809764626b18db56be22e46d59a8ef62b
 
 | Capability | Observed evidence |
 |---|---|
-| Core Studio | 393 source manifest files verified; isolated source installer and 107/107 local Studio regression tests passed, plus four installer tests. |
+| Core Studio | Source manifest files verified; isolated source installer and 107/107 local Studio regression tests passed, plus five installer tests. |
 | Assignment Proof Engine | Separate public framework `8a4635e`; 10 integration tests passed, including accurate mode and actual separate PDFs. |
 | Musical printed-score OMR | Real Audiveris 5.11.0 on original synthetic fixture: 6 measures, 15 note events, 60 pitches exactly matched the source. Patched headless macOS batch route; `processed_review_required` retained. Text OCR needs compatible legacy Tesseract language data; no text OCR pass claimed. |
 | Offline ASR | Actual faster-whisper-small local inference on a synthetic spoken passage; all three sentences matched, 7.55 seconds and three segments. |
@@ -14,7 +14,7 @@ The public repository baseline was commit `86b9809764626b18db56be22e46d59a8ef62b
 | Google Gemini Audio | One authorized live request with original two-second test signal, model `gemini-3.8-flash`, HTTP 200, zero invented piece candidates, one candidate performance observation and no false score verification. No credential printed. |
 | Presentation | 23/23 local regression tests with retained PptxGenJS 4.0.1 MIT CJS artifact and isolated JSZip runtime, no resolvable `image-size`; editable PPTX and 15-theme gallery checked. A clean recipient network/npm install remains to be separately validated. |
 | Mochi | Actual v1.1.0 doctor ready: pinned Chromium 1243 and local enhanced Nora voice quality 2. Fresh playable pilot deferred at publisher direction because external scratch reservation could not be admitted. Do not claim a full video acceptance pass. |
-| Interactive HTML tutorial | UI Arsenal reference-driven implementation; headless Chromium checked at 1440×900, 1180×820, 768×1024, 440×956 and 390×844. All nine sections, ten clipboard copy buttons, mobile nav, keyboard-accessible five-pose storyboard, local images and no network requests passed. |
+| Interactive HTML tutorial | Bilingual English/Traditional Chinese UI Arsenal reference-driven implementation; headless Chromium checked at 1440×900, 1180×820, 768×1024, 440×956 and 390×844. All nine bilingual sections, twenty actual English/Traditional Chinese clipboard checks, direct language URL, reversible language switch, mobile navigation, five-pose keyboard-accessible storyboard, local images and no network requests passed. |
 
 ## Public directory publication
 

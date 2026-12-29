@@ -157,6 +157,7 @@ def main() -> int:
     parser.add_argument("--font-source", type=Path, help="reuse a locally available exact pinned Mochi font")
     parser.add_argument("--only", choices=tuple(DESTINATIONS), action="append")
     parser.add_argument("--open-guide", action="store_true", help="open the installed offline usage guide")
+    parser.add_argument("--guide-language", choices=("en", "zh-Hant-HK"), help="open the guide in the chosen language")
     args = parser.parse_args()
     try:
         manifest = verify_manifest()
@@ -167,11 +168,14 @@ def main() -> int:
         selected = list(dict.fromkeys(args.only or DESTINATIONS))
         results = [install_package(manifest, name, home, framework, interpreter, assignment, args.font_source) for name in selected] if args.install else []
         guide = home / DESTINATIONS["guide"] / "index.html"
-        guide_result = {"path": str(guide), "open_requested": args.open_guide, "open_dispatched": False}
+        guide_url = guide.resolve().as_uri()
+        if args.guide_language:
+            guide_url += "?lang=" + args.guide_language
+        guide_result = {"path": str(guide), "language": args.guide_language, "open_requested": args.open_guide, "open_dispatched": False}
         if args.open_guide:
             guide_state = next((row["status"] for row in results if row["package"] == "guide"), None)
             if guide.is_file() and guide_state in {None, "already_matches", "installed_sources"}:
-                guide_result["open_dispatched"] = bool(webbrowser.open(guide.resolve().as_uri(), new=2))
+                guide_result["open_dispatched"] = bool(webbrowser.open(guide_url, new=2))
         report = {"source_version": manifest["studio_version"],
                   "upstream_base_commit": manifest["upstream_base_commit"],
                   "verified_source_files": len(manifest["files"]),

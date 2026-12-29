@@ -6,7 +6,7 @@
 
 ## Install v1.1.0
 
-**Share this repository and the [English Setup Prompt](setup/SETUP_PROMPT.md).** The setup skill guides full desktop installation, opens the illustrated [interactive learning guide](guide/index.html), configures the local runtimes and asks the user to enter their own optional Google Gemini key securely in their Terminal.
+**Share this repository and the [English Setup Prompt](setup/SETUP_PROMPT.md) or [繁體中文 Setup Prompt](setup/SETUP_PROMPT.zh-Hant.md).** The setup skill guides full desktop installation, opens the illustrated [interactive learning guide](guide/index.html), configures the local runtimes and asks the user to enter their own optional Google Gemini key securely in their Terminal.
 
 For a published GitHub release, register its marketplace and install the Studio:
 

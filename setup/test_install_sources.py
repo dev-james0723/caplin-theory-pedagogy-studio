@@ -36,6 +36,16 @@ class InstallerTests(unittest.TestCase):
                 display.assert_called_once_with(path.resolve().as_uri(),new=2)
                 self.assertTrue(path.is_file())
 
+    def test_open_guide_can_start_in_traditional_chinese(self):
+        with tempfile.TemporaryDirectory() as td:
+            home=Path(td)
+            argv=['install_sources.py','--install','--only','guide','--open-guide','--guide-language','zh-Hant-HK','--home',td]
+            with patch('sys.argv',argv), patch.object(installer.webbrowser,'open',return_value=True) as display:
+                self.assertEqual(installer.main(),0)
+                path=home/installer.DESTINATIONS['guide']/'index.html'
+                display.assert_called_once_with(path.resolve().as_uri()+'?lang=zh-Hant-HK',new=2)
+                self.assertTrue((path.parent/'zh-hant.html').is_file())
+
     def test_unverified_font_is_rejected_without_download(self):
         with tempfile.TemporaryDirectory() as td:
             path=Path(td)/'font.ttf'; path.write_bytes(b'invalid')

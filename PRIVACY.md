@@ -1,12 +1,12 @@
 # Privacy policy
 
-**Caplin Theory Pedagogy Studio v1.1.0**
+**Caplin Theory Pedagogy Studio v1.1.1**
 
 Publisher: James Au
 
 ## Scope
 
-Caplin Theory Pedagogy Studio is a desktop-only music theory and education plugin. Its Studio workflow runs in the user's ChatGPT or Codex desktop session and uses local tools installed on the user's computer. This policy explains the data handled by Studio. OpenAI and the optional third-party providers have their own privacy notices and service terms.
+Caplin Theory Pedagogy Studio is a desktop-only music theory and education plugin. Its Studio workflow uses the recipient's supported local ChatGPT/Codex, Claude Code or Perplexity Computer environment and tools on the recipient's computer. This policy explains the data handled by Studio. OpenAI and the optional third-party providers have their own privacy notices and service terms.
 
 ## Information used and why
 
@@ -16,7 +16,7 @@ With an explicit request to retain material, Studio may build or update the user
 
 ## Local processing and optional external services
 
-The local Studio engines read user-authorized paths and write artifacts and learning records to user-owned locations. The packaged Studio does not operate a publisher-hosted content-processing server. ChatGPT or Codex may process the user's interaction separately under OpenAI's applicable terms and privacy controls. See [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/).
+The local Studio engines read user-authorized paths and write artifacts and learning records to user-owned locations. Optional cross-client setup changes only the selected local plugin marketplace and skill registrations after the user opts in; account-side plugin imports and local-device access occur under the respective client's permissions. The packaged Studio does not operate a publisher-hosted content-processing server. The selected AI host may process the user's interaction under its own applicable terms and privacy controls. See [OpenAI](https://openai.com/policies/privacy-policy/), [Anthropic](https://www.anthropic.com/legal/privacy), and [Perplexity](https://www.perplexity.ai/hub/legal/privacy-policy) privacy policies.
 
 Some generated presentation HTML uses third-party web fonts or visual libraries and may connect to those providers when the file is opened. The Studio usage guide itself uses local assets. Review the generated deck before sharing it.
 

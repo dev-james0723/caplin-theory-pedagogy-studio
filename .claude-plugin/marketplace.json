@@ -1,0 +1,16 @@
+{
+  "name": "caplin-theory-studio",
+  "owner": {
+    "name": "James Au"
+  },
+  "description": "Caplin Theory Pedagogy Studio for classical form and music theory education.",
+  "version": "1.1.1",
+  "plugins": [
+    {
+      "name": "caplin-theory-pedagogy-studio",
+      "source": "./plugins/caplin-theory-pedagogy-studio",
+      "description": "Music theory tutoring and guided setup for local score, audio, learning-pack and teaching-artifact workflows.",
+      "category": "education"
+    }
+  ]
+}

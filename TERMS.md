@@ -1,6 +1,6 @@
 # Terms of use
 
-**Caplin Theory Pedagogy Studio v1.1.0**
+**Caplin Theory Pedagogy Studio v1.1.1**
 
 Publisher: James Au
 

@@ -1,0 +1,19 @@
+{
+  "name": "caplin-theory-pedagogy-studio",
+  "displayName": "Caplin Theory Pedagogy Studio",
+  "version": "1.1.1",
+  "description": "Caplin classical form tutoring, evidence-grounded music theory pedagogy, and guided setup for local score, audio, learning-pack and teaching-artifact workflows.",
+  "author": {
+    "name": "James Au"
+  },
+  "homepage": "https://github.com/dev-james0723/caplin-theory-pedagogy-studio",
+  "repository": "https://github.com/dev-james0723/caplin-theory-pedagogy-studio",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "music theory",
+    "Caplin",
+    "pedagogy",
+    "MusicXML",
+    "tutoring"
+  ]
+}

@@ -16,7 +16,7 @@ class VideoCompilerContract(unittest.TestCase):
     def test_skill_keeps_whiteboard_and_mochi(self):
         self.assertIn("whiteboard-video",SKILL);self.assertIn("Mochi",SKILL)
     def test_version_is_3_4_1(self):
-        self.assertIn('version: "1.1.0"',SKILL)
+        self.assertIn('version: "1.1.1"',SKILL)
         self.assertIn("3.4.1",SKILL)
 
 if __name__=="__main__":unittest.main()

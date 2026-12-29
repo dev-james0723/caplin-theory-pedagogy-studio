@@ -10,7 +10,7 @@ import install_sources as installer
 class InstallerTests(unittest.TestCase):
     def test_verified_manifest_has_all_required_packages(self):
         manifest = installer.verify_manifest()
-        self.assertEqual(manifest['studio_version'], '1.1.0')
+        self.assertEqual(manifest['studio_version'], '1.1.1')
         self.assertEqual({e.get('package') for e in manifest['files']} - {None}, set(installer.DESTINATIONS))
 
     def test_guide_install_is_idempotent_and_preserves_local_edits(self):

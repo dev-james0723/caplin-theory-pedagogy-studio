@@ -4,18 +4,28 @@
 
 **Caplin & Theory Pedagogy Studio** is James Au's unified 2-in-1 composite AI agent skill merging **Caplin Classical Form Private Tutor (`caplin-form-tutor` v3.7)** and **IU Music Theory Pedagogy Assistant (`theory-pedagogy-assistant`)** into one cohesive music-theory analysis, pedagogy, symbolic/audio artifact, learning-pack, presentation, and whiteboard-video studio.
 
-## Install v1.1.0
+## Install v1.1.1
 
 **Share this repository and the [English Setup Prompt](setup/SETUP_PROMPT.md) or [繁體中文 Setup Prompt](setup/SETUP_PROMPT.zh-Hant.md).** The setup skill guides full desktop installation, opens the illustrated [interactive learning guide](guide/index.html), configures the local runtimes and asks the user to enter their own optional Google Gemini key securely in their Terminal.
 
 For a published GitHub release, register its marketplace and install the Studio:
 
 ```sh
-codex plugin marketplace add dev-james0723/caplin-theory-pedagogy-studio --ref v1.1.0
+codex plugin marketplace add dev-james0723/caplin-theory-pedagogy-studio --ref v1.1.1
 codex plugin add caplin-theory-pedagogy-studio@caplin-theory-studio
 ```
 
-If the release tag has not been created yet, use `--ref main` only after verifying that main contains the v1.1.0 manifest. In desktop Codex or ChatGPT, select the installed plugin and paste the setup prompt. The setup agent downloads the repository, verifies its manifest, opens the tutorial, installs source companions and follows [the runtime installation guide](setup/runtime-installation.md). Advanced components require their platform-specific local runtimes; full Mochi video generation requires compatible macOS and a verified pilot. Optional Gemini audio uses the recipient's own key and explicit recording authorization.
+If the release tag has not been created yet, use `--ref main` only after verifying that main contains the v1.1.1 manifest. In desktop Codex or ChatGPT, select the installed plugin and paste the setup prompt. The setup agent downloads the repository, verifies its manifest, opens the tutorial, installs source companions and follows [the runtime installation guide](setup/runtime-installation.md). Advanced components require their platform-specific local runtimes; full Mochi video generation requires compatible macOS and a verified pilot. Optional Gemini audio uses the recipient's own key and explicit recording authorization.
+
+### Cross-client one-click local setup
+
+From the verified checkout, inspect the selected installed AI clients first:
+
+```sh
+python3 -B setup/install_hosts.py --host codex --host claude-code --host perplexity-computer
+```
+
+With the recipient's approval, append `--install` to the selected hosts. The adapter installs and verifies supported local Codex/Claude Code clients without overwriting a conflicting marketplace. For Claude Code directly, use `claude plugin install caplin-theory-pedagogy-studio --marketplace 'dev-james0723/caplin-theory-pedagogy-studio#v1.1.1'` after the release tag exists, then invoke `/caplin-theory-pedagogy-studio:setup`. For Perplexity Computer, follow [the portable plugin import and local-device setup](setup/perplexity-computer.md); any account-side import must use its own authorized interface. One-click local setup still respects the user's chosen host, permissions and private credentials.
 
 For manual local setup from the verified checkout:
 
@@ -89,6 +99,6 @@ PYTHONPATH=. python3 -m unittest discover -s tests -p "test_*.py" -v
 
 Private course recordings, Canvas exports, student transcripts, and full copyrighted textbooks remain strictly outside this repository in `~/.local/share/caplin-theory-pedagogy-studio/`, `~/.local/share/caplin-form-tutor/`, `~/.local/share/theory-pedagogy-assistant/`, and `theory-pedagogy-assistant-private-kb`.
 
-## v1.1.0 portability candidate
+## Runtime portability (introduced in v1.1.0)
 
 The unified Studio uses two exact Tutor Framework checkouts: 4962379 for Artifact Lab and Learning Packs, and 8a4635e for the Assignment Proof Engine, with the tested accurate/challenge-mode patch. Plugin setup configures recipient-owned sources and runtimes. Google Gemini audio review remains available through the recipient’s own API key and explicit transfer authorization. Mixed speech/music spans require source review.

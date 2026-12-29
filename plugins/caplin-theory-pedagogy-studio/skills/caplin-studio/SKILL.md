@@ -5,7 +5,7 @@ description: "Guide classical form and music theory tutoring, evidence-based sco
 
 # Caplin & Theory Pedagogy Studio
 
-The official source is https://github.com/dev-james0723/caplin-theory-pedagogy-studio. When needed, use the plugin's setup skill to download and verify the official v1.1.0 source and install the recipient-local `caplin-theory-pedagogy-studio` standalone skill. Read its `SKILL.md` and relevant references from the verified local installation. Do not execute an author's personal machine paths, data or credentials. The interactive offline guide is available in the recipient's Studio guide directory.
+The official source is https://github.com/dev-james0723/caplin-theory-pedagogy-studio. When needed, use the plugin's setup skill to download and verify the official v1.1.1 source and install the recipient-local `caplin-theory-pedagogy-studio` standalone skill. Read its `SKILL.md` and relevant references from the verified local installation. Do not execute an author's personal machine paths, data or credentials. The interactive offline guide is available in the recipient's Studio guide directory.
 
 ## Choose the workflow
 

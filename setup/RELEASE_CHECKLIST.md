@@ -1,6 +1,6 @@
-# v1.1.0 release qualification
+# Release qualification and runtime evidence
 
-The public repository baseline was commit `86b9809764626b18db56be22e46d59a8ef62b1da`. This branch is a candidate until merged and tagged, and the public Plugin Directory submission remains a separate process. Maintain the local-only deployment/CI policy; there is no GitHub Actions workflow in this repository.
+The v1.1.0 public `main` merge is `bf7b30f4bed36cec0f00e286d524ada923688c00`. Independent OpenAI Plugin Directory review is still a separate process. v1.1.1 adds cross-client setup on top of that merge. The following evidence for the music workflows was obtained on v1.1.0; it is not a new clean-recipient runtime qualification. Maintain local-only CI and the protected release process.
 
 ## Current runtime evidence
 
@@ -19,6 +19,14 @@ The public repository baseline was commit `86b9809764626b18db56be22e46d59a8ef62b
 ## Public directory publication
 
 1. Finish the deferred native Mochi playable pilot when isolated scratch is available; validate visual and audio output under the current source/runtime revision. Verify external text OCR only with the compatible official language model if that capability is needed.
-2. Publish the v1.1.0 source release and verify that the GitHub website, support, privacy, and terms URLs resolve publicly. Confirm Marketplace installation on a fresh local desktop. The source installer is intentionally conservative about overwriting other installations.
+2. v1.1.0 is accessible from public GitHub `main`. The actual remote Codex marketplace installation and automatic local Traditional Chinese guide opening were exercised. A tag and formal GitHub release are separate from the merged public source. The source installer is intentionally conservative about overwriting other installations.
 3. Use the single-plugin ZIP rooted at `plugins/caplin-theory-pedagogy-studio` for the OpenAI Platform Skills-only / Desktop-only submission. Do not upload the repository or marketplace wrapper as the portal package. Verify the imported metadata, icon and skills.
 4. The candidate marketplace was registered and the actual local Codex CLI installed and enabled v1.1.0; six installed plugin files matched the candidate byte-for-byte, then the temporary test installation was removed. This validates local marketplace installation, not the public directory. The intended verified individual publisher is James Au. The plugin is free, for all available regions; optional third-party provider fees are the user's own. The authorized publisher must complete applicable attestations and respond to review requests. Submit only once the readiness gaps are resolved. Publication happens after the provider approves the exact version; no private creation, draft upload or source build is public listing evidence.
+
+## v1.1.1 cross-client setup candidate
+
+- Codex: actual local CLI registration, plugin install and inventory readback verified v1.1.1 and both skill sources. Repeat returned already installed. The host-reported manifest and both skill contents matched the checkout. Temporary test registration removed.
+- Claude Code: actual isolated configuration and plugin install, both skill manifests, version and enablement verified. Standalone link uses a verified source and preserves existing conflicting files. Repeated installation was read-only; an older disabled v1.1.0 local plugin upgraded and enabled as v1.1.1 in the isolated test.
+- Perplexity Computer: verified source-only plugin manifest and ZIP; account-side import uses the documented Plugins UI and local-device authorization. No account import or local device execution was exercised on the test host.
+- 31 setup/adapter tests and 31 scoped Studio contract/learning-pack tests passed. The 402-file source manifest and guide script verified locally. The release dashboard performs batch-level qualification.
+- v1.1.1 has no published tag or public listing until the release dashboard and provider processes finish. The deferred Mochi playable pilot and full clean-recipient runtime qualification remain open.

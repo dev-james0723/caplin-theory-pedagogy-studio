@@ -1,7 +1,7 @@
 {
-  "studio_version": "1.1.0",
-  "upstream_base_commit": "86b9809764626b18db56be22e46d59a8ef62b1da",
-  "upstream_base_tree": "3f7a296fc8de75c82237a566bd36510c4c02acaa",
+  "studio_version": "1.1.1",
+  "upstream_base_commit": "bf7b30f4bed36cec0f00e286d524ada923688c00",
+  "upstream_base_tree": "47c83ce9551291fd1137a8908fad1fe7fec502a2",
   "external_assets": [
     {
       "path": "runtime-sources/simon-skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf",
@@ -15,6 +15,12 @@
       "source": ".agents/plugins/marketplace.json",
       "size": 380,
       "sha256": "f463e07fd3fc7c31ca3e6c08556075ada1f7bea2c19cbe2c27151c8ed246260c",
+      "executable": false
+    },
+    {
+      "source": ".claude-plugin/marketplace.json",
+      "size": 499,
+      "sha256": "a9d00b143be4efda5b6551b2d3af4afa3a9014f5820b52d483780b984b806279",
       "executable": false
     },
     {
@@ -33,22 +39,22 @@
     },
     {
       "source": "PRIVACY.md",
-      "size": 4068,
-      "sha256": "a1e22ee3372f0c91207944cdf68c12220ab476940d16d69ba3a263ddf8604a6c",
+      "size": 4443,
+      "sha256": "751f2a60b6db425390acb90b56188e3f90c7edea5efcbe75795e6cc92b72f3b9",
       "executable": false
     },
     {
       "source": "README.md",
-      "size": 8666,
-      "sha256": "864b1f2309de0dd10c6f31bc694ae86d2a24846480084ff2ba25d3b74b0a3fea",
+      "size": 9608,
+      "sha256": "c3e5a10cd6e17204c7c6f8774fd2fba2b9c66959a5746d952e72e75e20003488",
       "executable": false,
       "package": "studio",
       "target": "README.md"
     },
     {
       "source": "README.zh-Hant.md",
-      "size": 4855,
-      "sha256": "5526c026fe5f55c14444d177b497ff35f593efff370ac5db84e103b54fe415dd",
+      "size": 5287,
+      "sha256": "429c6b02b4fbd9b39f9972008db136b338e7da39af7096a6f72347e39a85e499",
       "executable": false,
       "package": "studio",
       "target": "README.zh-Hant.md"
@@ -56,7 +62,7 @@
     {
       "source": "SKILL.md",
       "size": 37741,
-      "sha256": "9f6902dc4e9ff69fa65fd08a311cbec295c87cd12c3333862cc0d4015b1e1b73",
+      "sha256": "95405a5fc346a16c7f3c808c9cf3263d00f56637e7dccf01a8bcfa01f9db32bd",
       "executable": false,
       "package": "studio",
       "target": "SKILL.md"
@@ -70,7 +76,7 @@
     {
       "source": "TERMS.md",
       "size": 2391,
-      "sha256": "4d39cb5d75de9517e863416aec86c25f54751c59063b139e18e439d5eb62b101",
+      "sha256": "2ff22f141a4ae15855f9f1c0c847856d377ffc768b876ff9c631d66ca1396a69",
       "executable": false
     },
     {
@@ -275,8 +281,8 @@
     },
     {
       "source": "guide/index.html",
-      "size": 56068,
-      "sha256": "301ab5a4a4f89863111babdcf7e3b474f40026e22c791fba31c78e68184d3ce8",
+      "size": 56470,
+      "sha256": "f23026599dfd4f2a58c564141142c5ca524b2b7d233f22af5e0b8bf7c982f7f3",
       "executable": false,
       "package": "guide",
       "target": "index.html"
@@ -298,6 +304,12 @@
       "target": "learning-pack-runtime.json"
     },
     {
+      "source": "plugins/caplin-theory-pedagogy-studio/.claude-plugin/plugin.json",
+      "size": 635,
+      "sha256": "60945c5c8f5499fddb948a2f8d4ced17d5b658001deb025f02c7cc1f5b8bc6a2",
+      "executable": false
+    },
+    {
       "source": "plugins/caplin-theory-pedagogy-studio/LICENSE",
       "size": 34523,
       "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
@@ -305,8 +317,8 @@
     },
     {
       "source": "plugins/caplin-theory-pedagogy-studio/README.md",
-      "size": 743,
-      "sha256": "ecaa2b188f367658e73e69afc03ee8b2b27e0754408176c067e69c3dd72c308c",
+      "size": 1122,
+      "sha256": "21ffe122262c69262d3ba32fdd737da8d5faa51ce1e97a6066e7b0e1ececa19d",
       "executable": false
     },
     {
@@ -317,20 +329,20 @@
     },
     {
       "source": "plugins/caplin-theory-pedagogy-studio/plugin.json",
-      "size": 3880,
-      "sha256": "e6d512c7ea82f4f64ab6147453afc57d127a43d44c15862c22fe13d0a42c6058",
+      "size": 3607,
+      "sha256": "7236a0d041a6ad769f18fa786edcc28335b99330b1eef91ab31d573d8dcca782",
       "executable": false
     },
     {
       "source": "plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/SKILL.md",
       "size": 3471,
-      "sha256": "3d8278f3b01f68f69309ac587c901187cdf6d3ed8a43ac4498a42c619452ce71",
+      "sha256": "12a1da340582bd57ea37c3141dfcd70673da45f6b242f7ce5115747878dfdb6c",
       "executable": false
     },
     {
       "source": "plugins/caplin-theory-pedagogy-studio/skills/setup/SKILL.md",
-      "size": 5217,
-      "sha256": "edb4242bcf76f1fbe5346c69ea286f4f6260b4f6a14b54f4a1ff888a82acc6d2",
+      "size": 6305,
+      "sha256": "d41e281369796542f1518d5d5d5584c146312ccc950f37fb5cd511f8d03747f1",
       "executable": false
     },
     {
@@ -2875,26 +2887,26 @@
     },
     {
       "source": "setup/RELEASE_CHECKLIST.md",
-      "size": 4261,
-      "sha256": "7579b78b54369c65536f2b30b38ce6734c36d4232d110ceb4f762d2350d195d8",
+      "size": 5681,
+      "sha256": "73213acd4121d47fd298629f3b971935d9f86560d767df942d503ea77c6bef26",
       "executable": false
     },
     {
       "source": "setup/SETUP_PROMPT.md",
-      "size": 3237,
-      "sha256": "3db7e0dec1285f2edeb28a6cdb6f29f0e7658ce9973ebd7ac5e1b63d534f9e7c",
+      "size": 3976,
+      "sha256": "c331f32f887d8ecf16eb1e1d1e441c0161a355d47f99f4eee10ea3156467499a",
       "executable": false
     },
     {
       "source": "setup/SETUP_PROMPT.zh-Hant.md",
-      "size": 3121,
-      "sha256": "85a1c9fce5b8a67ac74b3e6214d2ca7a195642107616158db7aa08fa66d800ea",
+      "size": 3745,
+      "sha256": "24358d5d1eeb598ee1570ae7a2a639f3ee46b99faccbd647e854432d44fd76b7",
       "executable": false
     },
     {
       "source": "setup/build_manifest.py",
-      "size": 2875,
-      "sha256": "eb1980f6d979f101caa67decf6765c62f6feeb2b60f2bc74d0787a1cfda35500",
+      "size": 2909,
+      "sha256": "c5abde1f5c29116eb508a95458f584f3fdd089472a473cd309dca128c168642d",
       "executable": false
     },
     {
@@ -2904,9 +2916,27 @@
       "executable": false
     },
     {
+      "source": "setup/install_hosts.py",
+      "size": 13172,
+      "sha256": "753923c1fc43ff552854464fdb2744aaf8a89517fa743076d0046b398972f60e",
+      "executable": false
+    },
+    {
       "source": "setup/install_sources.py",
       "size": 10243,
       "sha256": "e230968ca16683c270ba6535f67df14e503c8a3fcee94d7147e3a025f845708f",
+      "executable": false
+    },
+    {
+      "source": "setup/perplexity-computer.md",
+      "size": 5809,
+      "sha256": "8397e11e083f93a29fe630643c6ced9d75cb0114b42575c66706200696f7e850",
+      "executable": false
+    },
+    {
+      "source": "setup/perplexity_host.py",
+      "size": 14930,
+      "sha256": "ef88d6bbe31c1625a666dd7fcef6d06a8cfc5927840bc72a28e87192a53b16b2",
       "executable": false
     },
     {
@@ -2916,9 +2946,21 @@
       "executable": false
     },
     {
+      "source": "setup/test_install_hosts.py",
+      "size": 8564,
+      "sha256": "cbc3dc75c71ed5f3640ee214885ba20a5671ad0fb14d6cf9d0ecba80308bb6f0",
+      "executable": false
+    },
+    {
       "source": "setup/test_install_sources.py",
       "size": 2925,
-      "sha256": "b979bdc7ded82a97492591292ea0488f0de76f445c4d9d34f36980bda467e1c2",
+      "sha256": "a5ab9525e14220460bd4d761f7786bd88d97a23ce7a2928b1d54b53bbff67a5c",
+      "executable": false
+    },
+    {
+      "source": "setup/test_perplexity_host.py",
+      "size": 10932,
+      "sha256": "cc760a5c61e062c5a0aa4ff8023176f25ddd50dff34485c5a445291d570feca6",
       "executable": false
     },
     {
@@ -2948,7 +2990,7 @@
     {
       "source": "tests/test_audio_score_listener_contract.py",
       "size": 4854,
-      "sha256": "fa783fa7fc2e0224bdca258bb3f9463a93c9c844adede09022090dac583b7df5",
+      "sha256": "a6a5dd10015c771c322eefd92863911828676905a0694ee4f6c9a1f72ed7476b",
       "executable": false,
       "package": "studio",
       "target": "tests/test_audio_score_listener_contract.py"
@@ -3020,7 +3062,7 @@
     {
       "source": "tests/test_learning_pack_installed.py",
       "size": 2550,
-      "sha256": "166838340a70d102c677e0f453e137afa004a6d5dd7c3cf057386fce61e60c8a",
+      "sha256": "460cae7acf0cb081d3b09905bc61929cf013515a88ac5e64aed305b7d911995c",
       "executable": false,
       "package": "studio",
       "target": "tests/test_learning_pack_installed.py"
@@ -3116,7 +3158,7 @@
     {
       "source": "tests/test_unified_composite_studio.py",
       "size": 1863,
-      "sha256": "11a55c26e5c561f3639793167b095fc80ab8d393d6da7efe145ff97242e56682",
+      "sha256": "97ec6786bcae4e6265be35fcd1abdfe1e925bacbd6b3a38563229b9c217df5c6",
       "executable": false,
       "package": "studio",
       "target": "tests/test_unified_composite_studio.py"
@@ -3124,7 +3166,7 @@
     {
       "source": "tests/test_video_compiler_contract.py",
       "size": 1027,
-      "sha256": "515563454fb20dd2a7ad81eefa9f32f58bfbb02a2159047333732356ad4e2f61",
+      "sha256": "b1c7008344cc1fdcf537ae296fbde44633b4aa003edfea3475a32ab82369ecab",
       "executable": false,
       "package": "studio",
       "target": "tests/test_video_compiler_contract.py"

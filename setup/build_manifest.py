@@ -41,7 +41,7 @@ for folder in ('agents','assets','evals','references','scripts','tests'):
 for package,relative in PACKAGE_ROOTS.items():
     for p in tree(relative):
         entries.append(record(p,package,p.relative_to(ROOT/relative).as_posix()))
-for name in ('runtime-sources/simon-skills/LICENSE','runtime-sources/assignment-engine-portability.patch','PRIVACY.md','SUPPORT.md','TERMS.md','.agents/plugins/marketplace.json','.gitattributes'):
+for name in ('runtime-sources/simon-skills/LICENSE','runtime-sources/assignment-engine-portability.patch','PRIVACY.md','SUPPORT.md','TERMS.md','.agents/plugins/marketplace.json','.claude-plugin/marketplace.json','.gitattributes'):
     entries.append(record(ROOT/name))
 for folder in ('plugins','setup'):
     for p in tree(folder):
@@ -49,6 +49,6 @@ for folder in ('plugins','setup'):
             entries.append(record(p))
 entries.sort(key=lambda item:item['source'])
 assert len({item['source'] for item in entries})==len(entries)
-manifest={'studio_version':'1.1.0','upstream_base_commit':'86b9809764626b18db56be22e46d59a8ef62b1da','upstream_base_tree':'3f7a296fc8de75c82237a566bd36510c4c02acaa','external_assets':json.loads((ROOT/'setup/external-assets.json').read_text())['assets'],'files':entries}
+manifest={'studio_version':'1.1.1','upstream_base_commit':'bf7b30f4bed36cec0f00e286d524ada923688c00','upstream_base_tree':'47c83ce9551291fd1137a8908fad1fe7fec502a2','external_assets':json.loads((ROOT/'setup/external-assets.json').read_text())['assets'],'files':entries}
 (ROOT/'setup/source-package-manifest.json').write_text(json.dumps(manifest,indent=2,ensure_ascii=False)+'\n')
 print('Verified manifest sources:',len(entries),'bytes:',sum(e['size'] for e in entries))

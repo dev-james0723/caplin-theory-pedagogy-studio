@@ -103,7 +103,7 @@ class AudioScoreListenerContractTests(unittest.TestCase):
 
     def test_release_version_is_3_6_0_rc3(self):
         text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-        self.assertIn('version: "1.1.0"', text)
+        self.assertIn('version: "1.1.1"', text)
         self.assertIn("3.6.0-rc3", text)
 
 

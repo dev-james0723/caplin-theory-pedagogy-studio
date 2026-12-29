@@ -2,16 +2,16 @@
 name: caplin-theory-pedagogy-studio
 description: "Unified Caplin Classical Form Private Tutor and IU Music Theory Pedagogy Assistant. Tutor Caplin formal functions, analyze and annotate scores, author undergraduate analytical essays with standalone adversarial self-proofs, answer IU Music Theory Pedagogy course and textbook questions from cited private KB sources (including R005 Open Music Theory v2 and R006 Hutchinson), build Goal-Driven Learning Packs, run Music Artifact Lab (MusicXML teaching contrasts, Universal Score Reader OMR, Lecture Music Mapper, offline transcription, performance recording feedback), create clean-score-first presentations via James Simplistic PPT Studio, and produce Mochi Whiteboard v3 teaching videos when requested. Automatically apply james-spoken-script (70% explanation / <=30% interaction, blue fillers, semantic colors) and JAMES-PPT-NO-CORNER-CHROME."
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   caplin_lineage: "3.7.0-mochi-whiteboard-v3 (incorporating 3.6.0-rc3 & 3.4.1 contracts)"
   pedagogy_lineage: "2026-12-09 (IU Music Theory Pedagogy + Music Artifact Lab + Presentation Studio)"
 ---
 
-# Caplin & Theory Pedagogy Studio — Unified Composite Skill (v1.1.0)
+# Caplin & Theory Pedagogy Studio — Unified Composite Skill (v1.1.1)
 
 This composite skill merges **100% of `caplin-form-tutor` (V3.7 Mochi Whiteboard)** and **`theory-pedagogy-assistant` (IU Music Theory Pedagogy + Music Artifact Lab + Presentation Studio)** into a single unified music-theory analysis, pedagogy, artifact, presentation, and whiteboard-video studio. Do not create a second Caplin Tutor or competing Theory Pedagogy engine; preserve all existing persistent stores, provenance layers, visual/musical verification gates, and the Mochi character.
 
-## Recipient-local setup (v1.1.0)
+## Recipient-local setup (v1.1.1)
 
 Use the Studio plugin's `setup` skill and its runtime installation guide to install the actual unified engine and companion source packages. Each recipient configures their own pinned Tutor Framework checkout, Python/Node environments, optional model caches and authorized course materials. Verify runtime readiness and representative end-to-end behavior for each requested component. Never copy the original author's personal knowledge stores, account keys or absolute machine configuration into a new installation.
 

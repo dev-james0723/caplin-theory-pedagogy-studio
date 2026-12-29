@@ -1,0 +1,442 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:james-presentation:slide-spec:v1",
+  "title": "James Presentation shared slide specification v1",
+  "type": "object",
+  "required": [
+    "version",
+    "title",
+    "style",
+    "slides"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "style": {
+      "enum": [
+        "academic",
+        "editorial",
+        "swiss",
+        "opensource"
+      ]
+    },
+    "theme": {
+      "enum": [
+        "academic-clean",
+        "monocle-classic",
+        "indigo-porcelain",
+        "forest-ink",
+        "kraft-paper",
+        "dune",
+        "ikb",
+        "lemon-yellow",
+        "lemon-green",
+        "safety-orange",
+        "sc-paper-ink",
+        "sc-swiss-modern",
+        "sc-notebook-tabs",
+        "sc-electric-studio",
+        "ed-white-red"
+      ]
+    },
+    "fonts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        },
+        "mono": {
+          "type": "string"
+        }
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/slide"
+      }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{0,63}$"
+    },
+    "box": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "number"
+      }
+    },
+    "notes": {
+      "type": "object",
+      "required": [
+        "purpose",
+        "talk",
+        "transition"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "talk": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "transition": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minutes": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "cue": {
+          "type": "string",
+          "minLength": 1
+        },
+        "interaction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "delivery": {
+          "type": "string",
+          "minLength": 1
+        },
+        "advance": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fallback": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pronunciation": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "slide": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "notes",
+        "objects"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "transition": {
+          "enum": [
+            "none",
+            "fade"
+          ]
+        },
+        "surface": {
+          "enum": [
+            "paper",
+            "ink",
+            "accent"
+          ]
+        },
+        "design_reference": {
+          "type": "string",
+          "pattern": "^(A(0[1-9]|10)|S(0[1-9]|1[0-9]|2[0-2]))$"
+        },
+        "notes": {
+          "$ref": "#/$defs/notes"
+        },
+        "objects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/object"
+          }
+        }
+      }
+    },
+    "object": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "box"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/id"
+        },
+        "box": {
+          "$ref": "#/$defs/box"
+        },
+        "type": {
+          "enum": [
+            "text",
+            "shape",
+            "table",
+            "score",
+            "image"
+          ]
+        },
+        "style": {
+          "enum": [
+            "title",
+            "body",
+            "caption",
+            "mono"
+          ]
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1
+        },
+        "size": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 150
+        },
+        "bold": {
+          "type": "boolean"
+        },
+        "align": {
+          "enum": [
+            "left",
+            "center",
+            "right"
+          ]
+        },
+        "color": {
+          "type": "string"
+        },
+        "geometry": {
+          "enum": [
+            "rect",
+            "ellipse",
+            "line"
+          ]
+        },
+        "fill": {
+          "type": "string"
+        },
+        "stroke": {
+          "type": "string"
+        },
+        "stroke_width": {
+          "type": "number",
+          "minimum": 0
+        },
+        "header": {
+          "type": "boolean"
+        },
+        "rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "example_id": {
+          "$ref": "#/$defs/id"
+        },
+        "stage": {
+          "enum": [
+            "clean",
+            "reveal",
+            "transfer"
+          ]
+        },
+        "clean": {
+          "type": "boolean"
+        },
+        "musicxml": {
+          "type": "string",
+          "minLength": 1
+        },
+        "engraving": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "engraving_source_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "engraving_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "review_status": {
+          "enum": [
+            "verified",
+            "requires_review",
+            "unverified"
+          ]
+        },
+        "image": {
+          "type": "string",
+          "minLength": 1
+        },
+        "image_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "role": {
+          "const": "score-annotation"
+        },
+        "score_ref": {
+          "$ref": "#/$defs/id"
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "text"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "text"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "shape"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "geometry"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "table"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "rows"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "score"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "example_id",
+              "stage",
+              "musicxml",
+              "engraving",
+              "source_sha256",
+              "engraving_source_sha256",
+              "engraving_sha256",
+              "alt",
+              "source_identity",
+              "review_status"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "image"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "image",
+              "image_sha256",
+              "alt",
+              "source_identity"
+            ]
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "role"
+            ],
+            "properties": {
+              "role": {
+                "const": "score-annotation"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "score_ref",
+              "meaning"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

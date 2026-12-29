@@ -1,0 +1,3119 @@
+{
+  "studio_version": "1.1.0",
+  "upstream_base_commit": "86b9809764626b18db56be22e46d59a8ef62b1da",
+  "upstream_base_tree": "3f7a296fc8de75c82237a566bd36510c4c02acaa",
+  "external_assets": [
+    {
+      "path": "runtime-sources/simon-skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf",
+      "sha256": "e2f68daf0e72777a8cf58bc83de1b98634b251e537ddbfca24b0ae50d1802da2",
+      "size": 22220806,
+      "url": "https://raw.githubusercontent.com/dev-james0723/simon-skills/3ad0a25127c17da48a0e869c9efbf4136c40848b/skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf"
+    }
+  ],
+  "files": [
+    {
+      "source": ".agents/plugins/marketplace.json",
+      "size": 380,
+      "sha256": "f463e07fd3fc7c31ca3e6c08556075ada1f7bea2c19cbe2c27151c8ed246260c",
+      "executable": false
+    },
+    {
+      "source": ".gitattributes",
+      "size": 611,
+      "sha256": "dc2a56e938d01dd3ca0d2f555a2043aff5f01a640f5ce421b2c0808132d2fc37",
+      "executable": false
+    },
+    {
+      "source": "LICENSE",
+      "size": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "executable": false,
+      "package": "studio",
+      "target": "LICENSE"
+    },
+    {
+      "source": "PRIVACY.md",
+      "size": 4068,
+      "sha256": "a1e22ee3372f0c91207944cdf68c12220ab476940d16d69ba3a263ddf8604a6c",
+      "executable": false
+    },
+    {
+      "source": "README.md",
+      "size": 8604,
+      "sha256": "3a028bc058d1323d07cbd1fcd741fb593013d22fb7472981ac6e9cb34dd5615c",
+      "executable": false,
+      "package": "studio",
+      "target": "README.md"
+    },
+    {
+      "source": "README.zh-Hant.md",
+      "size": 4764,
+      "sha256": "f36c0eec83729002eb07c93da86780c69a06aa300d95147e05ef2a1b52c59e14",
+      "executable": false,
+      "package": "studio",
+      "target": "README.zh-Hant.md"
+    },
+    {
+      "source": "SKILL.md",
+      "size": 37741,
+      "sha256": "9f6902dc4e9ff69fa65fd08a311cbec295c87cd12c3333862cc0d4015b1e1b73",
+      "executable": false,
+      "package": "studio",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "SUPPORT.md",
+      "size": 1326,
+      "sha256": "d273d9a878e54061e460600a3c5c146904806813423db85e977d4a83d447f5cf",
+      "executable": false
+    },
+    {
+      "source": "TERMS.md",
+      "size": 2391,
+      "sha256": "4d39cb5d75de9517e863416aec86c25f54751c59063b139e18e439d5eb62b101",
+      "executable": false
+    },
+    {
+      "source": "THIRD_PARTY_NOTICES.md",
+      "size": 2585,
+      "sha256": "4ade81033b21f00afa075e3603e8d9900cd1615c919e4887569b4a6c945378ac",
+      "executable": false,
+      "package": "studio",
+      "target": "THIRD_PARTY_NOTICES.md"
+    },
+    {
+      "source": "agents/openai.yaml",
+      "size": 725,
+      "sha256": "3a3b3b9806dcfd27645123f02e8a2fa3a0e29e6898cf6fa1acf5608be3224050",
+      "executable": false,
+      "package": "studio",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "assets/flow.svg",
+      "size": 4071,
+      "sha256": "8ba48ee9f81cae68c9dda79b51c85b19df4bdf05a598cb34b192aeaa4e5def53",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/flow.svg"
+    },
+    {
+      "source": "assets/mochi-character-sheet.png",
+      "size": 2255980,
+      "sha256": "17d5e92f351e01e400fe91f0d967b54515a565b908d044b7504b4898d75a20e5",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-character-sheet.png"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/assemble-audio.py",
+      "size": 2825,
+      "sha256": "e672647e9d2f166dc35deb2e6cd4b55981820610e1f89c316cb66a027ee53a88",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/assemble-audio.py"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/baseline.json",
+      "size": 3084,
+      "sha256": "534ca04983233414570524aaab16f9ffd98f28ea74e0dbaa0a8d470c8ccb281d",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/baseline.json"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/config.json",
+      "size": 4159,
+      "sha256": "4d70a6bf0fe5e3d188a36fc92f355ae5be6f586dc667f728ec0c6ee1d0449725",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/config.json"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/lib/captions.cjs",
+      "size": 6253,
+      "sha256": "42b490723b891d38fa030cefa5d03a13a7a0061810c41c4323c811a898a47741",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/lib/captions.cjs"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/lib/render.html",
+      "size": 24140,
+      "sha256": "30c54d0bb816bcb62e7143c9936f4fd7468fdc7766428151ae5646bbd393a50c",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/lib/render.html"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/lib/render.js",
+      "size": 16367,
+      "sha256": "edfd7412e7f5fe3f5844756e9f9018c40871fd88f424751059ed62427f742928",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/lib/render.js"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/poses/mochi-cheer.png",
+      "size": 293477,
+      "sha256": "ed8498ea7ac0c56011b46d4511657d88fe697d55155fb1b8baaba8585db4b880",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/poses/mochi-cheer.png"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/poses/mochi-listen.png",
+      "size": 247267,
+      "sha256": "1ba44e2a85aae264b69e56771107a35be90404664e1d8e4997d9eff2b567cde7",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/poses/mochi-listen.png"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/poses/mochi-point.png",
+      "size": 577086,
+      "sha256": "a30ec59cb9713523339f88ada86164a103096c2c4da7ec0b2d1839185aa54348",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/poses/mochi-point.png"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/poses/mochi-teach.png",
+      "size": 293464,
+      "sha256": "9908b7dc6711b170c44c657db70a146bec25e2c07fa0ab1aebeb98cb968d3af4",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/poses/mochi-teach.png"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/poses/mochi-think.png",
+      "size": 313864,
+      "sha256": "72b4f4b4175fdacc843bdceed874e5458d735035da2ea4a6708ace4823f0ea90",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/poses/mochi-think.png"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/validation-receipt.json",
+      "size": 2437,
+      "sha256": "318958c150d08d257d1fea3cc215f61af6823dd67cf5c81f4715990a9c7ff8ab",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/validation-receipt.json"
+    },
+    {
+      "source": "assets/mochi-whiteboard-v3-adapter/voice-and-music.swift",
+      "size": 4544,
+      "sha256": "9e5bb34e971ab076862bc2a3cb522de0c997cceb426ac40f0ace605df80db09a",
+      "executable": false,
+      "package": "studio",
+      "target": "assets/mochi-whiteboard-v3-adapter/voice-and-music.swift"
+    },
+    {
+      "source": "evals/evals.json",
+      "size": 8683,
+      "sha256": "721267016f53a89fead4cc2495eadd228b3dc676ce953930d64e719999407df5",
+      "executable": false,
+      "package": "studio",
+      "target": "evals/evals.json"
+    },
+    {
+      "source": "guide/asset-provenance.json",
+      "size": 1775,
+      "sha256": "be0f5ca5823212e9efb015ac84d5fdd31c2fad3681891dde08c17d6b34cccfc4",
+      "executable": false,
+      "package": "guide",
+      "target": "asset-provenance.json"
+    },
+    {
+      "source": "guide/assets/mochi-cheer.png",
+      "size": 293477,
+      "sha256": "ed8498ea7ac0c56011b46d4511657d88fe697d55155fb1b8baaba8585db4b880",
+      "executable": false,
+      "package": "guide",
+      "target": "assets/mochi-cheer.png"
+    },
+    {
+      "source": "guide/assets/mochi-listen.png",
+      "size": 247267,
+      "sha256": "1ba44e2a85aae264b69e56771107a35be90404664e1d8e4997d9eff2b567cde7",
+      "executable": false,
+      "package": "guide",
+      "target": "assets/mochi-listen.png"
+    },
+    {
+      "source": "guide/assets/mochi-point.png",
+      "size": 577086,
+      "sha256": "a30ec59cb9713523339f88ada86164a103096c2c4da7ec0b2d1839185aa54348",
+      "executable": false,
+      "package": "guide",
+      "target": "assets/mochi-point.png"
+    },
+    {
+      "source": "guide/assets/mochi-teach.png",
+      "size": 293464,
+      "sha256": "9908b7dc6711b170c44c657db70a146bec25e2c07fa0ab1aebeb98cb968d3af4",
+      "executable": false,
+      "package": "guide",
+      "target": "assets/mochi-teach.png"
+    },
+    {
+      "source": "guide/assets/mochi-think.png",
+      "size": 313864,
+      "sha256": "72b4f4b4175fdacc843bdceed874e5458d735035da2ea4a6708ace4823f0ea90",
+      "executable": false,
+      "package": "guide",
+      "target": "assets/mochi-think.png"
+    },
+    {
+      "source": "guide/design-reference.json",
+      "size": 1094,
+      "sha256": "4f90efff2668dc8ce1b743941683f0c94748484d34794139aa70eb1c6a78b597",
+      "executable": false,
+      "package": "guide",
+      "target": "design-reference.json"
+    },
+    {
+      "source": "guide/index.html",
+      "size": 34342,
+      "sha256": "1ab8347ffd1e581ee16842a50cd4eb4be45b8c29b37ed10a35c6157caa2c55e5",
+      "executable": false,
+      "package": "guide",
+      "target": "index.html"
+    },
+    {
+      "source": "learning-pack-runtime.json",
+      "size": 236,
+      "sha256": "963bcebfd0acac16cad3617d653aa1152a770547a5d1454ef4179fcd39306872",
+      "executable": false,
+      "package": "studio",
+      "target": "learning-pack-runtime.json"
+    },
+    {
+      "source": "plugins/caplin-theory-pedagogy-studio/LICENSE",
+      "size": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "executable": false
+    },
+    {
+      "source": "plugins/caplin-theory-pedagogy-studio/README.md",
+      "size": 743,
+      "sha256": "ecaa2b188f367658e73e69afc03ee8b2b27e0754408176c067e69c3dd72c308c",
+      "executable": false
+    },
+    {
+      "source": "plugins/caplin-theory-pedagogy-studio/assets/icon.png",
+      "size": 834628,
+      "sha256": "38fe77f8b1072355cf66fcc993cdbc64748783251e500c8deca807761bf2f2e8",
+      "executable": false
+    },
+    {
+      "source": "plugins/caplin-theory-pedagogy-studio/plugin.json",
+      "size": 3852,
+      "sha256": "398635d5bf18465cd3c5640826e6364b1074ad5bef1c7b473908cfbde88a950d",
+      "executable": false
+    },
+    {
+      "source": "plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/SKILL.md",
+      "size": 3471,
+      "sha256": "3d8278f3b01f68f69309ac587c901187cdf6d3ed8a43ac4498a42c619452ce71",
+      "executable": false
+    },
+    {
+      "source": "plugins/caplin-theory-pedagogy-studio/skills/setup/SKILL.md",
+      "size": 5020,
+      "sha256": "2cff0e7974da7314613f60cf90fad700808fdd078667f2195b734d3546ae75e4",
+      "executable": false
+    },
+    {
+      "source": "references/artifact-lab.md",
+      "size": 6229,
+      "sha256": "75b142697360f8ef5ccc831fcd35bcf71198b6bf7e755583ff2b0fa7102d5cde",
+      "executable": false,
+      "package": "studio",
+      "target": "references/artifact-lab.md"
+    },
+    {
+      "source": "references/case-study.md",
+      "size": 2593,
+      "sha256": "8cc259f9020a23713b8351098d5db33cfa387fe44df3601940791a5ded55f38e",
+      "executable": false,
+      "package": "studio",
+      "target": "references/case-study.md"
+    },
+    {
+      "source": "references/continuous-learning.md",
+      "size": 3853,
+      "sha256": "c5589fa720cf24952a60b5a091b0cfbc431b8d8132fc4f0cd926d345c098e8d7",
+      "executable": false,
+      "package": "studio",
+      "target": "references/continuous-learning.md"
+    },
+    {
+      "source": "references/evidence-and-citation.md",
+      "size": 1307,
+      "sha256": "1de96892e898572fa85b438b85725cd3afc0271d5a1d85956b8ef2db8f61fb89",
+      "executable": false,
+      "package": "studio",
+      "target": "references/evidence-and-citation.md"
+    },
+    {
+      "source": "references/knowledge-pages-1-200.md",
+      "size": 83958,
+      "sha256": "20300f50158e91e31adf90f5610381544e69a11c8012af54e8967573149dc977",
+      "executable": false,
+      "package": "studio",
+      "target": "references/knowledge-pages-1-200.md"
+    },
+    {
+      "source": "references/knowledge-pages-200-399.md",
+      "size": 93837,
+      "sha256": "e27efef80b590799458330e275e561d7ab76e1a084e67410efde466a24badf33",
+      "executable": false,
+      "package": "studio",
+      "target": "references/knowledge-pages-200-399.md"
+    },
+    {
+      "source": "references/knowledge-pages-400-599.md",
+      "size": 96969,
+      "sha256": "8bf374e1c93aada2e46caf18790b6e379167d4a4766996d28fe289a812ed1065",
+      "executable": false,
+      "package": "studio",
+      "target": "references/knowledge-pages-400-599.md"
+    },
+    {
+      "source": "references/knowledge-pages-599-759.md",
+      "size": 23513,
+      "sha256": "d083d4316b42bad99dbcbc295efd8e9cc422df25bd305f117e16987aa36745c9",
+      "executable": false,
+      "package": "studio",
+      "target": "references/knowledge-pages-599-759.md"
+    },
+    {
+      "source": "references/learning-pack-skills.md",
+      "size": 3211,
+      "sha256": "dcd908aed71450cc6470d02e76b93e38759f7f86d186b15be2a30bb000c7bfc6",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills.md"
+    },
+    {
+      "source": "references/learning-pack-skills/cli-anything-musescore/GUIDE.md",
+      "size": 707,
+      "sha256": "0fc6b8c0b29a7b5cc603cd9755ba61a7c992f160a1c67ccf6c96098c4c8ac13c",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/cli-anything-musescore/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/cli-anything-musescore/LICENSE.txt",
+      "size": 11357,
+      "sha256": "0cff1a8ac2a381870a2c57cbe9b25f95bea0925b39b7fbf6a04ec23df7c77760",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/cli-anything-musescore/LICENSE.txt"
+    },
+    {
+      "source": "references/learning-pack-skills/cli-anything-musescore/UPSTREAM.md",
+      "size": 3295,
+      "sha256": "395623728cdd7dafc5575b67dd5219c2b44dfff7763fe75dc0c887e95146b459",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/cli-anything-musescore/UPSTREAM.md"
+    },
+    {
+      "source": "references/learning-pack-skills/competency-unpacker/GUIDE.md",
+      "size": 743,
+      "sha256": "a466cd6f90a0e3f4c9c1ff2a630c9358f6ee93c9e3d2b8de68ec5ed4e7ac8612",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/competency-unpacker/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/competency-unpacker/LICENSE.txt",
+      "size": 1230,
+      "sha256": "f952182df4eb7dd43335fbb429388dbb0b101c944c734a8dc05643b189cb87b7",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/competency-unpacker/LICENSE.txt"
+    },
+    {
+      "source": "references/learning-pack-skills/competency-unpacker/UPSTREAM.md",
+      "size": 18073,
+      "sha256": "f7491dd4e9c38cf707067f8e4b1818069c501f39963d3628852f65bdd7031b46",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/competency-unpacker/UPSTREAM.md"
+    },
+    {
+      "source": "references/learning-pack-skills/educational-content-reviewer/GUIDE.md",
+      "size": 519,
+      "sha256": "d32f84cfd10e853ee1322ae9ce5298310f93ea7d3a1771499634d95b06ff7775",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/educational-content-reviewer/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/mindmap/GUIDE.md",
+      "size": 646,
+      "sha256": "f71469d7659833f59f34cae7568189bd6390c4d6e08206d74fed2ed7c00795ab",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/mindmap/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/mindmap/LICENSE.txt",
+      "size": 1069,
+      "sha256": "0283d68ba83851a1e6bd8bbb299325809f97455975d7f646e15bd138584cf275",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/mindmap/LICENSE.txt"
+    },
+    {
+      "source": "references/learning-pack-skills/mindmap/UPSTREAM.md",
+      "size": 9915,
+      "sha256": "be981e9988bfd419804ec7b1d7b5aa445f10c3cd4182d2285388c9483b97f4ad",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/mindmap/UPSTREAM.md"
+    },
+    {
+      "source": "references/learning-pack-skills/pdf/GUIDE.md",
+      "size": 619,
+      "sha256": "c72dbba3bea7d85487ca01d907b5fdda0c3f0aa830c6bce99c36d317c3e2d93f",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/pdf/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/pdf/LICENSE.txt",
+      "size": 10776,
+      "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/pdf/LICENSE.txt"
+    },
+    {
+      "source": "references/learning-pack-skills/pdf/UPSTREAM.md",
+      "size": 2517,
+      "sha256": "d108cf2b36355ab37eb5962933f4d09785ec002f3105c506129320209306b9d2",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/pdf/UPSTREAM.md"
+    },
+    {
+      "source": "references/learning-pack-skills/sources.lock.json",
+      "size": 3612,
+      "sha256": "34aea4542d9a55b8e1b89310d6710aa234615ce604cac944cf8e2f6be60ea08a",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/sources.lock.json"
+    },
+    {
+      "source": "references/learning-pack-skills/study-notes-generator/GUIDE.md",
+      "size": 595,
+      "sha256": "42ae5dbc6ba84d1c243cb9c1ae19c27a704b61a6636b6d4533687bd4a603ecc5",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/study-notes-generator/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/summarize-slides/GUIDE.md",
+      "size": 698,
+      "sha256": "a80a3b72e530ad34c2b740af74132778ffab0dcfb735b121ef91fd3fc674ba3e",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/summarize-slides/GUIDE.md"
+    },
+    {
+      "source": "references/learning-pack-skills/summarize-slides/LICENSE.txt",
+      "size": 1068,
+      "sha256": "76ab50a0c52e4fa84011f4172763d4236f1ab5d3a1e8cfe12c37e82611a4276a",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/summarize-slides/LICENSE.txt"
+    },
+    {
+      "source": "references/learning-pack-skills/summarize-slides/UPSTREAM.md",
+      "size": 27022,
+      "sha256": "6e7fcd13787088bd103925d5d3b39ed2984e85931a1880f22970abbdfaf2bfda",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-skills/summarize-slides/UPSTREAM.md"
+    },
+    {
+      "source": "references/learning-pack-workflow.md",
+      "size": 9755,
+      "sha256": "b13eab7aea1041f581532a20802b9e3ae0838f71c36593b91731c94ef8772398",
+      "executable": false,
+      "package": "studio",
+      "target": "references/learning-pack-workflow.md"
+    },
+    {
+      "source": "references/lecture-audio-score-listener.md",
+      "size": 8688,
+      "sha256": "67b98b57ac5e7ea38bb9b60add8dad972aed07429eeb3bae7886ac39afa0ea86",
+      "executable": false,
+      "package": "studio",
+      "target": "references/lecture-audio-score-listener.md"
+    },
+    {
+      "source": "references/local-runtime-validation.md",
+      "size": 2004,
+      "sha256": "b335db1e0edb23f7de2964bf36591cac026ae7fbe41676218e675b8e4f42aa82",
+      "executable": false,
+      "package": "studio",
+      "target": "references/local-runtime-validation.md"
+    },
+    {
+      "source": "references/mochi-character.md",
+      "size": 3427,
+      "sha256": "cd0293e2ab51a6f3d71bd75e4c3742de0b73b4313f150e6d833629ea3eea3b0b",
+      "executable": false,
+      "package": "studio",
+      "target": "references/mochi-character.md"
+    },
+    {
+      "source": "references/mochi-whiteboard-v3-production.md",
+      "size": 12244,
+      "sha256": "5d8abc119c4456a8667069b2b00f88495b6ce2587f9a8494eec0825541dcf161",
+      "executable": false,
+      "package": "studio",
+      "target": "references/mochi-whiteboard-v3-production.md"
+    },
+    {
+      "source": "references/original-musical-examples.md",
+      "size": 7952,
+      "sha256": "52c7f2ea45494338c6667ecedf8cfe68e28de28b597a383c801522509526b472",
+      "executable": false,
+      "package": "studio",
+      "target": "references/original-musical-examples.md"
+    },
+    {
+      "source": "references/presentation-studio.md",
+      "size": 7914,
+      "sha256": "a5ccaa4d82355e5d5afb95be29d5aac0549bb7ec0d1898a023715f9ffa63c09e",
+      "executable": false,
+      "package": "studio",
+      "target": "references/presentation-studio.md"
+    },
+    {
+      "source": "references/score-analysis-protocol.md",
+      "size": 9886,
+      "sha256": "b7683d629dfa014788acbdc23992542e7e324f0f355f44f13bad2b6cd7fe7808",
+      "executable": false,
+      "package": "studio",
+      "target": "references/score-analysis-protocol.md"
+    },
+    {
+      "source": "references/sentence-period-decision-guide.md",
+      "size": 6568,
+      "sha256": "701982eb6cc45027e52b9e51aa9b9262c6ce7aaa331bdaf336022a0a0912fbc1",
+      "executable": false,
+      "package": "studio",
+      "target": "references/sentence-period-decision-guide.md"
+    },
+    {
+      "source": "references/source-provenance.md",
+      "size": 2790,
+      "sha256": "4e4834e8942be6f580e140798b067b5b0aac4e46e997a46d47d9487b25b677b1",
+      "executable": false,
+      "package": "studio",
+      "target": "references/source-provenance.md"
+    },
+    {
+      "source": "references/structured-intelligence.md",
+      "size": 2081,
+      "sha256": "de16a10cbdd18e6ca0b2dd4f0ec0262c366200b92f13115b7dafdfe6e7e3424f",
+      "executable": false,
+      "package": "studio",
+      "target": "references/structured-intelligence.md"
+    },
+    {
+      "source": "references/teaching-video-workflow.md",
+      "size": 26040,
+      "sha256": "ee24e65d2a892b37b4e4301b8030390617cdb986180bda500df4789c28809e41",
+      "executable": false,
+      "package": "studio",
+      "target": "references/teaching-video-workflow.md"
+    },
+    {
+      "source": "references/terminology-zh-hant.md",
+      "size": 6899,
+      "sha256": "c54fab9055b636941f2f52498bb49466686ccc7644dc67b406fc79540155b855",
+      "executable": false,
+      "package": "studio",
+      "target": "references/terminology-zh-hant.md"
+    },
+    {
+      "source": "references/update-protocol.md",
+      "size": 1762,
+      "sha256": "0348698e1e4f95f64194c402e192709e1c361321fe0dc14770a0cb0b93455bfa",
+      "executable": false,
+      "package": "studio",
+      "target": "references/update-protocol.md"
+    },
+    {
+      "source": "runtime-sources/assignment-engine-portability.patch",
+      "size": 4493,
+      "sha256": "280c16805e7e11182df51115633c3594a5cb192d4bc961e607a892d4c8439a50",
+      "executable": false
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/LICENSE",
+      "size": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "LICENSE"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/README.md",
+      "size": 2107,
+      "sha256": "70319d82e5250127717f05ec55421b33268b215470856271555ec275eadda8fd",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "README.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/SKILL.md",
+      "size": 10388,
+      "sha256": "2fc8a6bb77482c3553a2a21d9b6895968b9c58e6793a22f464524cd7df351f32",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/VENDOR_OPEN_SOURCE_SHA256SUMS.txt",
+      "size": 1670,
+      "sha256": "d37c9271dc720242249b8e58dc0faa3bf1bbbf97e577069f99034c668efbd66b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "VENDOR_OPEN_SOURCE_SHA256SUMS.txt"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/VENDOR_SHA256SUMS.txt",
+      "size": 4072,
+      "sha256": "42793a6baa0de05be2138b4593a568e73646629b1c4d103f438dee6ff2600d2f",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "VENDOR_SHA256SUMS.txt"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/agents/openai.yaml",
+      "size": 56,
+      "sha256": "d61d0894d1a95c1bc9b76db71c8e06f41062d089522090650a644f5871dc1aea",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/guizang-style-catalog.json",
+      "size": 8741,
+      "sha256": "9ddaaa0a02f56864a52b946d87d9102efb7e979a2e28cd4ffe0308ea06260386",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/guizang-style-catalog.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/slide-spec.schema.json",
+      "size": 8863,
+      "sha256": "ced16ecd0e03de7a2cd07ddc91036d9e675b1a278d8cfc21ddd3c8218ef55aa0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/slide-spec.schema.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/board-academic.png",
+      "size": 39595,
+      "sha256": "0bce6a3d284ba5dd6d7991745daa39ab2f304c3bd7aacf60665b5bb1b5d10c46",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/board-academic.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/board-editorial.png",
+      "size": 157462,
+      "sha256": "04b6d761b7d253189a82d32c5e22fc6eb64fd9c6e84a0fd0985d66c3bbf80436",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/board-editorial.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/board-swiss.png",
+      "size": 109517,
+      "sha256": "daf7befe1da15e28dd7dea29c0c8ad090531bd193cc950b502a32257d4297828",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/board-swiss.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/index.html",
+      "size": 15432,
+      "sha256": "033da6dea63040df2afbf07ec2a5b364cd49f51696f0f9e289af7151b6d36cf2",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/index.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/manifest.json",
+      "size": 13208,
+      "sha256": "29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/manifest.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/academic-clean-1.png",
+      "size": 22985,
+      "sha256": "ced62d88b68691b381ce9445936f6c61c26e17caf6aea8b809794c33fa8eab20",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/academic-clean-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/academic-clean-2.png",
+      "size": 48084,
+      "sha256": "14ccd84ea23247fb336682bc78c4fb4ea35bb6ad51d8aaa02ce8a91aabff7264",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/academic-clean-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/academic-clean-3.png",
+      "size": 40859,
+      "sha256": "83b20e5bf5053b3424fd3707f1ddbff76cb816b9ffef6ab9d07098c8153d21cc",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/academic-clean-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/dune-1.png",
+      "size": 35168,
+      "sha256": "9bd1871caa9ed0bffa36443fe5b105c4d068cdcfc7f26ba466606149a2bec91e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/dune-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/dune-2.png",
+      "size": 30456,
+      "sha256": "bd3baf3e81ed5489dcc3cd87b13bc6a618659e9d8ac3e51dbc376dbe8b204b9d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/dune-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/dune-3.png",
+      "size": 33046,
+      "sha256": "d702ba049009981b54f00826d5dae600c784b7ee1c74a982c25f55f7ed0426a9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/dune-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/forest-ink-1.png",
+      "size": 35101,
+      "sha256": "fbe25ff8e92f0e10e7bf17b2f2c59de3679463e3e67eea078d850bd0da334b45",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/forest-ink-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/forest-ink-2.png",
+      "size": 30428,
+      "sha256": "d076729ed6d49aee0164c50eb08481fe1ef4ba46b561c51ab1fe20bf874e5ed0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/forest-ink-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/forest-ink-3.png",
+      "size": 32835,
+      "sha256": "086b0d996446f8e8cff294fc00cb795781dfa5029103296a40d26c96a32c60f9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/forest-ink-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/ikb-1.png",
+      "size": 31516,
+      "sha256": "057334fd237858c4af73ae359cdeaae576228dd90de21911bc1ab6fa5f5ceb51",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/ikb-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/ikb-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/ikb-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/ikb-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/ikb-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/indigo-porcelain-1.png",
+      "size": 35250,
+      "sha256": "c5b97b5e5c0f07bbecddeea5352ac6e50fc384a4517fc39b3523804f5e769927",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/indigo-porcelain-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/indigo-porcelain-2.png",
+      "size": 30401,
+      "sha256": "34782633611f0a2a4fb76f0a83427a505b7645c3c54a6eeadc66374f4afbef12",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/indigo-porcelain-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/indigo-porcelain-3.png",
+      "size": 32874,
+      "sha256": "7b3f12ec0b3d35dfbdee06d55376f6e25454316fb37aa5489fbfc8d510f754a2",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/indigo-porcelain-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/kraft-paper-1.png",
+      "size": 35187,
+      "sha256": "e1c06774f75efec6c75d1eb8576c8f3d6ddc843894d3439952971959dbac41ca",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/kraft-paper-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/kraft-paper-2.png",
+      "size": 30419,
+      "sha256": "fca2d113f4cfdcded526982170bc082540a6cd735f5667697688145edfd5cf08",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/kraft-paper-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/kraft-paper-3.png",
+      "size": 33012,
+      "sha256": "f5424eefd6b4de8b4ed32af06a414bfbd1d8cdeb8efe691f1972f466b2a1403f",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/kraft-paper-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-green-1.png",
+      "size": 30133,
+      "sha256": "9f03702adafd0ebcad3612cb310717ed91f28c6055f3679f985b5fd758b81352",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-green-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-green-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-green-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-green-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-green-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-yellow-1.png",
+      "size": 30222,
+      "sha256": "500e75c0df58f84647e5cf6f12e9f240ec4d296c80dba0d98d0763003b2674e8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-yellow-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-yellow-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-yellow-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-yellow-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/lemon-yellow-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/monocle-classic-1.png",
+      "size": 35150,
+      "sha256": "cda74dc891820aab5fde7c3e7b63e7d219f9e64fc1b59d9f15812146411aa303",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/monocle-classic-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/monocle-classic-2.png",
+      "size": 30395,
+      "sha256": "226fd2ce04da8230de4dabae4c4ee0227dad7badcb07f0985da0160420354c5d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/monocle-classic-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/monocle-classic-3.png",
+      "size": 32821,
+      "sha256": "5dbcfb72d09fc85c68a90b572c6add4b165c2d4dbbfa163e5dcab6690e6fdf20",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/monocle-classic-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/safety-orange-1.png",
+      "size": 30603,
+      "sha256": "d7b552227eae3b8ef4ba7b52a6dda90dcb1189ff949e2934414702eed737f97c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/safety-orange-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/safety-orange-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/safety-orange-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/safety-orange-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/previews/safety-orange-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/source-catalog.json",
+      "size": 3623,
+      "sha256": "7ee6b1a823f18078bb77595d9b8231ae0a19061f68ae55932864fc1892782738",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-history/29300b4d19ced378164391aaa36284d22e28c7fd8b21e34d04b74c08b7672d9e/source-catalog.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery-shell.html",
+      "size": 10461,
+      "sha256": "901fc834ee3cd6a3f58a979def75c57d33981dffac2ab09a52018d665ae6ea33",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery-shell.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/board-academic.png",
+      "size": 40191,
+      "sha256": "90e049dc317b0f2391a9a36cd1988de3d6d37133655dbaef12aba7dc72a38b7f",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/board-academic.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/board-editorial.png",
+      "size": 161201,
+      "sha256": "8cea2170e990bc4b2638526e16fac2b5004e26ca7b2c89b9f8e156c745843c4c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/board-editorial.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/board-opensource.png",
+      "size": 142412,
+      "sha256": "4344879ebccad179e42d6fb30297d6900c7a3aa3dadb43ccaf58ea1c136ef272",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/board-opensource.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/board-swiss.png",
+      "size": 113116,
+      "sha256": "5225378a87abbbd43782fee2bdd1031c8ac02c24c76b90c260bfb040d76ae332",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/board-swiss.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/index.html",
+      "size": 19133,
+      "sha256": "c76be8a1d715fb382dc56d118c4907384f949207dd82f537d182a7ddc426887c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/index.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/manifest.json",
+      "size": 20691,
+      "sha256": "fa27922b09f69c791fd7c3eabe0640c18d6f89a6c11f427893893d61191901ee",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/manifest.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/academic-clean-1.png",
+      "size": 22985,
+      "sha256": "ced62d88b68691b381ce9445936f6c61c26e17caf6aea8b809794c33fa8eab20",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/academic-clean-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/academic-clean-2.png",
+      "size": 48084,
+      "sha256": "14ccd84ea23247fb336682bc78c4fb4ea35bb6ad51d8aaa02ce8a91aabff7264",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/academic-clean-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/academic-clean-3.png",
+      "size": 40859,
+      "sha256": "83b20e5bf5053b3424fd3707f1ddbff76cb816b9ffef6ab9d07098c8153d21cc",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/academic-clean-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/dune-1.png",
+      "size": 35168,
+      "sha256": "9bd1871caa9ed0bffa36443fe5b105c4d068cdcfc7f26ba466606149a2bec91e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/dune-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/dune-2.png",
+      "size": 30456,
+      "sha256": "bd3baf3e81ed5489dcc3cd87b13bc6a618659e9d8ac3e51dbc376dbe8b204b9d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/dune-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/dune-3.png",
+      "size": 33046,
+      "sha256": "d702ba049009981b54f00826d5dae600c784b7ee1c74a982c25f55f7ed0426a9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/dune-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/ed-white-red-1.png",
+      "size": 23693,
+      "sha256": "053dcbd2b2412949e2826e3c52939fbda6d53b9f56b251a99a2eee3f14d735fd",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/ed-white-red-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/ed-white-red-2.png",
+      "size": 26409,
+      "sha256": "a61c3ffa9742e63eab363a204aba5303f04d5314019bbc0b17d956bf1f194a12",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/ed-white-red-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/ed-white-red-3.png",
+      "size": 33929,
+      "sha256": "711d27b0a4b5e7caecaff19218fa7de7f6f120b6375feb57c961c8e717716f8e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/ed-white-red-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/forest-ink-1.png",
+      "size": 35101,
+      "sha256": "fbe25ff8e92f0e10e7bf17b2f2c59de3679463e3e67eea078d850bd0da334b45",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/forest-ink-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/forest-ink-2.png",
+      "size": 30428,
+      "sha256": "d076729ed6d49aee0164c50eb08481fe1ef4ba46b561c51ab1fe20bf874e5ed0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/forest-ink-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/forest-ink-3.png",
+      "size": 32835,
+      "sha256": "086b0d996446f8e8cff294fc00cb795781dfa5029103296a40d26c96a32c60f9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/forest-ink-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/ikb-1.png",
+      "size": 31516,
+      "sha256": "057334fd237858c4af73ae359cdeaae576228dd90de21911bc1ab6fa5f5ceb51",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/ikb-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/ikb-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/ikb-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/ikb-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/ikb-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/indigo-porcelain-1.png",
+      "size": 35250,
+      "sha256": "c5b97b5e5c0f07bbecddeea5352ac6e50fc384a4517fc39b3523804f5e769927",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/indigo-porcelain-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/indigo-porcelain-2.png",
+      "size": 30401,
+      "sha256": "34782633611f0a2a4fb76f0a83427a505b7645c3c54a6eeadc66374f4afbef12",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/indigo-porcelain-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/indigo-porcelain-3.png",
+      "size": 32874,
+      "sha256": "7b3f12ec0b3d35dfbdee06d55376f6e25454316fb37aa5489fbfc8d510f754a2",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/indigo-porcelain-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/kraft-paper-1.png",
+      "size": 35187,
+      "sha256": "e1c06774f75efec6c75d1eb8576c8f3d6ddc843894d3439952971959dbac41ca",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/kraft-paper-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/kraft-paper-2.png",
+      "size": 30419,
+      "sha256": "fca2d113f4cfdcded526982170bc082540a6cd735f5667697688145edfd5cf08",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/kraft-paper-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/kraft-paper-3.png",
+      "size": 33012,
+      "sha256": "f5424eefd6b4de8b4ed32af06a414bfbd1d8cdeb8efe691f1972f466b2a1403f",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/kraft-paper-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/lemon-green-1.png",
+      "size": 30133,
+      "sha256": "9f03702adafd0ebcad3612cb310717ed91f28c6055f3679f985b5fd758b81352",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/lemon-green-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/lemon-green-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/lemon-green-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/lemon-green-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/lemon-green-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/lemon-yellow-1.png",
+      "size": 30222,
+      "sha256": "500e75c0df58f84647e5cf6f12e9f240ec4d296c80dba0d98d0763003b2674e8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/lemon-yellow-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/lemon-yellow-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/lemon-yellow-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/lemon-yellow-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/lemon-yellow-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/monocle-classic-1.png",
+      "size": 35150,
+      "sha256": "cda74dc891820aab5fde7c3e7b63e7d219f9e64fc1b59d9f15812146411aa303",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/monocle-classic-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/monocle-classic-2.png",
+      "size": 30395,
+      "sha256": "226fd2ce04da8230de4dabae4c4ee0227dad7badcb07f0985da0160420354c5d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/monocle-classic-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/monocle-classic-3.png",
+      "size": 32821,
+      "sha256": "5dbcfb72d09fc85c68a90b572c6add4b165c2d4dbbfa163e5dcab6690e6fdf20",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/monocle-classic-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/safety-orange-1.png",
+      "size": 30603,
+      "sha256": "d7b552227eae3b8ef4ba7b52a6dda90dcb1189ff949e2934414702eed737f97c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/safety-orange-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/safety-orange-2.png",
+      "size": 28251,
+      "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/safety-orange-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/safety-orange-3.png",
+      "size": 25618,
+      "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/safety-orange-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-electric-studio-1.png",
+      "size": 24387,
+      "sha256": "0b697524784441dbf804ca401c5023b330326705c799c16e7c76713554ca354d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-electric-studio-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-electric-studio-2.png",
+      "size": 24321,
+      "sha256": "7a30b0f632d5f9b4cb938af0ebd8a2a736391216be8937ea015dd0b68fcec44e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-electric-studio-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-electric-studio-3.png",
+      "size": 25983,
+      "sha256": "a99eeaf6552e0860954aceca14200a4b579c7f1362d8ba9caea2ea760b1d9416",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-electric-studio-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-notebook-tabs-1.png",
+      "size": 31729,
+      "sha256": "6f913609352a37053dbf3877f6e6f6ea0a140685bfb63acc3183ff7d0bc99fa0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-notebook-tabs-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-notebook-tabs-2.png",
+      "size": 28051,
+      "sha256": "a143405ed9f46fdd948bae1266c3376b55c6c498c5ed5847e73d6156355b783d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-notebook-tabs-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-notebook-tabs-3.png",
+      "size": 31268,
+      "sha256": "17b2b68e7e15fafa20359d503f227be0a43ad7e7d5fabc8459c3696573de4e56",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-notebook-tabs-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-paper-ink-1.png",
+      "size": 27640,
+      "sha256": "57f76fc779f55668920d9c80dd13af82da82ac9e4b12d47683d2d4c891f62b42",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-paper-ink-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-paper-ink-2.png",
+      "size": 27471,
+      "sha256": "46e92dc4ace053cfe98504625593d22b35e3b7266c5f222d3781f82da56c55bd",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-paper-ink-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-paper-ink-3.png",
+      "size": 32173,
+      "sha256": "71a03fd08343d6bd260d9d6b767761c417a9b1efc7e37a42317b751e2a2fccf7",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-paper-ink-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-swiss-modern-1.png",
+      "size": 27148,
+      "sha256": "5da828d8ee346800f7c3664a2c648558eecc3b0e3ed210ee085519c0bd7ea27b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-swiss-modern-1.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-swiss-modern-2.png",
+      "size": 26685,
+      "sha256": "a0a49414894eef6b2d5c5381c5d06102f0848fa4f85f91688d52f9397a08cb95",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-swiss-modern-2.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/assets/template-gallery/previews/sc-swiss-modern-3.png",
+      "size": 23184,
+      "sha256": "b4d4df62136fafaf72bde066edc6c44d7e691a587e7f3630874c5104fd3b85cc",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "assets/template-gallery/previews/sc-swiss-modern-3.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/PROVENANCE.md",
+      "size": 1066,
+      "sha256": "91d77e831ee24b6182b6e56efaf700352a1c89b5b9e5e9e4ed0cd24686775bed",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/PROVENANCE.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/assets/listening-example.musicxml",
+      "size": 2115,
+      "sha256": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/assets/listening-example.musicxml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/assets/listening-example.png",
+      "size": 74694,
+      "sha256": "6b337580935222a62ce72d733ad5ce025d16690cb86333c5453d1a3229617524",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/assets/listening-example.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/assets/listening-example.svg",
+      "size": 57354,
+      "sha256": "0af80d382b4c3e8ad8c8b5808089ec0d025aa3960cac5bc723168fcedc16974c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/assets/listening-example.svg"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/ed-white-red.spec.json",
+      "size": 6298,
+      "sha256": "5bd8763aeaa2c2ae13f04283776e7e3bd80e29fcd2a6e2b253bf90880d488743",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/ed-white-red.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/guizang-editorial.spec.json",
+      "size": 2940,
+      "sha256": "81143d93b36e974fa6168c1e1dc4219787645fe30281a0f43dc252a3e26b1d81",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/guizang-editorial.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/guizang-swiss.spec.json",
+      "size": 3374,
+      "sha256": "ed7eb73647342e076e37e3edbea8fc42c9212b8582a8595a0d0718632a1d18e6",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/guizang-swiss.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/listening-example.spec.json",
+      "size": 7177,
+      "sha256": "9e73b4e640fd7099c6ad9b9ccbec1d0db42f2d4c3c5e3ac20ef03b1af8eb8285",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/listening-example.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/sc-electric-studio.spec.json",
+      "size": 5962,
+      "sha256": "14d0bee73c4f77cc3c2aa7599b18720895e383d2a8ae23227ccb426842f9c1d3",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/sc-electric-studio.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/sc-notebook-tabs.spec.json",
+      "size": 10179,
+      "sha256": "c99a26e6c8f67c7cb0ef8109b2538f0c8e86db422b1fa93c33f45d7350dba427",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/sc-notebook-tabs.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/sc-paper-ink.spec.json",
+      "size": 5640,
+      "sha256": "c9ea53e8d5e78825febe31a3b80859e865c28ec66ef6c80aa85eedc2ea734ca2",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/sc-paper-ink.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/examples/sc-swiss-modern.spec.json",
+      "size": 6413,
+      "sha256": "f0709ad2d694b0d30e5892479beae916a21557ecd575138f152d061c85dfbf7b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "examples/sc-swiss-modern.spec.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/acceptance.md",
+      "size": 4779,
+      "sha256": "4ba80261b3d32640fdb7960c62e60f75bf65f056f174509b192366abc254d5bc",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/acceptance.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/dual-output.md",
+      "size": 9207,
+      "sha256": "5e14a9c8c6babb730f946176d3bcedf55bc77ca7a8074ac34c6b230e5c4dde15",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/dual-output.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/guizang-style-guide.md",
+      "size": 4444,
+      "sha256": "46f8d538ab06184521802d732ddd567be082f9205e57e86db58e47602fc98829",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/guizang-style-guide.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/james-design-system.md",
+      "size": 6779,
+      "sha256": "a9710623f98944ac96b546a1d25737addddcb6f4903553d4a264c3096bc4ed0e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/james-design-system.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/music-pedagogy.md",
+      "size": 4298,
+      "sha256": "5326cd62f6352bd5c1c027d65c45778564d0c08d3341133192ccb2efb009f03e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/music-pedagogy.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/open-source-designs.md",
+      "size": 2878,
+      "sha256": "7542befc34906d9d69d29c5f3c55ec18106d9cf3b5213f33178dd72fe72faa0c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/open-source-designs.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/open-source-research-receipt.md",
+      "size": 3189,
+      "sha256": "2c24e50ffa97096b4b21ec754119bc37c0bec027d9e9a4c62a9e8783b2a129c7",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/open-source-research-receipt.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/provenance.md",
+      "size": 2716,
+      "sha256": "34834bda01f5c6d8afefb069d62ac80bf38d62ec31cadc58b94ce287b990e0ce",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/provenance.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/research-receipt.md",
+      "size": 8053,
+      "sha256": "d5e2e42ccb2747b212789ad7cd4e1dec2afd157d4fb2b65bff835a9860274b87",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/research-receipt.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/references/visual-selection.md",
+      "size": 4268,
+      "sha256": "508293705c1fa749db3c0d8ce68908d72ae50bd5c7c3c66f2278fe66ace5317d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "references/visual-selection.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/build-template-gallery.mjs",
+      "size": 9334,
+      "sha256": "3808cc94d5a780bb713e7c52e91d27c1ce5ab8a53400ef7f415cfacf6d94ade3",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/build-template-gallery.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/compare-images.mjs",
+      "size": 1499,
+      "sha256": "13dce2f99c08e4f88cb565f73b7e6ba87b963b4302279a127d4d378fa5ed7b97",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/compare-images.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/inspect-pptx.py",
+      "size": 5806,
+      "sha256": "8dbb419c1bf88d56362b75cd26bc85b5c9d588b1c82fca411dfec5928b8bd455",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/inspect-pptx.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/qa-browser.mjs",
+      "size": 7564,
+      "sha256": "25ba89a7a5227c4884bea2088b024149c64bcb2b03c902020f0bc584e8db8ff8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/qa-browser.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/qa-dual.py",
+      "size": 4019,
+      "sha256": "769c3b8c4052c685ad3deebec237ecc96b8eef11aefa47af508fea56d56ed4e1",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/qa-dual.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/render-dual.mjs",
+      "size": 33378,
+      "sha256": "6241186c086e382b6662d52cffc5dd2cfdb07517b181d553f0980ef3c0e7497f",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/render-dual.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/template-gallery.mjs",
+      "size": 1818,
+      "sha256": "539757ee0a29d88488fb27b635110424649697189e1405a7c32f3957752aa5bd",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/template-gallery.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/template-selection.mjs",
+      "size": 4397,
+      "sha256": "7bb17295c9c07169e23c2c7c28be82f352d9c04387c60e1635e6f73cbce5482d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/template-selection.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/scripts/verify_install.py",
+      "size": 6420,
+      "sha256": "5a86121201e90561cddffb25367447f574f41c806594a827c18248641391ec7d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "scripts/verify_install.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/tests/qa-gallery.mjs",
+      "size": 4561,
+      "sha256": "8c8b7c3641d09ddd569c609a7526f14f981bbe9878de0df241cfb89a55b2ab7d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "tests/qa-gallery.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/tests/test_contract.py",
+      "size": 3793,
+      "sha256": "1358807e6d6b0330b8d37d0f340b9a10e68dd64130a73248ab82490c610e4fa7",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "tests/test_contract.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/tests/test_gallery_selection.py",
+      "size": 1821,
+      "sha256": "5f56546e92e02338dc2430a1e55c39798e9143cdf83df84c95dddc3aa2dfe2f1",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "tests/test_gallery_selection.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/tests/test_open_source.py",
+      "size": 7051,
+      "sha256": "03e51dfbc1e4d7831ef479bd7394e78e66a526810ae50cdeb9cf2479c2754c03",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "tests/test_open_source.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/tests/test_styles.py",
+      "size": 11235,
+      "sha256": "6b3c3b3808c13f39a49acf48d2082a804b15bb8a844c2e3f57d3d7eaee12030d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "tests/test_styles.py"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/bug_report.yml",
+      "size": 1606,
+      "sha256": "5e4105e6eb3fba91356404f9cf326b54867ed9f2bb85136702619f6131879572",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/bug_report.yml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/config.yml",
+      "size": 328,
+      "sha256": "aa1f3e0bda230b3d64bfe979b61302fb5231c8175f44360f385816c914d0ef3b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/config.yml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/feature_request.yml",
+      "size": 1099,
+      "sha256": "9ac99498a0bfbaef113fd5e0051f3ad1af2163a348bf42914373c2ca8d8bf51b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/feature_request.yml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/question.yml",
+      "size": 438,
+      "sha256": "e42d5c6f95e1e8edf5a324d31d6cee9ba5cd403125fcdac6c3d69fb09546c2f9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.github/ISSUE_TEMPLATE/question.yml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.github/pull_request_template.md",
+      "size": 418,
+      "sha256": "32cf673a6a613b48cfe79f41110aeee5d35a776b0d117f1d02b269c420d847da",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.github/pull_request_template.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.github/workflows/presenter-runtime-sync.yml",
+      "size": 618,
+      "sha256": "1b666ac89b135a48c7938efc3e738bedfb6f3f4a956a8773e1b2a23c0939e45d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.github/workflows/presenter-runtime-sync.yml"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/.gitignore",
+      "size": 19,
+      "sha256": "3337b5a532e15c3e79fe9bc5f00d45a0319b2d3e17a12dff9b62f416c6d6a74d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/.gitignore"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/CONTRIBUTING.md",
+      "size": 1943,
+      "sha256": "ed95404a4919ad6bd43f569d0416346a763f93f1bfde400ee49bcb32686cb2ff",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/CONTRIBUTING.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/LICENSE",
+      "size": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/LICENSE"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/README.en.md",
+      "size": 26310,
+      "sha256": "9023078e4edfd82492c1e50e71696df4301b65973506976c91cb3e7bc1b88a54",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/README.en.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/README.md",
+      "size": 24832,
+      "sha256": "58360b425706e29ea79ed8bd3e26f0b322a69926e164a3d223aa24692581698f",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/README.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/SKILL.md",
+      "size": 43125,
+      "sha256": "57f046e2c8600bb9d5de9dafc6ff1860d13e28eb0d94c6790c58e8ca8ca5e839",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/SKILL.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/SPONSORS.md",
+      "size": 1675,
+      "sha256": "11140416d492dfd1ac5dd13e9c7d96da09a310f84ca365c80b98e89f5f0aa185",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/SPONSORS.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/motion.min.js",
+      "size": 64206,
+      "sha256": "45615c1e7639fb9828942d0689c897e745690b0f6df13022223c9409fc01557c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/motion.min.js"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/ppt-skill-showcase.png",
+      "size": 3579882,
+      "sha256": "59123f156fa7f30617c754d551cd56b1343224eb005e3bd98ecf3cf3a09eacb4",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/ppt-skill-showcase.png"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/dune.webp",
+      "size": 160742,
+      "sha256": "6456386ea5b98bdd43fbef7e3c80b2527131f5580c3972aaff3d9a7a596031c0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/dune.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/forest-ink.webp",
+      "size": 237774,
+      "sha256": "e6f9df859806344533b7425c64aed82e3dfbe1450ccb5fccbecdca9be0e3cfd2",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/forest-ink.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/indigo-porcelain.webp",
+      "size": 130840,
+      "sha256": "bb935571900303ae9d5febd04e1598e091bdf5bbdabd8766f8b108baaa5638f8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/indigo-porcelain.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/kraft-paper.webp",
+      "size": 256352,
+      "sha256": "0637a027068c2f14facbfca802efe98ed9bd35fd15bdfc47b65cddd53a054d9a",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/kraft-paper.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/monocle-classic.webp",
+      "size": 184520,
+      "sha256": "96c4edc98c1facb6c5f4d636f2c80d2bfd073f8b510075a4a4959f3c55accdf0",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-a/monocle-classic.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/ikb-dot-gradient.webp",
+      "size": 385692,
+      "sha256": "d0c43b937f1e61031fb5ff9daf5e91fd5032eba3cc72f40abd93b0d93c2fd092",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/ikb-dot-gradient.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/lemon-green-dot-shadow.webp",
+      "size": 145062,
+      "sha256": "629eb0b45381d22bbc6a581d37cfc6c4a0e371570b8f8896619562a1420ab81c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/lemon-green-dot-shadow.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/lemon-grid.webp",
+      "size": 65512,
+      "sha256": "41391448c19c5d52c7f35e953f0a9172d3272f1934e1c597987014bba2e50cef",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/lemon-grid.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/safety-orange-halftone.webp",
+      "size": 255056,
+      "sha256": "324df63073f53b58a6424f8a56beecc66cfa28aa4831315d7f19e135780579a6",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/screenshot-backgrounds/style-b/safety-orange-halftone.webp"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/template-swiss.html",
+      "size": 163877,
+      "sha256": "97f3a70df0933a31e79710216edc65eca872625c41caac744512c6dcad7342ef",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/template-swiss.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/assets/template.html",
+      "size": 103183,
+      "sha256": "e97ae73269d34afa683bb051c85957d68cd6447b26e3a192f96fea382174488e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/assets/template.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/docs/unification-plan.md",
+      "size": 6339,
+      "sha256": "839961ed8e9ab6bc4ddc28804845e412c48efb4d3d111eaac5a333a52d7341e8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/docs/unification-plan.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/checklist.md",
+      "size": 37087,
+      "sha256": "8a7f55634ce113f4932d5cc835e17b81ce479c91953cf7ff1d28b979714b42b9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/checklist.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/components.md",
+      "size": 15502,
+      "sha256": "dca1b1d2476fde014f07217319f3ad90b8056255e221c680933b8db2aeddebb9",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/components.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/image-prompts.md",
+      "size": 12415,
+      "sha256": "dae1ce04bbeb75d5222dc2e5196d438af6512acbc125e91b1594b41a1850d6f8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/image-prompts.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/layouts-swiss.md",
+      "size": 52764,
+      "sha256": "395392f380f010249afb244214d994d36bffc3e8ae052473dc3a81a357c660ad",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/layouts-swiss.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/layouts.md",
+      "size": 28771,
+      "sha256": "d156d1763d9838cfed4fcca83246ac902d9e722e97b9cceddfe1eeeda9f168ac",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/layouts.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/presenter-mode.md",
+      "size": 11294,
+      "sha256": "30b93637e96459ba70c5011e0c46ef5bb5763e5a3c8de317a85dffa7b3a09426",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/presenter-mode.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/screenshot-framing.md",
+      "size": 8260,
+      "sha256": "981ee5f10878a7cf039d31092ba8e76da6cf37b06144ea464df85afe19ea940b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/screenshot-framing.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/swiss-layout-lock.md",
+      "size": 6121,
+      "sha256": "5eeadd9648fade569e305d6928a4dfb93b841a4fb38eda249a5ad380c3abe217",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/swiss-layout-lock.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/swiss-map-component.md",
+      "size": 13499,
+      "sha256": "057db8cc245d2c3d760206dd73cd57a57e66c831ffc02c0c67ed799fc2092b8d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/swiss-map-component.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/themes-swiss.md",
+      "size": 5660,
+      "sha256": "eec246cd44a1674990d6fe614ee32a59912695c317279a1b86d2710db0319bc8",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/themes-swiss.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/references/themes.md",
+      "size": 3554,
+      "sha256": "a4bee3ef7b22d56fb904b0643a117368d85f0265ceccdf5111ad497fe22cc656",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/references/themes.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/scripts/check-presenter-runtime-sync.mjs",
+      "size": 1759,
+      "sha256": "53d14553b2853c835c99d55732972059b183bc68fccc5b7897691db78ee08d79",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/scripts/check-presenter-runtime-sync.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/scripts/validate-presenter-mode.mjs",
+      "size": 8676,
+      "sha256": "7a074b7f122b6c8fed9d0e0cdf27067f64516a48de436e432bb9783d24e8a579",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/scripts/validate-presenter-mode.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/guizang-ppt-skill/scripts/validate-swiss-deck.mjs",
+      "size": 13601,
+      "sha256": "86735de23bb91cc3b4d9bfc5d9f956b5b02bdc0f14c96da2010617b4e660d4d5",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/guizang-ppt-skill/scripts/validate-swiss-deck.mjs"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/LICENSE",
+      "size": 1070,
+      "sha256": "458e831883c78ad0b3a2e8954b532b3f0e34f153adc41ea9fecb8ad812f8b421",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/LICENSE"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/README.md",
+      "size": 2695,
+      "sha256": "ba611caa1fbe72a404bd5c6dd48a47ee44bb4d4d30cd4f616fd8fd164438e028",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/README.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/SOURCE.json",
+      "size": 4207,
+      "sha256": "dca29b8dc7adea1a9a7378d7e2aa9e1c662e0f9cdcd5535be8989329243dac5c",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/SOURCE.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/shared/tokens.css",
+      "size": 1116,
+      "sha256": "66192d991352df9b6ff85f5a1dbb9f57a884de03aa79b0aeda28c78cb5dbae34",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/shared/tokens.css"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/01-cover.html",
+      "size": 1612,
+      "sha256": "5f3611094d005b5682d19d1499f5ae7ed0f4d42e538ea5fb09965c18dd193b71",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/01-cover.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/02-divider.html",
+      "size": 815,
+      "sha256": "1b33f995d8ae63d4d50cd92026e50b1e1486026f821bb433ac9cfe5adebcc436",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/02-divider.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/03-three-column.html",
+      "size": 2632,
+      "sha256": "9a30e18526c9e029d5b43b6eb606f2bfd76d9c21be0f75b28093b2a7a7dc918e",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/03-three-column.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/04-mapping.html",
+      "size": 2992,
+      "sha256": "8a6720286971c6652ddc91a86f1b75708d696298208a1180e8e1572a4995b3d5",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/04-mapping.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/05-compare-table.html",
+      "size": 3886,
+      "sha256": "5c86ad19f1ec228e49c6e0436680fdbc65c733b21e62f45154753984ab008e20",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/05-compare-table.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/06-dark-contrast.html",
+      "size": 2326,
+      "sha256": "2a30a978818a80093e584c61c4e2254b4fab4d5746246094cd0ead3af9aba175",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/06-dark-contrast.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/07-pipeline.html",
+      "size": 2860,
+      "sha256": "042198d7f8d739712dc3d0df344c3e7f26352c90805dcc3326edc3e8c06e799b",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/07-pipeline.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/editorial-pptx-deck/templates/08-closing.html",
+      "size": 1686,
+      "sha256": "15b9252b67a8e83a88f681e33d95d7340e4157c0d1e499f59b8485496512e43d",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/editorial-pptx-deck/templates/08-closing.html"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/slidecraft/LICENSE",
+      "size": 1080,
+      "sha256": "fde3ee5021a2b0c664d9a9944e6d55933c916c8d022cbe19b2507ec80d69b9ee",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/slidecraft/LICENSE"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/slidecraft/README.md",
+      "size": 9881,
+      "sha256": "9e3cc12b9d4cd0c4ba3cf281b8f1b8c33a18cfc3241e3f1e9c4e3c429bf7d5cb",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/slidecraft/README.md"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/slidecraft/SOURCE.json",
+      "size": 1228,
+      "sha256": "50422ad7545b76381eeed4b3bd544c24563d636fbc8cd68e2563230904d0b395",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/slidecraft/SOURCE.json"
+    },
+    {
+      "source": "runtime-sources/james-simplistic-ppt-skill/vendor/open-source/slidecraft/references/STYLE_PRESETS.md",
+      "size": 8197,
+      "sha256": "bb0e9105e92421820b38b391bb8b8ea6df2346e5d6ebe0d7cdf7062ea068d0c2",
+      "executable": false,
+      "package": "james-simplistic-ppt-skill",
+      "target": "vendor/open-source/slidecraft/references/STYLE_PRESETS.md"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/LICENSE",
+      "size": 34523,
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "LICENSE"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/SKILL.md",
+      "size": 14455,
+      "sha256": "019f37d9ae077a61a182a5b3fae7182893fc7a551dd2699840e4fadcbde2bcfc",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/agents/openai.yaml",
+      "size": 461,
+      "sha256": "e2b94cd1f68e4aa7545349066425f82950f4641750f71ca1dcd0b25257e7b354",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/assets/example-script.json",
+      "size": 2005,
+      "sha256": "61483b9f01c2af997edd5142b3651ffa6811319fa20077930adb7ce9a11124f7",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "assets/example-script.json"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/assets/icon.svg",
+      "size": 1210,
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "assets/icon.svg"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/references/colour-format.md",
+      "size": 11561,
+      "sha256": "6b159ca781924b97ecc034f897270b455350f405bea07a7d5d3e7a917883d5f5",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "references/colour-format.md"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/references/integration.md",
+      "size": 4165,
+      "sha256": "d69e7991d8aa957eae8482d7aaaa633199bc4970d055d306195d9782b79f80ad",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "references/integration.md"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/references/research.md",
+      "size": 4440,
+      "sha256": "ae628b15f092102b384411a2c8342745a95f126e1e26dfaf709df8c0c0148664",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "references/research.md"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/references/voice-examples.md",
+      "size": 4480,
+      "sha256": "81cc151f191348ec08ef40c2d5fb47aa6781000dec4f87059faad4bc7cc0d383",
+      "executable": false,
+      "package": "james-spoken-script",
+      "target": "references/voice-examples.md"
+    },
+    {
+      "source": "runtime-sources/james-spoken-script/scripts/render-script.sh",
+      "size": 21912,
+      "sha256": "fcf1a546058d8ea754e346c57a02b952723bcdb13dee5ac8691ea4175940e485",
+      "executable": true,
+      "package": "james-spoken-script",
+      "target": "scripts/render-script.sh"
+    },
+    {
+      "source": "runtime-sources/mochi-node-lock/package-lock.json",
+      "size": 3445,
+      "sha256": "5de6622db7c8fccc9db389e8b2ba1a94b6ccdbc31565df1c6f9c0c491254d035",
+      "executable": false,
+      "package": "mochi-node-lock",
+      "target": "package-lock.json"
+    },
+    {
+      "source": "runtime-sources/mochi-node-lock/package.json",
+      "size": 488,
+      "sha256": "3a0c19498993b1d103f376e01e268923188c208ae44461ce3f300e1a2bd89ae8",
+      "executable": false,
+      "package": "mochi-node-lock",
+      "target": "package.json"
+    },
+    {
+      "source": "runtime-sources/pptxgenjs-cjs-runtime/LICENSE",
+      "size": 1081,
+      "sha256": "7a2bfe96150786ed1908b8e63f98ebab88875c1e79e28faff6649e0f11f77e52",
+      "executable": false,
+      "package": "pptxgenjs-cjs-runtime",
+      "target": "LICENSE"
+    },
+    {
+      "source": "runtime-sources/pptxgenjs-cjs-runtime/NOTICE.md",
+      "size": 1692,
+      "sha256": "d62b762bb881aacd28639df8126fbe09a03f6a01a7b06e7f7161fca7b7b8a541",
+      "executable": false,
+      "package": "pptxgenjs-cjs-runtime",
+      "target": "NOTICE.md"
+    },
+    {
+      "source": "runtime-sources/pptxgenjs-cjs-runtime/PROVENANCE.json",
+      "size": 899,
+      "sha256": "7e5f3174b26b9dce057cc9fc2fd0e00ec686e2b76936f9182d2f9df4e0e92150",
+      "executable": false,
+      "package": "pptxgenjs-cjs-runtime",
+      "target": "PROVENANCE.json"
+    },
+    {
+      "source": "runtime-sources/pptxgenjs-cjs-runtime/UPSTREAM-PACKAGE.json",
+      "size": 2265,
+      "sha256": "a4fc694898ef6f7da4c5840b799b593a0a74e9e05b7490b2ac5ee144762db477",
+      "executable": false,
+      "package": "pptxgenjs-cjs-runtime",
+      "target": "UPSTREAM-PACKAGE.json"
+    },
+    {
+      "source": "runtime-sources/pptxgenjs-cjs-runtime/dist/pptxgen.cjs.js",
+      "size": 516944,
+      "sha256": "873d182a8e2e1c0b5e522ef146117936b96b9b2024667bd4c1de59e2b031d27a",
+      "executable": false,
+      "package": "pptxgenjs-cjs-runtime",
+      "target": "dist/pptxgen.cjs.js"
+    },
+    {
+      "source": "runtime-sources/pptxgenjs-cjs-runtime/package.json",
+      "size": 637,
+      "sha256": "d8e40a4b021c52fdb25a9b46682288f38a66f742abd8a527900a11742b06960a",
+      "executable": false,
+      "package": "pptxgenjs-cjs-runtime",
+      "target": "package.json"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/LICENSE",
+      "size": 1092,
+      "sha256": "9700150926a1f2f3bcc823c1a2904cabb1843fbfb84a42d302218b3c0cda27f0",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "LICENSE"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/SKILL.md",
+      "size": 7106,
+      "sha256": "f8d8d21165e1e30d39fc91fef85dfc734d5b442e1ff91555bbdb311c6b6a1ac6",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/THIRD_PARTY-NOTICES.md",
+      "size": 848,
+      "sha256": "100bb134a1cea474282232a486d1ef773bcd5476084a06434122e33d57f7570b",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "THIRD_PARTY-NOTICES.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/VALIDATION.md",
+      "size": 882,
+      "sha256": "ee246d37b34d9f12f2cfaeebc316b997b02462163e3ef86f5168dea34f5b4ddf",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "VALIDATION.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/agents/openai.yaml",
+      "size": 352,
+      "sha256": "83b5c21869d54f5acaecbf5d5775dab6002e48dbb813b091036e44812dfc3719",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "agents/openai.yaml"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/assets/analysis.schema.json",
+      "size": 2871,
+      "sha256": "8a92446ffb9de5e9bd41334389c8c878aa11570186715c0a9082fa11b8b7e630",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "assets/analysis.schema.json"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/assets/flow.svg",
+      "size": 4617,
+      "sha256": "34ab189a22d946bedf4629605d1fe9befed526e0e868f032f36d0e5a51fa8039",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "assets/flow.svg"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/references/analysis-method.md",
+      "size": 4356,
+      "sha256": "c4b471b156129999c9255fea7137860e42fc52d62a33151fe5b622d392efad22",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "references/analysis-method.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/references/case-study.md",
+      "size": 1802,
+      "sha256": "cd05e880e05416b699c6b49f0db760247e0b39f578b80d0129cd99a7b049cd7a",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "references/case-study.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/references/omr-runtime.md",
+      "size": 4108,
+      "sha256": "0b99d5f453cd6227da2e6785fdc2031f1f2064a8b309c9a988cf3f1a00711089",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "references/omr-runtime.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/references/output-contract.md",
+      "size": 2746,
+      "sha256": "a07971081910365f7dab9452f7cf63806fad3c11eb5048776cbe06e830a6c252",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "references/output-contract.md"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/requirements.txt",
+      "size": 37,
+      "sha256": "94365ed593799ea871e0a5c112728e3df56c0b81f5ce8ff8e79186725b00699b",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "requirements.txt"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/scripts/analysis_core.py",
+      "size": 40948,
+      "sha256": "7ce2f7d1a79099a0011cfc5b37b02172fca642667e4c82a1e9fef05b0dd122d0",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "scripts/analysis_core.py"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/scripts/score_harmony.py",
+      "size": 38832,
+      "sha256": "e4f922f749436540bd47f0cc16b62faedf26c143215dadac690f9a63a63ca7b8",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "scripts/score_harmony.py"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/scripts/validate_run.py",
+      "size": 12726,
+      "sha256": "51e4f7beaf56eda892080268a55fc138cf5aa0bc57b1ce600f9e3205062c3a96",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "scripts/validate_run.py"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/tests/fixtures/cadence-suite.musicxml",
+      "size": 13920,
+      "sha256": "d1907a603c2beefeda287a8a2ac78ebadb296290a9bc17b1fcfb4ae04d1b3384",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "tests/fixtures/cadence-suite.musicxml"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/tests/fixtures/cadence-suite.pdf",
+      "size": 19311,
+      "sha256": "7b2aaa6104ac8de86296e7097fb0297ca05738b8db307265392fd05baf421084",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "tests/fixtures/cadence-suite.pdf"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/tests/fixtures/modulation-suite.musicxml",
+      "size": 23027,
+      "sha256": "4023b1acabd67ad62bdf4f8dce858829dbeb9afdcbce5d0588049a3afd864c48",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "tests/fixtures/modulation-suite.musicxml"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/tests/make_fixture.py",
+      "size": 4415,
+      "sha256": "a85b039a564e27faa062116466fa6f6cc1b2d92952e5b4695746451416ad86a6",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "tests/make_fixture.py"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/tests/test_analysis.py",
+      "size": 23473,
+      "sha256": "efe2ccf8f5a1d73e6f7c9ab9ad8801cc722af4bf53b2ec8608d1d6e836c793cf",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "tests/test_analysis.py"
+    },
+    {
+      "source": "runtime-sources/score-harmony-analyzer/tests/test_security.py",
+      "size": 6427,
+      "sha256": "7c4389b260e56b4a587578a6a0b9ea851f51f889823673c1820a74e1ad8cfb85",
+      "executable": false,
+      "package": "score-harmony-analyzer",
+      "target": "tests/test_security.py"
+    },
+    {
+      "source": "runtime-sources/simon-skills/LICENSE",
+      "size": 1068,
+      "sha256": "f833a14653a0a090490e7d17c673f5459ac98c600aa041b628c9a10c7525994d",
+      "executable": false
+    },
+    {
+      "source": "runtime-sources/simon-skills/video-common/SKILL.md",
+      "size": 1877,
+      "sha256": "a362a81ab0f97a232320c2e15e163013714124ca07a0de6bd34de83460d2bfec",
+      "executable": false,
+      "package": "video-common",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/video-common/references/compliance.md",
+      "size": 860,
+      "sha256": "d3c826ce989c2941578e9f5441463abdc247b66c342a1d6438e1fea4a5cbdf09",
+      "executable": false,
+      "package": "video-common",
+      "target": "references/compliance.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/video-common/references/cover-qa.md",
+      "size": 1345,
+      "sha256": "0fd5490a582c34e924f60e0d977e4f862143d6c5c43c6ad27e015f536a6a6629",
+      "executable": false,
+      "package": "video-common",
+      "target": "references/cover-qa.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/video-common/references/delivery-qa.md",
+      "size": 1511,
+      "sha256": "809044af7dbbf5b001e7f028f7faf514ee58c0bebbb12573a2a7eb4068247849",
+      "executable": false,
+      "package": "video-common",
+      "target": "references/delivery-qa.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/video-common/references/fact-check.md",
+      "size": 1383,
+      "sha256": "4cfdab619ba2b2bee7b5eba016e7e3c0a46bd27ae9090789ccafa69b155db4b5",
+      "executable": false,
+      "package": "video-common",
+      "target": "references/fact-check.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/video-common/references/platform-copy.md",
+      "size": 1306,
+      "sha256": "41720bac60072706dd604dc9bde3e4ccfa9003e4b415238ac1e5ac046ce8d376",
+      "executable": false,
+      "package": "video-common",
+      "target": "references/platform-copy.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/README.md",
+      "size": 7371,
+      "sha256": "7fc2a9e7cbd2e5e31c26ac567e924c7899a753975163b248d212bad69866dd2d",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "README.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/SKILL.md",
+      "size": 13041,
+      "sha256": "6b7dff4ea4f7f59c35e656d49bedda019cebeb8cb9cdb4be59b5b2b7e3f1f81c",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "SKILL.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/assets/fonts/OFL.txt",
+      "size": 4432,
+      "sha256": "0df7e09be4c2c850a48bd8beb9cd64b343aad49cd5d3f6cfb2ad2e3d28a56ca4",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "assets/fonts/OFL.txt"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/bin/wb",
+      "size": 3907,
+      "sha256": "6f996afa4244889d8a0e9376e8641c2bdb34c530fb2b492b5281fbffa4bcdf25",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "bin/wb"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/captions.cjs",
+      "size": 6142,
+      "sha256": "afc204f3b98eb9480adbe2e0f1798ef5fc3c4af1210959d4eb93ba25331f7881",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/captions.cjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/fetch-logo.mjs",
+      "size": 5767,
+      "sha256": "2ae82a6db51661a9294d30c82e720f2c5a1dbabf229c5e4abeb717006ddb5cb8",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/fetch-logo.mjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/gen-image.mjs",
+      "size": 11659,
+      "sha256": "eb9cf1710b54690fe4fcb5675b211d3abe3fdfb9f26f7a2b8fbb74c096511c3c",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/gen-image.mjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/mix-bgm.mjs",
+      "size": 4476,
+      "sha256": "00e0c156c4869ad7123c0203152ee59ff7332328bfc935fc7f707d8b4f126984",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/mix-bgm.mjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/paths.cjs",
+      "size": 2541,
+      "sha256": "36f8ce871f78d644378087f4d4adb6fb4723a041fab43a3fc6e4f6a3c6824b67",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/paths.cjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/render.html",
+      "size": 22861,
+      "sha256": "6a585e53dd58b673660687033cb336567cee027e839063574c20107d22f23475",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/render.html"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/render.js",
+      "size": 15139,
+      "sha256": "9fe1ae550c06b3dcf6cdde3d8fb05f22cecaa519bae5ec018a5197a490b0a61e",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/render.js"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/scene-dsl.js",
+      "size": 23078,
+      "sha256": "c446148672b2470f350c17726e82e84fc231af1507827c5c25c92c297d867a3d",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/scene-dsl.js"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/tts-edge.py",
+      "size": 2475,
+      "sha256": "92c0ed52edda88092323d6f040469951bcbee946b81e5e961a489b11e6ecb663",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/tts-edge.py"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/tts-volc.mjs",
+      "size": 3167,
+      "sha256": "455b8b17438b830daf980135d1b9fea24c00c4a9b973b54ff4f9b5a17afd48f8",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/tts-volc.mjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/tts/content-cache.mjs",
+      "size": 3264,
+      "sha256": "5e7b8e60995138ed3c8900701f928b24187694d51bebaf22d5362b56e5c51bb1",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/tts/content-cache.mjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/lib/tts/tts.mjs",
+      "size": 8753,
+      "sha256": "afd7e2ede8fbf31326b5bb1cf12323ba503acc4032a45f01d9ce27055e0ee899",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "lib/tts/tts.mjs"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/references/dsl.md",
+      "size": 6047,
+      "sha256": "eb209fb0d08c0a6d37c34bab8c57bb358b6d50e9c48ff6f4fe936245e54e3a02",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "references/dsl.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/references/publish.md",
+      "size": 2573,
+      "sha256": "d845a5464cc3159bb3a18f86952f8c9d665429de3c19bfaca2b13ba48a1303ac",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "references/publish.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/references/scene-patterns.md",
+      "size": 4563,
+      "sha256": "d737fb57a4f5bfbde9f0a4b271c70d599e52060aa5464de1b05c1d757b437607",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "references/scene-patterns.md"
+    },
+    {
+      "source": "runtime-sources/simon-skills/whiteboard-video/references/stickers.md",
+      "size": 5127,
+      "sha256": "2e83bffce3bd7271d42bdbfc8f620209363b65eac9747022a0c30ff95a000525",
+      "executable": false,
+      "package": "whiteboard-video",
+      "target": "references/stickers.md"
+    },
+    {
+      "source": "runtime.json",
+      "size": 901,
+      "sha256": "a10d1d80d555f1c3649c3d19669b1c70acf802ad130cbbb2da72f274c3b529d9",
+      "executable": false,
+      "package": "studio",
+      "target": "runtime.json"
+    },
+    {
+      "source": "scripts/__init__.py",
+      "size": 65,
+      "sha256": "3f89dbd51992ad5c11de752021a88073b1c51e1ff576dd28914e624ce8f15fd1",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/__init__.py"
+    },
+    {
+      "source": "scripts/artifact_lab.py",
+      "size": 18052,
+      "sha256": "6a42335be29c4a324b2d276f3a0c6182c794589f68d9f1ccd029ab06ef9f755a",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/artifact_lab.py"
+    },
+    {
+      "source": "scripts/audio_score_listener.py",
+      "size": 33845,
+      "sha256": "0c8b157c575ad60a585c9ae1bdfde690f3d7de922e90a4d22727902a4e972546",
+      "executable": true,
+      "package": "studio",
+      "target": "scripts/audio_score_listener.py"
+    },
+    {
+      "source": "scripts/ctps",
+      "size": 194,
+      "sha256": "e8f78991d6584a0379c601669efaa7acd7f6b0008003af68d6c10097404a6ce0",
+      "executable": true,
+      "package": "studio",
+      "target": "scripts/ctps"
+    },
+    {
+      "source": "scripts/ingest_resource.py",
+      "size": 1990,
+      "sha256": "0c1b946ff70213e0f01794f836626b75f76dcfcee1144532c9fba71e18cba502",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/ingest_resource.py"
+    },
+    {
+      "source": "scripts/intelligence_store.py",
+      "size": 12361,
+      "sha256": "367b0f1b60c39e35ead1d2d0ef95be133ce997d951515a548b219e435265bd11",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/intelligence_store.py"
+    },
+    {
+      "source": "scripts/learning_models.py",
+      "size": 6771,
+      "sha256": "814d6187412fdb6fb76e0b20aea843880ca80309df89b484c03293b3f924ca3e",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/learning_models.py"
+    },
+    {
+      "source": "scripts/learning_pack.py",
+      "size": 3302,
+      "sha256": "343a80f241ca1a05c72c3b94d6f56eb76f37fd63a306130e826627160e03ae83",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/learning_pack.py"
+    },
+    {
+      "source": "scripts/learning_store.py",
+      "size": 9207,
+      "sha256": "62075e0792a8e695e0d933fc368e53dbe2bf3e2053227025cb515a978caa3381",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/learning_store.py"
+    },
+    {
+      "source": "scripts/lecture_audio_pipeline.py",
+      "size": 28880,
+      "sha256": "3bd75a8e0e67d600bc88ec89de63ed705f93b667d65d8f6a5d899d56ad3c3351",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/lecture_audio_pipeline.py"
+    },
+    {
+      "source": "scripts/link_evidence.py",
+      "size": 2678,
+      "sha256": "e5b62eb6b10b74dba31d158f86cecb74c8c1824a62d01ed2faa7b7d5b8b39d0d",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/link_evidence.py"
+    },
+    {
+      "source": "scripts/mochi_whiteboard.py",
+      "size": 11479,
+      "sha256": "cc74401f5d45e87a32091b49828a4afef45d6c352381d44e72ab9cf1a560b3b6",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/mochi_whiteboard.py"
+    },
+    {
+      "source": "scripts/presentation_studio.py",
+      "size": 3670,
+      "sha256": "b1febfa8b468086158664405612561e9ca5d83494742228cb05bb0e1f808fbe2",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/presentation_studio.py"
+    },
+    {
+      "source": "scripts/query_intelligence.py",
+      "size": 2421,
+      "sha256": "eb27ce6e2942fd335e6489b80e99f32a85a1dd8d92d112717365496373591e3d",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/query_intelligence.py"
+    },
+    {
+      "source": "scripts/rebuild_intelligence.py",
+      "size": 729,
+      "sha256": "440528ef7cbeba7686ab982c6ce3cb748657a0377f07aaa68068fecccfabf0d7",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/rebuild_intelligence.py"
+    },
+    {
+      "source": "scripts/repertoire_fingerprint.py",
+      "size": 8130,
+      "sha256": "8bec155b50da1f71720648c5a5c59a15b1eac9802d166ca6b6e8a66d4db683b0",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/repertoire_fingerprint.py"
+    },
+    {
+      "source": "scripts/score_audio_align.py",
+      "size": 8548,
+      "sha256": "e880fdb27a5e0d79a25f06df79a65d2d9077d2949a0232cd13fb4d80c7ff5d77",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/score_audio_align.py"
+    },
+    {
+      "source": "scripts/search_knowledge.py",
+      "size": 8185,
+      "sha256": "9aaad6eab480b76c9362403a30e61e9a67c238596e01f1d3bb9bc067f33631e8",
+      "executable": false,
+      "package": "studio",
+      "target": "scripts/search_knowledge.py"
+    },
+    {
+      "source": "scripts/tpa",
+      "size": 651,
+      "sha256": "f146b63cef0879c852a17a4bbd7a516444ff062c92caa40979354658d4f390a0",
+      "executable": true,
+      "package": "studio",
+      "target": "scripts/tpa"
+    },
+    {
+      "source": "scripts/transcribe_lecture.py",
+      "size": 3867,
+      "sha256": "f4eb0988ded012cc61feb1a0097758197d24b9562baaf2f883171fb12c427bdb",
+      "executable": true,
+      "package": "studio",
+      "target": "scripts/transcribe_lecture.py"
+    },
+    {
+      "source": "setup/RELEASE_CHECKLIST.md",
+      "size": 4129,
+      "sha256": "77ef465326947ba8880cfd0f224db00574a2c909b2390eeabd16ef6d74d5c146",
+      "executable": false
+    },
+    {
+      "source": "setup/SETUP_PROMPT.md",
+      "size": 3237,
+      "sha256": "3db7e0dec1285f2edeb28a6cdb6f29f0e7658ce9973ebd7ac5e1b63d534f9e7c",
+      "executable": false
+    },
+    {
+      "source": "setup/build_manifest.py",
+      "size": 2875,
+      "sha256": "eb1980f6d979f101caa67decf6765c62f6feeb2b60f2bc74d0787a1cfda35500",
+      "executable": false
+    },
+    {
+      "source": "setup/external-assets.json",
+      "size": 412,
+      "sha256": "669323ba8e33f4266331be6ad2073aedbf7d5373246bb2f029505126d2a7fc26",
+      "executable": false
+    },
+    {
+      "source": "setup/install_sources.py",
+      "size": 9972,
+      "sha256": "3a332156ecbb77dfa9b34723491eb614a24f4cfd18a9fa337795feced79e819f",
+      "executable": false
+    },
+    {
+      "source": "setup/runtime-installation.md",
+      "size": 32511,
+      "sha256": "9703eb930a88c38233bbcd8c8824d676c921987c66b171eb9252eb0cc9fbdc16",
+      "executable": false
+    },
+    {
+      "source": "setup/test_install_sources.py",
+      "size": 2249,
+      "sha256": "799c57353dce0152766c225b820bb3a184c83fbaf9201198e080e2a2eed73438",
+      "executable": false
+    },
+    {
+      "source": "tests/run_auto_segmentation_mock_e2e.py",
+      "size": 3702,
+      "sha256": "81ae05b98678bff017c9641c31f3ffa82c907101f2cde9a142028d5ff6bda0b2",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/run_auto_segmentation_mock_e2e.py"
+    },
+    {
+      "source": "tests/run_recording_mock_e2e.py",
+      "size": 11193,
+      "sha256": "842792b53b2ee3ac9f7ffa508d6240b950b18ce3cfacb65f5073d9bcdcbcced3",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/run_recording_mock_e2e.py"
+    },
+    {
+      "source": "tests/test_artifact_lab_runtime.py",
+      "size": 10707,
+      "sha256": "ba0d34d4f1e05ddd3ec481e07ed26670f0cf699270ceafc538fc09cc6aaa2686",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_artifact_lab_runtime.py"
+    },
+    {
+      "source": "tests/test_audio_score_listener_contract.py",
+      "size": 4854,
+      "sha256": "fa783fa7fc2e0224bdca258bb3f9463a93c9c844adede09022090dac583b7df5",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_audio_score_listener_contract.py"
+    },
+    {
+      "source": "tests/test_caplin_learning_store.py",
+      "size": 4709,
+      "sha256": "c2c6606e33816eb6fb4cd99a10618a2c13220bdb65b656c305d8d63c94e61be3",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_caplin_learning_store.py"
+    },
+    {
+      "source": "tests/test_caplin_skill_contract.py",
+      "size": 1419,
+      "sha256": "990414a96e432fbe3645fe057931133450c37a30019669b2a96b1a15ac2f6159",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_caplin_skill_contract.py"
+    },
+    {
+      "source": "tests/test_google_fallback.py",
+      "size": 10985,
+      "sha256": "397e3cef324f853c7518f0a28e85620f7c655bc2945390ac7b37dbc514c46e7e",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_google_fallback.py"
+    },
+    {
+      "source": "tests/test_google_rate_limit_guard.py",
+      "size": 6152,
+      "sha256": "2e7a54b6d845827593012c5e631e512b2b3c5a30502b3da5471fe6c97c711096",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_google_rate_limit_guard.py"
+    },
+    {
+      "source": "tests/test_intelligence.py",
+      "size": 2704,
+      "sha256": "7d00ab233bbe359a90395395f82e4915ee6f6042a644984b231ad104f554e271",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_intelligence.py"
+    },
+    {
+      "source": "tests/test_intelligence_retrieval.py",
+      "size": 1882,
+      "sha256": "4c076511cc4ae36a98a8cf782a702ede6cc817a2d57095c0e18daf255782aeb1",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_intelligence_retrieval.py"
+    },
+    {
+      "source": "tests/test_intelligence_store.py",
+      "size": 4645,
+      "sha256": "3bf74cd8cbd70a338e64123759737cb66abc834bc6e2bd2b9c07d1aa9230b590",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_intelligence_store.py"
+    },
+    {
+      "source": "tests/test_learning_models.py",
+      "size": 2782,
+      "sha256": "5f7f56acef71d038750dffaa7abdbbc424af3a6ccc8560fc355d2a896d229a4c",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_learning_models.py"
+    },
+    {
+      "source": "tests/test_learning_pack_installed.py",
+      "size": 2550,
+      "sha256": "166838340a70d102c677e0f453e137afa004a6d5dd7c3cf057386fce61e60c8a",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_learning_pack_installed.py"
+    },
+    {
+      "source": "tests/test_mochi_portability.py",
+      "size": 7329,
+      "sha256": "8927e8b8165c0e2b7c754785b017a1ae661ca4fb6bcce2fdd65d4a70bb3ed5e5",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_mochi_portability.py"
+    },
+    {
+      "source": "tests/test_pedagogy_learning_store.py",
+      "size": 1534,
+      "sha256": "d5a908d6ad10de8f08db9f32b40958b5a3afade38682243b7375fbbcc472ba72",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_pedagogy_learning_store.py"
+    },
+    {
+      "source": "tests/test_pedagogy_skill_contract.py",
+      "size": 1371,
+      "sha256": "85b5bb7a1e7cb551a2d2da658a94e20fab14d2fb3e7f56b3b46380ec8070a373",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_pedagogy_skill_contract.py"
+    },
+    {
+      "source": "tests/test_performance_audio_policy.py",
+      "size": 3294,
+      "sha256": "394ed133863cf6750f7198949a041ee026b5b4bcc767eb12dd00fd05f3b1915f",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_performance_audio_policy.py"
+    },
+    {
+      "source": "tests/test_pipeline_policy.py",
+      "size": 2427,
+      "sha256": "1952abfce60d18debcc521518007554933ec7e148d094df6ee3f281208ad66b8",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_pipeline_policy.py"
+    },
+    {
+      "source": "tests/test_presentation_studio.py",
+      "size": 2911,
+      "sha256": "6c3577e4a9452d8d6cad2db5b83479643aaba37b2721bec17b3e5b95a03d5a96",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_presentation_studio.py"
+    },
+    {
+      "source": "tests/test_recipient_runtime_paths.py",
+      "size": 3572,
+      "sha256": "4f38d9baae8bca3af82e3d2ab82f550e62138ed349b954332465f942fd8555c8",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_recipient_runtime_paths.py"
+    },
+    {
+      "source": "tests/test_repertoire_reconciliation.py",
+      "size": 1484,
+      "sha256": "4b1887779f6ec0bed8febcb83a6f5216e1f0f3c00fca77c869efdd7ceb7fde8b",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_repertoire_reconciliation.py"
+    },
+    {
+      "source": "tests/test_score_learning_contract.py",
+      "size": 1001,
+      "sha256": "d2ae3e4e75fe18b1228bacdb64396849ef3aaac0852db0f6fc0fc1ab0902f059",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_score_learning_contract.py"
+    },
+    {
+      "source": "tests/test_search_retrieval.py",
+      "size": 5896,
+      "sha256": "0040b90c1f6f221e1bd25fd2e49948925c72bbcdc2220089446ffc9518d5e8d2",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_search_retrieval.py"
+    },
+    {
+      "source": "tests/test_segmenter_local_model.py",
+      "size": 4829,
+      "sha256": "700bb8b68b2e34df533dd6018cf5599eb6b4d0040b99ead773b11fabb98a5ebb",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_segmenter_local_model.py"
+    },
+    {
+      "source": "tests/test_unified_composite_studio.py",
+      "size": 1863,
+      "sha256": "11a55c26e5c561f3639793167b095fc80ab8d393d6da7efe145ff97242e56682",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_unified_composite_studio.py"
+    },
+    {
+      "source": "tests/test_video_compiler_contract.py",
+      "size": 1027,
+      "sha256": "515563454fb20dd2a7ad81eefa9f32f58bfbb02a2159047333732356ad4e2f61",
+      "executable": false,
+      "package": "studio",
+      "target": "tests/test_video_compiler_contract.py"
+    }
+  ]
+}

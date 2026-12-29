@@ -1,0 +1,30 @@
+{
+  "source": "Caplin Studio v1.1.0 owner-supplied marketplace ZIP",
+  "assets": [
+    {
+      "file": "assets/mochi-cheer.png",
+      "archive_member": "caplin-theory-studio-marketplace/plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/references/studio-source/assets/mochi-whiteboard-v3-adapter/poses/mochi-cheer.png",
+      "sha256": "ed8498ea7ac0c56011b46d4511657d88fe697d55155fb1b8baaba8585db4b880"
+    },
+    {
+      "file": "assets/mochi-listen.png",
+      "archive_member": "caplin-theory-studio-marketplace/plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/references/studio-source/assets/mochi-whiteboard-v3-adapter/poses/mochi-listen.png",
+      "sha256": "1ba44e2a85aae264b69e56771107a35be90404664e1d8e4997d9eff2b567cde7"
+    },
+    {
+      "file": "assets/mochi-point.png",
+      "archive_member": "caplin-theory-studio-marketplace/plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/references/studio-source/assets/mochi-whiteboard-v3-adapter/poses/mochi-point.png",
+      "sha256": "a30ec59cb9713523339f88ada86164a103096c2c4da7ec0b2d1839185aa54348"
+    },
+    {
+      "file": "assets/mochi-teach.png",
+      "archive_member": "caplin-theory-studio-marketplace/plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/references/studio-source/assets/mochi-whiteboard-v3-adapter/poses/mochi-teach.png",
+      "sha256": "9908b7dc6711b170c44c657db70a146bec25e2c07fa0ab1aebeb98cb968d3af4"
+    },
+    {
+      "file": "assets/mochi-think.png",
+      "archive_member": "caplin-theory-studio-marketplace/plugins/caplin-theory-pedagogy-studio/skills/caplin-studio/references/studio-source/assets/mochi-whiteboard-v3-adapter/poses/mochi-think.png",
+      "sha256": "72b4f4b4175fdacc843bdceed874e5458d735035da2ea4a6708ace4823f0ea90"
+    }
+  ]
+}

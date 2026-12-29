@@ -4,6 +4,13 @@
 
 **`caplin-theory-pedagogy-studio`** 係將 **`caplin-form-tutor`（Caplin 古典曲式私人導師 V3.7 Mochi Whiteboard）** 與 **`theory-pedagogy-assistant`（IU 音樂理論教學法助手 + Music Artifact Lab + Presentation Studio）** 100% 無損二合一嘅綜合 AI Agent Skill。
 
+## 安裝 v1.1.0
+
+分享本 GitHub repository 連同 [英文 Setup Prompt](setup/SETUP_PROMPT.md)。用戶可在 Codex 登記 marketplace 並安裝 `caplin-theory-pedagogy-studio@caplin-theory-studio`，然後在本機對話執行 Setup skill。安裝程序會開啟 [互動式 HTML 教材](guide/index.html)，介紹九個功能及 Mochi Video 用法，並引導用戶以自己的 Google Gemini API key 進行選擇性的音訊分析。
+
+手動安裝：先下載核實版本，再於 repository 根目錄執行 `python3 -B setup/install_sources.py --install --only guide --open-guide`，跟住 `python3 -B setup/install_sources.py --install`，按 [runtime 指引](setup/runtime-installation.md) 完成所有依賴及實際驗收。完整 Mochi 影片路徑需要兼容 macOS 及新的 pilot 驗證。
+
+
 ## 核心整合能力
 
 1. **Caplin 古典曲式導修與樂譜分析**：完整保留 *Analyzing Classical Form*（第 1–759 頁）衍生知識圖譜、Sentence / Period / Hybrid 決策指南、雙向功能分析（Bottom-up + Top-down `⇒`）、真實小節（Real Measures）與終止式語法檢驗，支援廣東話／繁體中文配對英文標準術語。
@@ -23,3 +30,7 @@
 ## 私隱與版權邊界
 
 所有私人課堂錄音、Canvas 匯出檔、學生逐字稿及受版權保護之完整教材均保留於本機 `~/.local/share/…` 及 `theory-pedagogy-assistant-private-kb` 目錄，絕不隨 Git 儲存庫上傳。
+
+## v1.1.0 portability candidate
+
+原始公開版本的 Artifact Lab / Learning Pack 及 Assignment Proof Engine 使用不同的 Tutor Framework 提交。使用 plugin setup 配置兩個固定版本，再逐項測試。Google Gemini 音訊分析以用戶自己的 API key 與錄音授權啟用；本機模式仍然可用。混合語音與音樂段落需來源審查。一般準確作業模式沒有故意錯誤，挑戰模式仍支援明確披露的 1–3 個練習錯誤。

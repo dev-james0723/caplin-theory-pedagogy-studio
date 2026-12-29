@@ -1,35 +1,84 @@
 #!/usr/bin/env python3
 """Bootstrap the verified Mochi rendering route, never invoke AI CLI or remote TTS."""
-import argparse, hashlib, json, os, pathlib, shutil, subprocess, sys
+import argparse, hashlib, json, os, pathlib, shlex, shutil, subprocess, sys
 H=pathlib.Path.home()
 C=pathlib.Path(__file__).resolve().parents[1]
 A=C/'assets/mochi-whiteboard-v3-adapter'
-W=H/'.codex/skills/whiteboard-video'
-R=H/'.local/share/caplin-mochi-runtime/whiteboard-v3'
+packaged_whiteboard=C.parents[2]/'setup/references/runtime-sources/simon-skills/whiteboard-video'
+W=pathlib.Path(os.environ.get('MOCHI_WHITEBOARD_SOURCE', str(packaged_whiteboard if packaged_whiteboard.is_dir() else H/'.codex/skills/whiteboard-video'))).expanduser().resolve()
+R=pathlib.Path(os.environ.get('MOCHI_RUNTIME_ROOT', str(H/'.local/share/caplin-mochi-runtime/whiteboard-v3'))).expanduser().resolve()
 M=json.loads((A/'baseline.json').read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def matches(p, expected):return p.is_file() and sha(p)==expected
+
+def browser_path():
+    if os.environ.get('MOCHI_CHROMIUM_EXECUTABLE'):
+        return pathlib.Path(os.environ['MOCHI_CHROMIUM_EXECUTABLE']).expanduser().resolve()
+    cache_setting=os.environ.get('PLAYWRIGHT_BROWSERS_PATH')
+    cache=H/'Library/Caches/ms-playwright'
+    if cache_setting=='0':
+        cache=R/'node_modules/playwright-core/.local-browsers'
+    elif cache_setting:
+        cache=pathlib.Path(cache_setting).expanduser()
+    candidates=sorted((cache/('chromium_headless_shell-'+M['tested_chromium_revision'])).glob('*/chrome-headless-shell'))
+    return candidates[0].resolve() if candidates else None
+
+def probe(command):
+    try:
+        result=subprocess.run(command, capture_output=True, text=True, check=True, timeout=30)
+        return result.stdout.strip(), None
+    except (OSError, subprocess.SubprocessError) as error:
+        detail=getattr(error, 'stderr', '') or str(error)
+        if isinstance(detail,bytes):detail=detail.decode(errors='replace')
+        lines=detail.strip().splitlines()
+        return None, (' / '.join(lines[-2:])[:600] if lines else type(error).__name__)
+
 def doctor():
     errors=[]
     for n,v in M['upstream_files'].items():
         p=W/'lib'/n
-        if not p.is_file() or sha(p)!=v:errors.append('upstream drift: '+n)
-    if sha(C/'assets/mochi-character-sheet.png')!=M['master_sha256']:errors.append('canonical master changed; revalidate poses')
+        if not matches(p,v):errors.append('upstream drift: '+n)
+    for required in ('bin/wb','references/dsl.md','references/scene-patterns.md','assets/fonts/Xiaolai-Regular.ttf','assets/fonts/OFL.txt'):
+        if not (W/required).is_file():errors.append('upstream component missing: '+required)
+    if not matches(C/'assets/mochi-character-sheet.png',M['master_sha256']):errors.append('canonical master changed or missing; revalidate poses')
     for n,v in M['poses'].items():
-        if sha(A/'poses'/n)!=v:errors.append('pose hash mismatch: '+n)
+        if not matches(A/'poses'/n,v):errors.append('pose hash mismatch: '+n)
     for n,v in M['adapted'].items():
-        if sha(A/'lib'/n)!=v['adapter_sha256']:errors.append('adapter hash mismatch: '+n)
+        if not matches(A/'lib'/n,v['adapter_sha256']):errors.append('adapter hash mismatch: '+n)
     for n,v in M.get('helper_files',{}).items():
-        if sha(A/n)!=v:errors.append('helper hash mismatch: '+n)
+        if not matches(A/n,v):errors.append('helper hash mismatch: '+n)
     for t in ('node','swift','swiftc','ffmpeg','ffprobe'):
         if not shutil.which(t):errors.append('missing '+t)
-    if not (R/'node_modules/playwright').is_dir() or not (R/'package-lock.json').is_file() or sha(R/'package-lock.json')!=M['runtime_package_lock_sha256']:errors.append('verified local dependency snapshot missing or drifted')
-    candidates=list((H/'Library/Caches/ms-playwright'/('chromium_headless_shell-'+M['tested_chromium_revision'])).glob('*/chrome-headless-shell'))
-    browser=pathlib.Path(os.environ['MOCHI_CHROMIUM_EXECUTABLE']).expanduser() if os.environ.get('MOCHI_CHROMIUM_EXECUTABLE') else (candidates[0] if candidates else None)
-    if not browser or not browser.is_file() or not os.access(browser,os.X_OK):errors.append('verified Chromium executable unavailable')
+    lock_path=R/'package-lock.json'
+    if not (R/'package.json').is_file() or not matches(lock_path,M['runtime_package_lock_sha256']):
+        errors.append('verified local dependency snapshot missing or drifted')
+    else:
+        for name,expected in json.loads(lock_path.read_text())['packages'].items():
+            if not name:continue
+            try:
+                installed=json.loads((R/name/'package.json').read_text())
+                valid=installed.get('version')==expected['version']
+            except (OSError,ValueError,KeyError):
+                valid=False
+            if not valid:errors.append('runtime dependency missing or drifted: '+name)
+    browser=browser_path()
+    browser_version=None
+    if not browser or not browser.is_file() or not os.access(browser,os.X_OK):
+        errors.append('verified Chromium executable unavailable')
+    else:
+        browser_version,reason=probe([str(browser),'--version'])
+        if reason or not browser_version or browser_version.split()[-1]!=M['tested_chromium_version']:
+            errors.append('Chromium version mismatch or unavailable: '+str(reason or browser_version))
+    voice=None
+    if sys.platform!='darwin':
+        errors.append('Mochi native speech and sampled piano require macOS AVFoundation')
+    elif shutil.which('swift') and matches(A/'voice-and-music.swift',M['helper_files']['voice-and-music.swift']):
+        voice,reason=probe(['swift',str(A/'voice-and-music.swift'),'--doctor'])
+        if reason:errors.append('local teaching voice validation failed: '+reason)
     if not pathlib.Path('/System/Library/Components/CoreAudio.component/Contents/Resources/gs_instruments.dls').is_file():errors.append('sampled piano bank unavailable')
-    return {'status':'blocked' if errors else 'ready','errors':errors,'chromium':str(browser) if browser else None,'version':M['version'],'note':'Dependency readiness is not a render or perceptual QA pass.'}
+    return {'status':'blocked' if errors else 'ready','errors':errors,'whiteboard_source':str(W),'runtime_root':str(R),'chromium':str(browser) if browser else None,'chromium_version':browser_version,'voice':voice,'version':M['version'],'note':'Dependency readiness is not a render or perceptual QA pass.'}
 def input_fingerprint(root):
-    paths=[root/'lesson/lesson-data.json',root/'lesson/scenes.js',root/'engine/config.json',root/'engine/lib/scene-dsl.js',root/'engine/lib/render.js',root/'engine/lib/render.html',root/'engine/lib/captions.cjs',root/'voice-and-music.swift',root/'assemble-audio.py']
+    paths=[root/'lesson/lesson-data.json',root/'lesson/scenes.js',root/'engine/config.json',root/'engine/lib/scene-dsl.js',root/'engine/lib/render.js',root/'engine/lib/render.html',root/'engine/lib/captions.cjs',root/'engine/lib/paths.cjs',root/'engine/bin/wb',root/'engine/package-lock.json',root/'adapter-receipt.json',root/'voice-and-music.swift',root/'assemble-audio.py']
     for folder in (root/'lesson/assets',root/'build/lesson/work/audio',root/'lesson/audio-source',root/'lesson/scenes'):
         if folder.is_dir():paths.extend(p for p in folder.rglob('*') if p.is_file())
     hashes={str(p.relative_to(root)):sha(p) for p in sorted(set(paths))}
@@ -77,12 +126,29 @@ def init(root):
     b=e/'bin/wb';s=b.read_text()
     marker='cmd="$1"; shift || true'
     assert marker in s
-    s=s.replace(marker,marker+'''
-case "$cmd" in scenes|stills|render|list) ;; *) echo "Blocked in Mochi local teaching mode: $cmd. Use verified local audio and manifest finalization." >&2; exit 64 ;; esac
-if [ "$cmd" = render ] && [ "$#" -eq 1 ]; then
-  python3 "/Users/jamesau0723/.agents/skills/caplin-form-tutor/scripts/mochi_whiteboard.py" verify-pilot "$ROOT/.." || exit 65
+    guard='''
+invalid() { echo "Blocked in Mochi local teaching mode: $cmd. Use the current lesson, an optional stable scene ID, and verified local audio." >&2; exit 64; }
+case "$cmd" in
+  list) [ "$#" -eq 0 ] || invalid ;;
+  scenes) [ "$#" -eq 1 ] || invalid ;;
+  stills|render)
+    [ "$#" -ge 1 ] && [ "$#" -le 2 ] || invalid
+    if [ "$#" -eq 2 ]; then
+      case "$2" in ''|--*|*[!a-zA-Z0-9_-]*) invalid ;; esac
+    fi ;;
+  *) invalid ;;
+esac
+if [ "$cmd" != list ]; then
+  project=$(resolve "$1") || invalid
+  project=$(cd "$project" && pwd -P) || invalid
+  expected=$(cd "$ROOT/../lesson" && pwd -P) || invalid
+  [ "$project" = "$expected" ] || invalid
 fi
-export MOCHI_CHROMIUM_EXECUTABLE="${MOCHI_CHROMIUM_EXECUTABLE:-'''+p['chromium']+'''}"''')
+if [ "$cmd" = render ] && [ "$#" -eq 1 ]; then
+  '''+shlex.quote(sys.executable)+' '+shlex.quote(str(pathlib.Path(__file__).resolve()))+''' verify-pilot "$ROOT/.." || exit 65
+fi
+export MOCHI_CHROMIUM_EXECUTABLE='''+shlex.quote(p['chromium'])
+    s=s.replace(marker,marker+guard)
     b.write_text(s);b.chmod(0o755)
     lesson=root/'lesson';lesson.mkdir()
     shutil.copytree(A/'poses',lesson/'assets')

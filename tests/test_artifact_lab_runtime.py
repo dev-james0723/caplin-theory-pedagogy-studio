@@ -21,6 +21,22 @@ adapter = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(adapter)
 
 
+def fake_score_manifest(source, output, status):
+    output.mkdir()
+    symbolic = output / "draft.musicxml"
+    symbolic.write_text("<score-partwise/>")
+    analysis = output / "analysis"
+    analysis.mkdir()
+    (analysis / "analysis.json").write_text("{}")
+    return {
+        "schema_version": "1.0", "status": status,
+        "source": {"path": str(source.resolve()), "sha256": hashlib.sha256(source.read_bytes()).hexdigest()},
+        "units": [{"analysis_path": str(analysis), "symbolic_path": str(symbolic),
+                   "symbolic_sha256": hashlib.sha256(symbolic.read_bytes()).hexdigest(),
+                   "pipeline_status": status}],
+    }
+
+
 class ArtifactLabRuntimeTests(unittest.TestCase):
     def test_generate_and_read_exact_musicxml(self):
         """Persisted receipts and symbolic notes, not just in-memory generation."""
@@ -88,16 +104,43 @@ class ArtifactLabRuntimeTests(unittest.TestCase):
             base = Path(td)
             source = base / "synthetic.pdf"
             source.write_bytes(b"synthetic routing test; not a real score")
-            output = base / "read"
-            def fake_score_process(command, **kwargs):
-                output.mkdir()
-                (output / "manifest.json").write_text(json.dumps({"status": "completed", "omr_verified": False}))
-                return subprocess.CompletedProcess(command, 0, "", "")
-            with patch.object(adapter, "_run", side_effect=fake_score_process):
-                result = adapter.read_score(source, output, source_id="synthetic:omr")
-            self.assertIs(result["review_required"], True)
-            self.assertEqual("processed_review_required", result["state"])
-            self.assertIs(result["policy"]["omr_is_ground_truth"], False)
+            for code, status in ((0, "complete_symbolic"), (2, "review_required")):
+                with self.subTest(exit_code=code):
+                    output = base / f"read-{code}"
+                    def fake_score_process(command, **kwargs):
+                        receipt = fake_score_manifest(source, output, status)
+                        (output / "manifest.json").write_text(json.dumps(receipt))
+                        return subprocess.CompletedProcess(command, code, "", "")
+                    with patch.object(adapter, "_run", side_effect=fake_score_process):
+                        result = adapter.read_score(source, output, source_id="synthetic:omr")
+                    self.assertIs(result["review_required"], True)
+                    self.assertEqual("processed_review_required", result["state"])
+                    self.assertIs(result["policy"]["omr_is_ground_truth"], False)
+
+    def test_exit_two_with_invalid_receipt_cannot_count_as_processed(self):
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            source = base / "synthetic.pdf"
+            source.write_bytes(b"synthetic routing test")
+            for case in ("missing", "malformed", "partial", "wrong_status", "changed_symbolic_hash"):
+                with self.subTest(case=case):
+                    output = base / case
+                    def fake_score_process(command, **kwargs):
+                        receipt = fake_score_manifest(source, output, "review_required")
+                        if case == "partial":
+                            receipt["units"] = []
+                        elif case == "wrong_status":
+                            receipt["status"] = "processing_failed"
+                        elif case == "changed_symbolic_hash":
+                            Path(receipt["units"][0]["symbolic_path"]).write_text("changed")
+                        if case != "missing":
+                            content = "{" if case == "malformed" else json.dumps(receipt)
+                            (output / "manifest.json").write_text(content)
+                        return subprocess.CompletedProcess(command, 2, "", "")
+                    with patch.object(adapter, "_run", side_effect=fake_score_process):
+                        result = adapter.read_score(source, output, source_id="synthetic:omr")
+                    self.assertEqual("validation_unavailable", result["state"])
+                    self.assertIs(result["review_required"], True)
 
     def test_failed_lecture_cannot_promote_partial_manifest(self):
         with tempfile.TemporaryDirectory() as td:
@@ -110,6 +153,7 @@ class ArtifactLabRuntimeTests(unittest.TestCase):
                 runtime.mkdir()
                 (runtime / "manifest.json").write_text(json.dumps({"mappings": [{"status": "verified"}]}))
                 self.assertNotIn("--allow-external-google", command)
+                self.assertIn("--local-only", command)
                 return subprocess.CompletedProcess(command, 1, "", "synthetic failure")
             with patch.object(adapter, "_run", side_effect=fake_failed_process), patch.object(adapter, "map_caplin_manifest") as mapper:
                 result = adapter.map_lecture(source, output)
@@ -117,6 +161,18 @@ class ArtifactLabRuntimeTests(unittest.TestCase):
             self.assertEqual("validation_unavailable", result["state"])
             self.assertIs(result["review_required"], True)
             self.assertTrue(result["manifest_present"])
+
+    def test_lecture_external_opt_in_reaches_child(self):
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            source = base / "synthetic.wav"
+            source.write_bytes(b"synthetic routing test; not real audio")
+            def fake_process(command, **kwargs):
+                self.assertIn("--allow-external-google", command)
+                self.assertNotIn("--local-only", command)
+                return subprocess.CompletedProcess(command, 1, "", "synthetic failure")
+            with patch.object(adapter, "_run", side_effect=fake_process):
+                adapter.map_lecture(source, base / "map", allow_external_google=True)
 
     def test_output_refusal_preserves_existing_package(self):
         with tempfile.TemporaryDirectory() as td:

@@ -1,0 +1,74 @@
+{
+  "repository": "https://github.com/sharonzhang98/editorial-pptx-deck",
+  "commit": "ba7b66f5027f5a5fb60ddee385766f893959c7d7",
+  "license": "MIT",
+  "files": {
+    "LICENSE": {
+      "git_blob_sha1": "45192d1fbb834fe3a4be8a492de06651fa38d55d",
+      "sha256": "458e831883c78ad0b3a2e8954b532b3f0e34f153adc41ea9fecb8ad812f8b421",
+      "bytes": 1070,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/LICENSE"
+    },
+    "README.md": {
+      "git_blob_sha1": "96151b0bb0eaae0d55b41b6505f39f1678b48e16",
+      "sha256": "ba611caa1fbe72a404bd5c6dd48a47ee44bb4d4d30cd4f616fd8fd164438e028",
+      "bytes": 2695,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/README.md"
+    },
+    "shared/tokens.css": {
+      "git_blob_sha1": "4a0b57d08f654078431150c4b04cd51af88014c1",
+      "sha256": "66192d991352df9b6ff85f5a1dbb9f57a884de03aa79b0aeda28c78cb5dbae34",
+      "bytes": 1116,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/shared/tokens.css"
+    },
+    "templates/01-cover.html": {
+      "git_blob_sha1": "3080bc486d906dc27568cbecc539b22925e548a2",
+      "sha256": "5f3611094d005b5682d19d1499f5ae7ed0f4d42e538ea5fb09965c18dd193b71",
+      "bytes": 1612,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/01-cover.html"
+    },
+    "templates/02-divider.html": {
+      "git_blob_sha1": "b5eced8283e2b241b3c878167363f239b56edc9f",
+      "sha256": "1b33f995d8ae63d4d50cd92026e50b1e1486026f821bb433ac9cfe5adebcc436",
+      "bytes": 815,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/02-divider.html"
+    },
+    "templates/03-three-column.html": {
+      "git_blob_sha1": "8a5564ebc007cbab485261ce8ab8948d8d8f552e",
+      "sha256": "9a30e18526c9e029d5b43b6eb606f2bfd76d9c21be0f75b28093b2a7a7dc918e",
+      "bytes": 2632,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/03-three-column.html"
+    },
+    "templates/04-mapping.html": {
+      "git_blob_sha1": "045afec555a0edb7c1283aee259bbbee9ddc12e9",
+      "sha256": "8a6720286971c6652ddc91a86f1b75708d696298208a1180e8e1572a4995b3d5",
+      "bytes": 2992,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/04-mapping.html"
+    },
+    "templates/05-compare-table.html": {
+      "git_blob_sha1": "1aa237b4b1a0e46baa349717e9f61b1c5b44fd39",
+      "sha256": "5c86ad19f1ec228e49c6e0436680fdbc65c733b21e62f45154753984ab008e20",
+      "bytes": 3886,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/05-compare-table.html"
+    },
+    "templates/06-dark-contrast.html": {
+      "git_blob_sha1": "569776ebc7d0c075ff553ecdec00b6fabcaede00",
+      "sha256": "2a30a978818a80093e584c61c4e2254b4fab4d5746246094cd0ead3af9aba175",
+      "bytes": 2326,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/06-dark-contrast.html"
+    },
+    "templates/07-pipeline.html": {
+      "git_blob_sha1": "cce18bbd6641a65a2cb800338cac4e324bacabad",
+      "sha256": "042198d7f8d739712dc3d0df344c3e7f26352c90805dcc3326edc3e8c06e799b",
+      "bytes": 2860,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/07-pipeline.html"
+    },
+    "templates/08-closing.html": {
+      "git_blob_sha1": "48c4c6a474e874ab1d2c7f2f093bb419abc78e55",
+      "sha256": "15b9252b67a8e83a88f681e33d95d7340e4157c0d1e499f59b8485496512e43d",
+      "bytes": 1686,
+      "url": "https://raw.githubusercontent.com/sharonzhang98/editorial-pptx-deck/ba7b66f5027f5a5fb60ddee385766f893959c7d7/templates/08-closing.html"
+    }
+  },
+  "usage": "Reference only; no upstream scripts or image assets executed or imported."
+}

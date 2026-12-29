@@ -1,0 +1,13 @@
+interface:
+  display_name: "James Natural Spoken Scripts"
+  short_description: "Explanation-led scripts, fewer questions, blue fillers"
+  default_prompt: "Use $james-spoken-script to write my full natural script with roughly 70% explanation and up to 30% questions, blue fillers, and clear color cues."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

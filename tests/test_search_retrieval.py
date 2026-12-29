@@ -9,6 +9,29 @@ import learning_store
 import search_knowledge
 
 class RetrievalTests(unittest.TestCase):
+    def test_course_kb_requires_recipient_opt_in(self):
+        import os
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as td:
+            kb=Path(td)/'kb'; kb.mkdir()
+            (kb/'COURSE_OVERVIEW.md').write_text('# Course\nUnique private octave content.',encoding='utf-8')
+            with patch.dict(os.environ,{},clear=True):
+                self.assertIsNone(search_knowledge.default_kb_root())
+                self.assertEqual(search_knowledge.kb_reference_files(),[])
+                self.assertTrue(search_knowledge.kb_reference_files(kb))
+            with patch.dict(os.environ,{'THEORY_PEDAGOGY_KB':str(kb)},clear=True):
+                self.assertTrue(search_knowledge.kb_reference_files())
+
+    def test_legacy_stores_are_only_selected_explicitly(self):
+        import os
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as td:
+            new=Path(td)/'studio'; legacy=Path(td)/'legacy'
+            with patch.dict(os.environ,{'CAPLIN_PEDAGOGY_STUDIO_STORE':str(new)},clear=True):
+                self.assertEqual(learning_store.default_all_store_roots(),[new])
+            with patch.dict(os.environ,{'CAPLIN_PEDAGOGY_STUDIO_STORE':str(new),'CAPLIN_TUTOR_STORE':str(legacy)},clear=True):
+                self.assertEqual(learning_store.default_all_store_roots(),[new,legacy])
+
     def test_legacy_kb_and_learned_store_are_searched_together(self):
         with tempfile.TemporaryDirectory() as td:
             base=Path(td); kb=base/'kb'; kb.mkdir(); store=base/'store'
@@ -47,7 +70,7 @@ class RetrievalTests(unittest.TestCase):
 
     def test_records_ingested_on_another_mac_are_still_searchable(self):
         # Regression 2026-11-18: manifest rows from Kingston store absolute
-        # /Users/ouxianxing/... paths, so 4 of 6 learned lectures were skipped on M3.
+        # machine-specific paths; cross-machine derived resources were skipped.
         import json
         with tempfile.TemporaryDirectory() as td:
             base=Path(td); kb=base/'kb'; kb.mkdir(); store=base/'store'

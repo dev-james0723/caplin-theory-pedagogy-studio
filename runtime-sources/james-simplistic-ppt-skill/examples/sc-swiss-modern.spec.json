@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "title": "Listening and looking · visual sample",
+  "style": "opensource",
+  "theme": "sc-swiss-modern",
+  "slides": [
+    {
+      "id": "swiss-cover",
+      "title": "A clear idea",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "dark-panel",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            890,
+            0,
+            390,
+            720
+          ],
+          "fill": "ink",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "accent-box",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            76,
+            64,
+            92,
+            12
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "meta",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            76,
+            101,
+            700,
+            30
+          ],
+          "size": 16,
+          "text": "JAMES PRESENTATION  /  SWISS MODERN"
+        },
+        {
+          "id": "hero",
+          "type": "text",
+          "style": "title",
+          "box": [
+            76,
+            190,
+            760,
+            160
+          ],
+          "size": 85,
+          "text": "A clear idea."
+        },
+        {
+          "id": "sub",
+          "type": "text",
+          "style": "body",
+          "box": [
+            80,
+            405,
+            700,
+            80
+          ],
+          "size": 30,
+          "text": "Give every detail room to speak."
+        },
+        {
+          "id": "number",
+          "type": "text",
+          "style": "title",
+          "box": [
+            960,
+            492,
+            230,
+            130
+          ],
+          "size": 94,
+          "text": "01",
+          "color": "paper"
+        }
+      ]
+    },
+    {
+      "id": "swiss-idea",
+      "title": "Listen before naming",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "accent-bar",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            20,
+            720
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "eyebrow",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            82,
+            58,
+            600,
+            30
+          ],
+          "size": 16,
+          "text": "02  /  LISTEN"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            82,
+            146,
+            1080,
+            110
+          ],
+          "size": 60,
+          "text": "Listen before naming."
+        },
+        {
+          "id": "rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            82,
+            300,
+            1100,
+            1
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 2
+        },
+        {
+          "id": "body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            82,
+            352,
+            900,
+            90
+          ],
+          "size": 32,
+          "text": "Ask one focused question. Let the observation lead."
+        }
+      ]
+    },
+    {
+      "id": "swiss-steps",
+      "title": "One idea at a time",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            76,
+            52,
+            1080,
+            90
+          ],
+          "size": 55,
+          "text": "One idea at a time"
+        },
+        {
+          "id": "rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            76,
+            160,
+            1120,
+            1
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 2
+        },
+        {
+          "id": "one",
+          "type": "text",
+          "style": "title",
+          "box": [
+            76,
+            210,
+            200,
+            100
+          ],
+          "size": 62,
+          "text": "01",
+          "color": "accent"
+        },
+        {
+          "id": "one-label",
+          "type": "text",
+          "style": "body",
+          "box": [
+            76,
+            320,
+            270,
+            90
+          ],
+          "size": 31,
+          "text": "Listen"
+        },
+        {
+          "id": "two",
+          "type": "text",
+          "style": "title",
+          "box": [
+            470,
+            210,
+            200,
+            100
+          ],
+          "size": 62,
+          "text": "02",
+          "color": "ink"
+        },
+        {
+          "id": "two-label",
+          "type": "text",
+          "style": "body",
+          "box": [
+            470,
+            320,
+            270,
+            90
+          ],
+          "size": 31,
+          "text": "Observe"
+        },
+        {
+          "id": "three",
+          "type": "text",
+          "style": "title",
+          "box": [
+            860,
+            210,
+            200,
+            100
+          ],
+          "size": 62,
+          "text": "03",
+          "color": "ink"
+        },
+        {
+          "id": "three-label",
+          "type": "text",
+          "style": "body",
+          "box": [
+            860,
+            320,
+            270,
+            90
+          ],
+          "size": 31,
+          "text": "Explain"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Score Harmony Analyzer"
+  short_description: "Turn score PDFs/images into MusicXML and cautious harmony/cadence analysis."
+  default_prompt: "Analyze the supplied printed score with OMR, preserve the symbolic evidence, and report chords, Roman numerals, cadence candidates, limitations, and confidence by measure and beat."

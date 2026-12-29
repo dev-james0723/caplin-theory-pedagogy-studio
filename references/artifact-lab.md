@@ -58,7 +58,9 @@ Rules:
 
 - MusicXML may be parsed directly into anchored symbolic observations.
 - Printed notation must use the OMR pipeline.
+- Install the required Tesseract OCR language data through Audiveris `Tools → Languages` or point `TESSDATA_PREFIX` at compatible locally installed language data. Confirm actual OMR on an original synthetic fixture before processing a learner's score. [Official OCR language setup](https://audiveris.github.io/audiveris/_pages/guides/main/languages/).
 - A successful OMR export is still a draft transcription until visual source comparison verifies it.
+- The analyzer's exit 2 can indicate a completed draft requiring review. The adapter accepts it only with a matching review-required manifest, source hash and complete symbolic-output records. Other exit statuses or invalid/incomplete receipts remain unavailable.
 - Keep OMR status separate from harmonic/analytical confidence.
 - Never invent unread notes, bass lines, accidentals, barlines, voices, or measures.
 - Handwritten, graphic, tablature, or highly non-standard notation stays manual/review-gated.

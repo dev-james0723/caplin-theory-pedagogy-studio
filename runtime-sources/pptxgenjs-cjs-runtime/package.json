@@ -1,0 +1,26 @@
+{
+  "name": "pptxgenjs",
+  "version": "4.0.1",
+  "private": true,
+  "description": "Local CommonJS-only redistribution of the unmodified PptxGenJS 4.0.1 CJS distribution. Not a replacement for the full npm package.",
+  "main": "dist/pptxgen.cjs.js",
+  "license": "MIT",
+  "homepage": "https://gitbrent.github.io/PptxGenJS/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitbrent/PptxGenJS.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "jszip": "3.10.1"
+  },
+  "files": [
+    "dist/pptxgen.cjs.js",
+    "LICENSE",
+    "NOTICE.md",
+    "UPSTREAM-PACKAGE.json",
+    "PROVENANCE.json"
+  ]
+}

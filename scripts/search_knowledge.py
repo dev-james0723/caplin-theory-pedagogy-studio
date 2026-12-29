@@ -15,18 +15,10 @@ SKILL_ROOT = Path(__file__).resolve().parents[1]
 REFERENCES = SKILL_ROOT / "references"
 
 
-def default_kb_root() -> Path:
+def default_kb_root() -> Path | None:
+    """Only search a recipient-configured, explicitly selected course KB."""
     configured = os.environ.get("THEORY_PEDAGOGY_KB")
-    if configured:
-        return Path(configured).expanduser()
-    for cand in (
-        Path.home() / ".agents/skills/theory-pedagogy-assistant-private-kb",
-        Path.home() / ".codex/skills/theory-pedagogy-assistant-private-kb",
-        SKILL_ROOT.parent.parent / "private-course-kb",
-    ):
-        if cand.exists():
-            return cand
-    return Path.home() / ".codex/skills/theory-pedagogy-assistant-private-kb"
+    return Path(configured).expanduser() if configured else None
 
 
 def _load_learning_store():
@@ -91,7 +83,7 @@ def caplin_reference_files() -> list[Path]:
 
 def kb_reference_files(kb_root=None) -> list[Path]:
     root = Path(kb_root).expanduser() if kb_root else default_kb_root()
-    if not root.exists():
+    if root is None or not root.exists():
         return []
     files: list[Path] = []
     for pattern in ("*.md", "*.txt"):

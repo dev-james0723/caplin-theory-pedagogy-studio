@@ -2,7 +2,7 @@
 
 ## Source and coverage
 
-- Source: `/Users/ouxianxing/Downloads/Analysing Classcal forms/p.599-759_William_Calin_Analysing_Classical_form_2095247513915510784.md`
+- Source: `William E. Caplin, Analyzing Classical Form (source excerpt consulted; see source-provenance.md)`
 - Read range: source lines 1–4967, including all prose, review questions, glossary, work index, and subject index.
 - Scope begins mid-discussion of Chapter 17 and then contains Chapter 18 (Minuet/Trio Form), Chapter 19 (Rondo Forms), Chapter 20 (Concerto Form), endnotes, the glossary, and indexes.
 - Score examples are represented mainly by 193 remote image links. The prose surrounding them was read, but notation contained only inside those images is not textually recoverable. Any analysis that depends on exact pitches, bass motion, Roman numerals, or printed brackets must reopen the relevant image and inspect it visually.

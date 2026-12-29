@@ -7,7 +7,7 @@ WF=(ROOT/"references/teaching-video-workflow.md").read_text()
 
 class VideoCompilerContract(unittest.TestCase):
     def test_skill_routes_video_production_to_authoritative_compiler(self):
-        self.assertIn("/Users/ouxianxing/Projects/tutor-framework",SKILL)
+        self.assertIn("CAPLIN_ASSIGNMENT_FRAMEWORK_ROOT",SKILL)
         self.assertIn("tutor_framework.domains.music.lesson",SKILL)
         self.assertIn("Do not create a second Caplin Tutor",SKILL)
     def test_workflow_requires_fail_closed_compiler_gates(self):
@@ -16,7 +16,7 @@ class VideoCompilerContract(unittest.TestCase):
     def test_skill_keeps_whiteboard_and_mochi(self):
         self.assertIn("whiteboard-video",SKILL);self.assertIn("Mochi",SKILL)
     def test_version_is_3_4_1(self):
-        self.assertIn('version: "1.0.0"',SKILL)
+        self.assertIn('version: "1.1.0"',SKILL)
         self.assertIn("3.4.1",SKILL)
 
 if __name__=="__main__":unittest.main()

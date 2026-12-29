@@ -4,6 +4,29 @@
 
 **Caplin & Theory Pedagogy Studio** is James Au's unified 2-in-1 composite AI agent skill merging **Caplin Classical Form Private Tutor (`caplin-form-tutor` v3.7)** and **IU Music Theory Pedagogy Assistant (`theory-pedagogy-assistant`)** into one cohesive music-theory analysis, pedagogy, symbolic/audio artifact, learning-pack, presentation, and whiteboard-video studio.
 
+## Install v1.1.0
+
+**Share this repository and the [English Setup Prompt](setup/SETUP_PROMPT.md).** The setup skill guides full desktop installation, opens the illustrated [interactive learning guide](guide/index.html), configures the local runtimes and asks the user to enter their own optional Google Gemini key securely in their Terminal.
+
+For a published GitHub release, register its marketplace and install the Studio:
+
+```sh
+codex plugin marketplace add dev-james0723/caplin-theory-pedagogy-studio --ref v1.1.0
+codex plugin add caplin-theory-pedagogy-studio@caplin-theory-studio
+```
+
+If the release tag has not been created yet, use `--ref main` only after verifying that main contains the v1.1.0 manifest. In desktop Codex or ChatGPT, select the installed plugin and paste the setup prompt. The setup agent downloads the repository, verifies its manifest, opens the tutorial, installs source companions and follows [the runtime installation guide](setup/runtime-installation.md). Advanced components require their platform-specific local runtimes; full Mochi video generation requires compatible macOS and a verified pilot. Optional Gemini audio uses the recipient's own key and explicit recording authorization.
+
+For manual local setup from the verified checkout:
+
+```sh
+python3 -B setup/install_sources.py
+python3 -B setup/install_sources.py --install --only guide --open-guide
+python3 -B setup/install_sources.py --install
+```
+
+Then follow the runtime guide, run actual component smoke tests, and open the tutorial again with `python3 -B setup/install_sources.py --open-guide`. [Support](SUPPORT.md) · [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md).
+
 ## Unified Architecture
 
 ```mermaid
@@ -65,3 +88,7 @@ PYTHONPATH=. python3 -m unittest discover -s tests -p "test_*.py" -v
 ## Privacy & Repository Boundary
 
 Private course recordings, Canvas exports, student transcripts, and full copyrighted textbooks remain strictly outside this repository in `~/.local/share/caplin-theory-pedagogy-studio/`, `~/.local/share/caplin-form-tutor/`, `~/.local/share/theory-pedagogy-assistant/`, and `theory-pedagogy-assistant-private-kb`.
+
+## v1.1.0 portability candidate
+
+The unified Studio uses two exact Tutor Framework checkouts: 4962379 for Artifact Lab and Learning Packs, and 8a4635e for the Assignment Proof Engine, with the tested accurate/challenge-mode patch. Plugin setup configures recipient-owned sources and runtimes. Google Gemini audio review remains available through the recipient’s own API key and explicit transfer authorization. Mixed speech/music spans require source review.

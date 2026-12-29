@@ -7,6 +7,7 @@
 // 主进程按帧号顺序喂 ffmpeg；截图参数不变，workers=1 与 workers=4 出的帧逐字节一致。
 const fs = require('fs');
 const path = require('path');
+const { pathToFileURL } = require('url');
 const { spawn } = require('child_process');
 const { chromium } = require('playwright');
 
@@ -96,7 +97,7 @@ function run(cmd, argv) {
 async function openPage() {
   const browser = await chromium.launch({executablePath:process.env.MOCHI_CHROMIUM_EXECUTABLE || undefined,headless:true});
   const page = await browser.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 1 });
-  await page.goto('file://' + path.join(LIB, 'render.html'));
+  await page.goto(pathToFileURL(path.join(LIB, 'render.html')).href);
   await page.evaluate(() => document.fonts.ready);
   await page.waitForTimeout(300);
   await page.evaluate((o) => window.setPen(o), { ...(cfg.render.pen || {}), color: BRAND.pen && BRAND.pen.color });
@@ -250,7 +251,9 @@ async function main() {
     const missing = all.filter((f) => !fs.existsSync(f)).map((f) => path.basename(f));
     if (missing.length) { console.log(`缺少分段 ${missing.join(', ')}，没拼 master；跑一次完整 wb render`); return; }
     const list = path.join(P.out, 'list.txt');
-    fs.writeFileSync(list, all.map((p) => `file '${p}'`).join('\n'));
+    // FFmpeg resolves relative input names against the concat-list directory.
+    // Keeping the workspace path out of the list also supports apostrophes in parent folders.
+    fs.writeFileSync(list, all.map((p) => `file '${path.basename(p).replace(/'/g, "'\\''")}'`).join('\n'));
     await run('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', path.join(P.out, 'master.mp4')]);
     console.log(`master: ${path.relative(process.cwd(), path.join(P.out, 'master.mp4'))}（无 BGM，下一步 wb mix）`);
     if (cfg.captions.enabled) { const r = writeSrt(P.project); console.log(`字幕 ${r.count} 条 → ${path.basename(r.file)}`); }

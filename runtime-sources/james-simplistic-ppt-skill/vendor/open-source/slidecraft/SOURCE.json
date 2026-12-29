@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/wellkilo/SlideCraft",
+  "commit": "f6b9658bc6a18888a70f0a3c4af3fb224cdc305b",
+  "license": "MIT",
+  "files": {
+    "LICENSE": {
+      "git_blob_sha1": "609da8ccfe86b1997540074c053d1600e7f0fa25",
+      "sha256": "fde3ee5021a2b0c664d9a9944e6d55933c916c8d022cbe19b2507ec80d69b9ee",
+      "bytes": 1080,
+      "url": "https://raw.githubusercontent.com/wellkilo/SlideCraft/f6b9658bc6a18888a70f0a3c4af3fb224cdc305b/LICENSE"
+    },
+    "README.md": {
+      "git_blob_sha1": "f37580ae29148227093783cab379c287d12e4f73",
+      "sha256": "9e3cc12b9d4cd0c4ba3cf281b8f1b8c33a18cfc3241e3f1e9c4e3c429bf7d5cb",
+      "bytes": 9881,
+      "url": "https://raw.githubusercontent.com/wellkilo/SlideCraft/f6b9658bc6a18888a70f0a3c4af3fb224cdc305b/README.md"
+    },
+    "references/STYLE_PRESETS.md": {
+      "git_blob_sha1": "f80bed7bbbea487ac43f187243d4546928458fa7",
+      "sha256": "bb0e9105e92421820b38b391bb8b8ea6df2346e5d6ebe0d7cdf7062ea068d0c2",
+      "bytes": 8197,
+      "url": "https://raw.githubusercontent.com/wellkilo/SlideCraft/f6b9658bc6a18888a70f0a3c4af3fb224cdc305b/references/STYLE_PRESETS.md"
+    }
+  },
+  "usage": "Reference only; no upstream scripts or image assets executed or imported."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "caplin-theory-studio",
+  "interface": {"displayName": "Caplin Theory Studio"},
+  "plugins": [
+    {
+      "name": "caplin-theory-pedagogy-studio",
+      "source": {"source": "local", "path": "./plugins/caplin-theory-pedagogy-studio"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Education & Research"
+    }
+  ]
+}

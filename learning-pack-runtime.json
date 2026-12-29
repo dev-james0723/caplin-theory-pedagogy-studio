@@ -1,5 +1,5 @@
 {
-  "repository": "/Users/jamesau0723/Projects/tutor-framework-theory-pedagogy-runtime-fix-20261118",
-  "python": "/Users/jamesau0723/.local/share/theory-pedagogy-assistant-runtime/.venv/bin/python",
+  "repository": "~/.local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework",
+  "python": "~/.local/share/theory-pedagogy-assistant-runtime/.venv/bin/python",
   "release_commit": "4962379278ade82269e72fe901cfde51c73ca688"
 }

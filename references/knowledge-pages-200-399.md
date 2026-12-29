@@ -2,7 +2,7 @@
 
 ## Ingestion record
 
-- Source: /Users/ouxianxing/Downloads/Analysing Classcal forms/p.200-399_markdown_William_Calin_Analysing_Classical_form_2095248251135746048.md
+- Source: William E. Caplin, Analyzing Classical Form (source excerpt consulted; see source-provenance.md)
 - Source extent checked: line 1 through line 3509; 41,673 words in the extracted Markdown.
 - Textual scope: the end of Chapter 6 on compound themes; all of Chapters 7–11; and the beginning of Chapter 12 through “Why an Internal HC?”
 - Boundary warning: line 1 begins with score-image links and line 10 begins mid-chapter at “Compound Sentence.” Line 3509 ends mid-Chapter 12. This file is therefore a complete ingestion of this source file, but not a self-contained ingestion of either boundary chapter.

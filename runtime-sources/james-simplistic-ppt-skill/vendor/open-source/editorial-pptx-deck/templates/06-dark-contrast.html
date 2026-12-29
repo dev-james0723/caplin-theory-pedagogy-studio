@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>P13 · Architecture</title>
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+  .rbar{ position:absolute; left:64px; top:58px; width:4px; height:80px; background:var(--red); }
+  .kick{ left:82px; top:60px; }
+  .htitle{ position:absolute; left:80px; top:82px; font-family:Georgia,serif; font-size:38px; font-weight:400; color:var(--ink); }
+
+  .col{ position:absolute; top:210px; width:562px; height:288px; padding:34px 36px; }
+  .bad{ left:64px; background:var(--box); }
+  .good{ left:654px; background:var(--ink-panel); }
+  .col .l{ font-size:12.5px; letter-spacing:.14em; font-weight:700; margin-bottom:10px; }
+  .bad .l{ color:var(--muted); } .good .l{ color:#C9A24B; }
+  .col h3{ font-family:Georgia,serif; font-size:30px; font-weight:400; margin-bottom:24px; }
+  .bad h3{ color:var(--ink); } .good h3{ color:#fff; }
+  .col .big{ font-size:20px; line-height:1.5; }
+  .bad .big{ color:var(--soft); } .good .big{ color:#E8E6E2; }
+  .bad .big b{ color:var(--red); font-weight:700; } .good .big b{ color:#fff; font-weight:700; }
+  .col .arr{ font-size:15px; margin-top:22px; font-weight:700; }
+  .bad .arr{ color:var(--red-deep); } .good .arr{ color:#C9A24B; }
+
+  .foot{ position:absolute; left:64px; top:544px; width:1152px; text-align:center; }
+  .foot p{ font-family:Georgia,serif; font-size:24px; line-height:1.4; color:var(--ink); }
+  .foot p b{ color:var(--red); font-weight:400; }
+</style>
+</head>
+<body>
+  <div class="rbar"></div>
+  <p class="kick">04 · WHY NOT A CHATBOT</p>
+  <p class="htitle">Confirm once, cite deterministically</p>
+
+  <div class="col bad">
+    <p class="l">A CHATBOX</p>
+    <h3>The chatbox</h3>
+    <p class="big">Ask again, and it <b>regenerates from scratch</b>.</p>
+    <p class="arr">↓ inherently non-reproducible, non-auditable</p>
+  </div>
+
+  <div class="col good">
+    <p class="l">OUR ARCHITECTURE</p>
+    <h3>Ours</h3>
+    <p class="big">A fact is <b>confirmed once and stored</b>, then cited deterministically — <b>the LLM never regenerates it</b>.</p>
+    <p class="arr">↓ inherently defensible, auditable</p>
+  </div>
+
+  <div class="foot"><p>A better prompt can't fix this — it's an <b>architecture problem, not a prompt problem</b>.</p></div>
+
+  <div class="pg"><p>13</p></div>
+</body>
+</html>

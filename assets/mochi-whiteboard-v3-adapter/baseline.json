@@ -26,7 +26,7 @@
     "render.js": {
       "upstream_sha256": "9fe1ae550c06b3dcf6cdde3d8fb05f22cecaa519bae5ec018a5197a490b0a61e",
       "v3_original_sha256": "55b3b8a280ec4577a12a5a88834f0c1e29b7ab0a0278a613fd9022495adfb1d4",
-      "adapter_sha256": "89ec6466d2301daf3870aa1743b596f36ece293fe382f433242b3eb657c65058"
+      "adapter_sha256": "edfd7412e7f5fe3f5844756e9f9018c40871fd88f424751059ed62427f742928"
     },
     "render.html": {
       "upstream_sha256": "6a585e53dd58b673660687033cb336567cee027e839063574c20107d22f23475",
@@ -44,10 +44,10 @@
   },
   "runtime_package_lock_sha256": "5de6622db7c8fccc9db389e8b2ba1a94b6ccdbc31565df1c6f9c0c491254d035",
   "tested_chromium_revision": "1243",
-  "backup": "/Users/jamesau0723/.local/share/caplin-mochi-runtime/backups/20261129-103654-026482",
-  "scope": "local private teaching workflow only",
+  "tested_chromium_version": "153.0.8010.12",
+  "scope": "pinned local desktop teaching workflow; recipient runtime requires fresh validation",
   "helper_files": {
-    "voice-and-music.swift": "dd4eec0f860d9e3d42a30c966484509ad91d8d90d0be259cd716632868bf2038",
+    "voice-and-music.swift": "9e5bb34e971ab076862bc2a3cb522de0c997cceb426ac40f0ace605df80db09a",
     "assemble-audio.py": "e672647e9d2f166dc35deb2e6cd4b55981820610e1f89c316cb66a027ee53a88",
     "config.json": "4d70a6bf0fe5e3d188a36fc92f355ae5be6f586dc667f728ec0c6ee1d0449725"
   }

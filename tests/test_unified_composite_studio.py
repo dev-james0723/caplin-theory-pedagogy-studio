@@ -15,7 +15,7 @@ class UnifiedCompositeStudioTests(unittest.TestCase):
     def test_frontmatter_and_both_lineages_present(self):
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         self.assertIn("name: caplin-theory-pedagogy-studio", skill)
-        self.assertIn('version: "1.0.0"', skill)
+        self.assertIn('version: "1.1.0"', skill)
         self.assertIn("JAMES-SPOKEN-SCRIPT", skill)
         self.assertIn("JAMES-PPT-NO-CORNER-CHROME", skill)
         self.assertIn("MOCHI-WB-V3-20261129", skill)

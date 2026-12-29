@@ -47,7 +47,7 @@ class InstalledLearningPack(unittest.TestCase):
         result=self.invoke('schema')
         self.assertEqual(result.returncode,0,result.stderr)
         self.assertIn('PackContent',json.loads(result.stdout))
-        self.assertIn('version: "1.0.0"',(ROOT/'SKILL.md').read_text())
+        self.assertIn('version: "1.1.0"',(ROOT/'SKILL.md').read_text())
         self.assertIn("3.4.1",(ROOT/'SKILL.md').read_text())
 
 

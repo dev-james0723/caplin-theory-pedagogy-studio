@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Local capability doctor for CAPLIN lecture-audio score intelligence.
 
-The doctor performs no downloads or remote uploads. Google audio understanding defaults on for user-authorized CAPLIN review requests; --local-only disables transfer. The doctor itself never sends audio. Local backend availability is always reported without exposing provider credentials.
+The doctor performs no downloads or remote uploads. Google audio understanding is opt-in for authorized CAPLIN review requests. The default doctor does not probe provider credentials. The doctor itself never sends audio.
 """
 
 from __future__ import annotations
@@ -34,10 +34,20 @@ DEFAULT_RUNTIME_ROOT = Path(
         "~/.local/share/caplin-form-tutor/audio-score-runtime",
     )
 ).expanduser()
+SEGMENTER_MODEL_NAME = "keras_speech_music_noise_cnn.hdf5"
+
+
+def local_segmenter_model_path() -> Path:
+    """The recipient-installed offline speech/music/noise model."""
+    return Path(os.environ.get(
+        "CAPLIN_SEGMENTER_MODEL", str(Path.home() / ".keras/inaSpeechSegmenter" / SEGMENTER_MODEL_NAME)
+    )).expanduser().resolve()
+
+
 DEFAULT_GOOGLE_AUDIO_MODEL = os.environ.get(
     "CAPLIN_GOOGLE_AUDIO_MODEL", "gemini-3.8-flash"
 )
-DEFAULT_GOOGLE_AUDIO_ENABLED = True
+DEFAULT_GOOGLE_AUDIO_ENABLED = False
 MAX_INLINE_AUDIO_BYTES = 18_000_000
 GOOGLE_FALLBACK_AUDIO_MODELS = tuple(
     item.strip()
@@ -123,7 +133,8 @@ def _probe_module(module: str, root: Path) -> dict[str, object]:
 
 
 def _score_analyzer() -> dict[str, object]:
-    candidates = [
+    configured = os.environ.get("SCORE_HARMONY_ANALYZER_ROOT")
+    candidates = [Path(configured).expanduser() / "SKILL.md"] if configured else [
         Path("~/.codex/skills/score-harmony-analyzer/SKILL.md").expanduser(),
         Path("~/.agents/skills/score-harmony-analyzer/SKILL.md").expanduser(),
     ]
@@ -189,12 +200,13 @@ def _google_api_key() -> str | None:
     return value or None
 
 
-def _google_semantic_status() -> dict[str, object]:
-    credential_source = _google_api_key_source()
+def _google_semantic_status(*, probe_credentials: bool = False) -> dict[str, object]:
+    credential_source = _google_api_key_source() if probe_credentials else None
     return {
         "backend": "google_gemini_audio_understanding",
-        "configured": bool(credential_source),
+        "configured": bool(credential_source) if probe_credentials else None,
         "credential_source": credential_source,
+        "credential_probe_performed": probe_credentials,
         "enabled_by_default": DEFAULT_GOOGLE_AUDIO_ENABLED,
         "external_transfer_required": True,
         "model": DEFAULT_GOOGLE_AUDIO_MODEL,
@@ -202,9 +214,11 @@ def _google_semantic_status() -> dict[str, object]:
     }
 
 
-def doctor(runtime_root: Path = DEFAULT_RUNTIME_ROOT) -> dict[str, object]:
+def doctor(runtime_root: Path = DEFAULT_RUNTIME_ROOT, *, probe_google: bool = False) -> dict[str, object]:
     ffmpeg = shutil.which("ffmpeg")
     segmenter = _probe_module("inaSpeechSegmenter", runtime_root)
+    segmenter_model = local_segmenter_model_path()
+    segmenter_model_available = segmenter_model.is_file() and os.access(segmenter_model, os.R_OK)
     basic_pitch = _probe_module("basic_pitch", runtime_root)
     librosa = _probe_module("librosa", runtime_root)
     music21 = _probe_module("music21", runtime_root)
@@ -215,13 +229,15 @@ def doctor(runtime_root: Path = DEFAULT_RUNTIME_ROOT) -> dict[str, object]:
         "segmentation": {
             "backend": "inaSpeechSegmenter",
             **segmenter,
+            "offline_model_path": str(segmenter_model),
+            "offline_model_available": segmenter_model_available,
         },
         "automatic_music_transcription": {
             "backend": "basic_pitch",
             **basic_pitch,
         },
         "piece_identification": {
-            "google_semantic": _google_semantic_status(),
+            "google_semantic": _google_semantic_status(probe_credentials=probe_google),
             "note": "piece identity should be resolved before AMT when the work is unknown",
         },
         "alignment": {
@@ -232,7 +248,7 @@ def doctor(runtime_root: Path = DEFAULT_RUNTIME_ROOT) -> dict[str, object]:
         "score_harmony_analyzer": analyzer,
         "ready": {
             "extract_audio": bool(ffmpeg),
-            "segment_speech_music": bool(segmenter["available"]),
+            "segment_speech_music": bool(segmenter["available"] and segmenter_model_available),
             "transcribe_notes": bool(basic_pitch["available"]),
             "map_or_analyze_score": bool(
                 analyzer["available"] and (librosa["available"] or music21["available"])
@@ -787,7 +803,8 @@ def _print_human(report: dict[str, object]) -> None:
         print(f"{key}: {'ready' if value else 'unavailable'}")
     google = report["piece_identification"]["google_semantic"]
     print(f"google_audio_default_enabled: {str(google['enabled_by_default']).lower()}")
-    print(f"google_audio_configured: {str(google['configured']).lower()}")
+    configured = google["configured"]
+    print(f"google_audio_configured: {'unchecked' if configured is None else str(configured).lower()}")
     print("doctor_sends_audio: false")
     print("paid_provider_enabled: false")
 
@@ -811,7 +828,7 @@ def main() -> int:
     parser.add_argument("--runtime-root", type=Path, default=DEFAULT_RUNTIME_ROOT)
     transfer = parser.add_mutually_exclusive_group()
     transfer.add_argument("--allow-external-google", dest="allow_external_google", action="store_true",
-                          help="use Gemini on a recording authorized for external processing")
+                          help="use Gemini on an authorized recording, or explicitly check credential availability with --doctor")
     transfer.add_argument("--local-only", dest="allow_external_google", action="store_false",
                           help="never send audio externally")
     parser.set_defaults(allow_external_google=DEFAULT_GOOGLE_AUDIO_ENABLED)
@@ -831,7 +848,7 @@ def main() -> int:
         print(json.dumps(report, ensure_ascii=False, indent=2))
         return 0
 
-    report = doctor(args.runtime_root.expanduser())
+    report = doctor(args.runtime_root.expanduser(), probe_google=args.allow_external_google)
     if args.json:
         print(json.dumps(report, ensure_ascii=False, indent=2))
     else:

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import shutil
@@ -109,6 +110,38 @@ def _write_json(path: Path, value: object) -> None:
         json.dumps(value, ensure_ascii=False, indent=2, default=str) + "\n",
         encoding="utf-8",
     )
+
+
+def _score_manifest_completed(manifest: object, returncode: int, source: Path) -> bool:
+    """Recognize only complete symbolic or review-required analyzer receipts."""
+    expected_status = {0: "complete_symbolic", 2: "review_required"}.get(returncode)
+    if not isinstance(manifest, dict) or expected_status is None:
+        return False
+    if manifest.get("schema_version") != "1.0" or manifest.get("status") != expected_status:
+        return False
+    source_record = manifest.get("source")
+    units = manifest.get("units")
+    if not isinstance(source_record, dict) or not isinstance(units, list) or not units:
+        return False
+    if source_record.get("path") != str(source):
+        return False
+    try:
+        with source.open("rb") as stream:
+            if source_record.get("sha256") != hashlib.file_digest(stream, "sha256").hexdigest():
+                return False
+        for unit in units:
+            if not isinstance(unit, dict) or unit.get("pipeline_status") not in {"complete_symbolic", "review_required"}:
+                return False
+            analysis_path = Path(unit["analysis_path"])
+            symbolic_path = Path(unit["symbolic_path"])
+            if not (analysis_path / "analysis.json").is_file():
+                return False
+            with symbolic_path.open("rb") as stream:
+                if unit.get("symbolic_sha256") != hashlib.file_digest(stream, "sha256").hexdigest():
+                    return False
+    except (KeyError, OSError, TypeError, ValueError):
+        return False
+    return True
 
 
 def _require_new_directory(path: Path) -> Path:
@@ -292,14 +325,21 @@ def read_score(
         command.extend(["--measures", measures])
     proc = _run(command)
     manifest_path = output / "manifest.json"
-    manifest = _json(manifest_path) if manifest_path.is_file() else None
+    manifest_error = None
+    try:
+        manifest = _json(manifest_path)
+    except (OSError, ValueError) as exc:
+        manifest = None
+        manifest_error = str(exc)
+    completed = _score_manifest_completed(manifest, proc.returncode, source)
     payload = {
-        "state": "processed_review_required" if proc.returncode == 0 else "validation_unavailable",
+        "state": "processed_review_required" if completed else "validation_unavailable",
         "source_id": source_id,
         "input_kind": "score-harmony-analyzer",
         "returncode": proc.returncode,
         "review_required": True,
         "manifest": manifest,
+        "manifest_error": manifest_error,
         "stdout_tail": proc.stdout[-4000:],
         "stderr_tail": proc.stderr[-4000:],
         "policy": {
@@ -353,8 +393,7 @@ def map_lecture(
     ]
     if known_score is not None:
         command.extend(["--known-score", str(known_score.expanduser().resolve())])
-    if allow_external_google:
-        command.append("--allow-external-google")
+    command.append("--allow-external-google" if allow_external_google else "--local-only")
     if google_context_hint:
         command.extend(["--google-context-hint", google_context_hint])
 

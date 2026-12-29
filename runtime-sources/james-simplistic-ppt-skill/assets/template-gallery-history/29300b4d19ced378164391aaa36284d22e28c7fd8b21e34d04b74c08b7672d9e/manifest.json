@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "generated_at": "2026-10-28T17:08:30.446Z",
+  "guizang_commit": "c91369c449d34755d320a8b81d0734000d99d1ab",
+  "preview_basis": "Actual output of the shared slide renderer; sample content is illustrative, not course evidence.",
+  "themes": [
+    {
+      "code": "E1",
+      "style": "editorial",
+      "theme": "monocle-classic",
+      "label": "墨水經典",
+      "english_label": "Monocle Classic",
+      "previews": [
+        {
+          "file": "previews/monocle-classic-1.png",
+          "sha256": "cda74dc891820aab5fde7c3e7b63e7d219f9e64fc1b59d9f15812146411aa303",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/monocle-classic-2.png",
+          "sha256": "226fd2ce04da8230de4dabae4c4ee0227dad7badcb07f0985da0160420354c5d",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/monocle-classic-3.png",
+          "sha256": "5dbcfb72d09fc85c68a90b572c6add4b165c2d4dbbfa163e5dcab6690e6fdf20",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E2",
+      "style": "editorial",
+      "theme": "indigo-porcelain",
+      "label": "靛藍瓷",
+      "english_label": "Indigo Porcelain",
+      "previews": [
+        {
+          "file": "previews/indigo-porcelain-1.png",
+          "sha256": "c5b97b5e5c0f07bbecddeea5352ac6e50fc384a4517fc39b3523804f5e769927",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/indigo-porcelain-2.png",
+          "sha256": "34782633611f0a2a4fb76f0a83427a505b7645c3c54a6eeadc66374f4afbef12",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/indigo-porcelain-3.png",
+          "sha256": "7b3f12ec0b3d35dfbdee06d55376f6e25454316fb37aa5489fbfc8d510f754a2",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E3",
+      "style": "editorial",
+      "theme": "forest-ink",
+      "label": "森林墨",
+      "english_label": "Forest Ink",
+      "previews": [
+        {
+          "file": "previews/forest-ink-1.png",
+          "sha256": "fbe25ff8e92f0e10e7bf17b2f2c59de3679463e3e67eea078d850bd0da334b45",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/forest-ink-2.png",
+          "sha256": "d076729ed6d49aee0164c50eb08481fe1ef4ba46b561c51ab1fe20bf874e5ed0",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/forest-ink-3.png",
+          "sha256": "086b0d996446f8e8cff294fc00cb795781dfa5029103296a40d26c96a32c60f9",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E4",
+      "style": "editorial",
+      "theme": "kraft-paper",
+      "label": "牛皮紙",
+      "english_label": "Kraft Paper",
+      "previews": [
+        {
+          "file": "previews/kraft-paper-1.png",
+          "sha256": "e1c06774f75efec6c75d1eb8576c8f3d6ddc843894d3439952971959dbac41ca",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/kraft-paper-2.png",
+          "sha256": "fca2d113f4cfdcded526982170bc082540a6cd735f5667697688145edfd5cf08",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/kraft-paper-3.png",
+          "sha256": "f5424eefd6b4de8b4ed32af06a414bfbd1d8cdeb8efe691f1972f466b2a1403f",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "E5",
+      "style": "editorial",
+      "theme": "dune",
+      "label": "沙丘",
+      "english_label": "Dune",
+      "previews": [
+        {
+          "file": "previews/dune-1.png",
+          "sha256": "9bd1871caa9ed0bffa36443fe5b105c4d068cdcfc7f26ba466606149a2bec91e",
+          "slide_id": "editorial-cover"
+        },
+        {
+          "file": "previews/dune-2.png",
+          "sha256": "bd3baf3e81ed5489dcc3cd87b13bc6a618659e9d8ac3e51dbc376dbe8b204b9d",
+          "slide_id": "editorial-statement"
+        },
+        {
+          "file": "previews/dune-3.png",
+          "sha256": "d702ba049009981b54f00826d5dae600c784b7ee1c74a982c25f55f7ed0426a9",
+          "slide_id": "editorial-compare"
+        }
+      ]
+    },
+    {
+      "code": "S1",
+      "style": "swiss",
+      "theme": "ikb",
+      "label": "克萊因藍",
+      "english_label": "International Klein Blue",
+      "previews": [
+        {
+          "file": "previews/ikb-1.png",
+          "sha256": "057334fd237858c4af73ae359cdeaae576228dd90de21911bc1ab6fa5f5ceb51",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/ikb-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/ikb-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "S2",
+      "style": "swiss",
+      "theme": "lemon-yellow",
+      "label": "檸檬黃",
+      "english_label": "Lemon Yellow",
+      "previews": [
+        {
+          "file": "previews/lemon-yellow-1.png",
+          "sha256": "500e75c0df58f84647e5cf6f12e9f240ec4d296c80dba0d98d0763003b2674e8",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/lemon-yellow-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/lemon-yellow-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "S3",
+      "style": "swiss",
+      "theme": "lemon-green",
+      "label": "檸檬綠",
+      "english_label": "Lemon Green",
+      "previews": [
+        {
+          "file": "previews/lemon-green-1.png",
+          "sha256": "9f03702adafd0ebcad3612cb310717ed91f28c6055f3679f985b5fd758b81352",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/lemon-green-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/lemon-green-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "S4",
+      "style": "swiss",
+      "theme": "safety-orange",
+      "label": "安全橙",
+      "english_label": "Safety Orange",
+      "previews": [
+        {
+          "file": "previews/safety-orange-1.png",
+          "sha256": "d7b552227eae3b8ef4ba7b52a6dda90dcb1189ff949e2934414702eed737f97c",
+          "slide_id": "swiss-index"
+        },
+        {
+          "file": "previews/safety-orange-2.png",
+          "sha256": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+          "slide_id": "swiss-split"
+        },
+        {
+          "file": "previews/safety-orange-3.png",
+          "sha256": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+          "slide_id": "swiss-compare"
+        }
+      ]
+    },
+    {
+      "code": "A1",
+      "style": "academic",
+      "theme": "academic-clean",
+      "label": "乾淨譜例",
+      "english_label": "Academic clean-score",
+      "previews": [
+        {
+          "file": "previews/academic-clean-1.png",
+          "sha256": "ced62d88b68691b381ce9445936f6c61c26e17caf6aea8b809794c33fa8eab20",
+          "slide_id": "opening"
+        },
+        {
+          "file": "previews/academic-clean-2.png",
+          "sha256": "14ccd84ea23247fb336682bc78c4fb4ea35bb6ad51d8aaa02ce8a91aabff7264",
+          "slide_id": "clean-score"
+        },
+        {
+          "file": "previews/academic-clean-3.png",
+          "sha256": "83b20e5bf5053b3424fd3707f1ddbff76cb816b9ffef6ab9d07098c8153d21cc",
+          "slide_id": "summary"
+        }
+      ]
+    }
+  ],
+  "boards": {
+    "editorial": "board-editorial.png",
+    "swiss": "board-swiss.png",
+    "academic": "board-academic.png"
+  },
+  "files": {
+    "previews/monocle-classic-1.png": "cda74dc891820aab5fde7c3e7b63e7d219f9e64fc1b59d9f15812146411aa303",
+    "previews/monocle-classic-2.png": "226fd2ce04da8230de4dabae4c4ee0227dad7badcb07f0985da0160420354c5d",
+    "previews/monocle-classic-3.png": "5dbcfb72d09fc85c68a90b572c6add4b165c2d4dbbfa163e5dcab6690e6fdf20",
+    "previews/indigo-porcelain-1.png": "c5b97b5e5c0f07bbecddeea5352ac6e50fc384a4517fc39b3523804f5e769927",
+    "previews/indigo-porcelain-2.png": "34782633611f0a2a4fb76f0a83427a505b7645c3c54a6eeadc66374f4afbef12",
+    "previews/indigo-porcelain-3.png": "7b3f12ec0b3d35dfbdee06d55376f6e25454316fb37aa5489fbfc8d510f754a2",
+    "previews/forest-ink-1.png": "fbe25ff8e92f0e10e7bf17b2f2c59de3679463e3e67eea078d850bd0da334b45",
+    "previews/forest-ink-2.png": "d076729ed6d49aee0164c50eb08481fe1ef4ba46b561c51ab1fe20bf874e5ed0",
+    "previews/forest-ink-3.png": "086b0d996446f8e8cff294fc00cb795781dfa5029103296a40d26c96a32c60f9",
+    "previews/kraft-paper-1.png": "e1c06774f75efec6c75d1eb8576c8f3d6ddc843894d3439952971959dbac41ca",
+    "previews/kraft-paper-2.png": "fca2d113f4cfdcded526982170bc082540a6cd735f5667697688145edfd5cf08",
+    "previews/kraft-paper-3.png": "f5424eefd6b4de8b4ed32af06a414bfbd1d8cdeb8efe691f1972f466b2a1403f",
+    "previews/dune-1.png": "9bd1871caa9ed0bffa36443fe5b105c4d068cdcfc7f26ba466606149a2bec91e",
+    "previews/dune-2.png": "bd3baf3e81ed5489dcc3cd87b13bc6a618659e9d8ac3e51dbc376dbe8b204b9d",
+    "previews/dune-3.png": "d702ba049009981b54f00826d5dae600c784b7ee1c74a982c25f55f7ed0426a9",
+    "previews/ikb-1.png": "057334fd237858c4af73ae359cdeaae576228dd90de21911bc1ab6fa5f5ceb51",
+    "previews/ikb-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/ikb-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/lemon-yellow-1.png": "500e75c0df58f84647e5cf6f12e9f240ec4d296c80dba0d98d0763003b2674e8",
+    "previews/lemon-yellow-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/lemon-yellow-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/lemon-green-1.png": "9f03702adafd0ebcad3612cb310717ed91f28c6055f3679f985b5fd758b81352",
+    "previews/lemon-green-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/lemon-green-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/safety-orange-1.png": "d7b552227eae3b8ef4ba7b52a6dda90dcb1189ff949e2934414702eed737f97c",
+    "previews/safety-orange-2.png": "b9899653d014c79d9d3f3b89968259d6511ee4c8adf2e1a2b4037f2d78bbfb6a",
+    "previews/safety-orange-3.png": "7987e4ccaf83657eccd5eea0bfe690565a49c86e25b8c55ffb638d00ba27a19e",
+    "previews/academic-clean-1.png": "ced62d88b68691b381ce9445936f6c61c26e17caf6aea8b809794c33fa8eab20",
+    "previews/academic-clean-2.png": "14ccd84ea23247fb336682bc78c4fb4ea35bb6ad51d8aaa02ce8a91aabff7264",
+    "previews/academic-clean-3.png": "83b20e5bf5053b3424fd3707f1ddbff76cb816b9ffef6ab9d07098c8153d21cc",
+    "index.html": "033da6dea63040df2afbf07ec2a5b364cd49f51696f0f9e289af7151b6d36cf2",
+    "board-editorial.png": "04b6d761b7d253189a82d32c5e22fc6eb64fd9c6e84a0fd0985d66c3bbf80436",
+    "board-swiss.png": "daf7befe1da15e28dd7dea29c0c8ad090531bd193cc950b502a32257d4297828",
+    "board-academic.png": "0bce6a3d284ba5dd6d7991745daa39ab2f304c3bd7aacf60665b5bb1b5d10c46"
+  },
+  "source_fingerprints": {
+    "scripts/render-dual.mjs": "798640b0e9f76dad8f4059ce85d5eadd7203701430d9640c38d8964ca5dae333",
+    "scripts/template-selection.mjs": "2c71c6cf592c588567b3f536d51ec12d3ad978b0da00d496761d6c1e5b0773c3",
+    "scripts/build-template-gallery.mjs": "c9e97f74d29f20868eb43261767df34cb8da6f87c09813ae2b6c44173dd71078",
+    "scripts/template-gallery.mjs": "539757ee0a29d88488fb27b635110424649697189e1405a7c32f3957752aa5bd",
+    "assets/template-gallery-shell.html": "9011c46aa507607391b790e95fb7cc99a374b42d6e6daa67abc4632ccd97e136",
+    "assets/guizang-style-catalog.json": "7ee6b1a823f18078bb77595d9b8231ae0a19061f68ae55932864fc1892782738",
+    "examples/guizang-editorial.spec.json": "81143d93b36e974fa6168c1e1dc4219787645fe30281a0f43dc252a3e26b1d81",
+    "examples/guizang-swiss.spec.json": "ed7eb73647342e076e37e3edbea8fc42c9212b8582a8595a0d0718632a1d18e6",
+    "examples/listening-example.spec.json": "9e73b4e640fd7099c6ad9b9ccbec1d0db42f2d4c3c5e3ac20ef03b1af8eb8285",
+    "vendor/guizang-ppt-skill/assets/template.html": "e97ae73269d34afa683bb051c85957d68cd6447b26e3a192f96fea382174488e",
+    "vendor/guizang-ppt-skill/assets/template-swiss.html": "97f3a70df0933a31e79710216edc65eca872625c41caac744512c6dcad7342ef",
+    "examples/assets/listening-example.musicxml": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+    "examples/assets/listening-example.png": "6b337580935222a62ce72d733ad5ce025d16690cb86333c5453d1a3229617524",
+    "examples/assets/listening-example.svg": "0af80d382b4c3e8ad8c8b5808089ec0d025aa3960cac5bc723168fcedc16974c"
+  },
+  "network_requests": [],
+  "browser_errors": []
+}

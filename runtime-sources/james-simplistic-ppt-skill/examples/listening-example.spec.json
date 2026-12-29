@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "title": "Listening to the bass",
+  "style": "academic",
+  "slides": [
+    {
+      "id": "opening",
+      "title": "Listening to the bass",
+      "notes": {
+        "purpose": "Orient students toward the sound of the lower voice.",
+        "talk": [
+          "Play the short example before naming its chord.",
+          "Invite students to listen for the lowest sounding pitch."
+        ],
+        "transition": "Move from the listening question to the clean score."
+      },
+      "objects": [
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            96,
+            185,
+            1020,
+            105
+          ],
+          "size": 64,
+          "text": "Listening to the bass"
+        },
+        {
+          "id": "subtitle",
+          "type": "text",
+          "style": "body",
+          "box": [
+            98,
+            320,
+            900,
+            80
+          ],
+          "text": "A short score study"
+        }
+      ]
+    },
+    {
+      "id": "clean-score",
+      "title": "Which note is lowest?",
+      "notes": {
+        "purpose": "Let students inspect an unmarked score before seeing the answer.",
+        "talk": [
+          "Play the example once, then allow time to identify the lowest pitch.",
+          "The expected bass pitch is C; leave the answer for the next slide."
+        ],
+        "transition": "Reveal the observation after students have responded."
+      },
+      "objects": [
+        {
+          "id": "question",
+          "type": "text",
+          "style": "title",
+          "box": [
+            96,
+            55,
+            1060,
+            75
+          ],
+          "text": "Which note is lowest?"
+        },
+        {
+          "id": "score",
+          "type": "score",
+          "box": [
+            100,
+            180,
+            1080,
+            380
+          ],
+          "example_id": "listening-example",
+          "stage": "clean",
+          "clean": true,
+          "alt": "Clean grand staff with a C major sonority in the bass and a four-note treble melody",
+          "musicxml": "assets/listening-example.musicxml",
+          "engraving": "assets/listening-example.png",
+          "source_sha256": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+          "engraving_source_sha256": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+          "engraving_sha256": "6b337580935222a62ce72d733ad5ce025d16690cb86333c5453d1a3229617524",
+          "source_identity": "Original teaching example generated locally by Theory Pedagogy Artifact Lab; engraved using MuseScore 4.4.2",
+          "review_status": "requires_review"
+        },
+        {
+          "id": "prompt",
+          "type": "text",
+          "style": "caption",
+          "box": [
+            100,
+            610,
+            900,
+            35
+          ],
+          "text": "Listen first, then look at the lower staff."
+        }
+      ]
+    },
+    {
+      "id": "bass-reveal",
+      "title": "The bass note is C",
+      "notes": {
+        "purpose": "Connect the observed bass to the inversion.",
+        "talk": [
+          "The lowest note in the example is C.",
+          "The chord is a C-major triad in root position."
+        ],
+        "transition": "Summarize how the chord member in the bass determines inversion."
+      },
+      "objects": [
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            96,
+            55,
+            1060,
+            75
+          ],
+          "text": "The bass note is C"
+        },
+        {
+          "id": "score",
+          "type": "score",
+          "box": [
+            100,
+            180,
+            1080,
+            380
+          ],
+          "example_id": "listening-example",
+          "stage": "reveal",
+          "clean": false,
+          "alt": "Clean grand staff with a C major sonority in the bass and a four-note treble melody",
+          "musicxml": "assets/listening-example.musicxml",
+          "engraving": "assets/listening-example.png",
+          "source_sha256": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+          "engraving_source_sha256": "d746333d965ce0b05d919acf49e69e5613b1b6173b98697d4e835117de402792",
+          "engraving_sha256": "6b337580935222a62ce72d733ad5ce025d16690cb86333c5453d1a3229617524",
+          "source_identity": "Original teaching example generated locally by Theory Pedagogy Artifact Lab; engraved using MuseScore 4.4.2",
+          "review_status": "requires_review"
+        },
+        {
+          "id": "answer",
+          "type": "text",
+          "role": "score-annotation",
+          "score_ref": "score",
+          "meaning": "Names the lowest chord member after the clean-score question",
+          "style": "body",
+          "box": [
+            100,
+            595,
+            1000,
+            55
+          ],
+          "text": "The root is in the bass."
+        }
+      ],
+      "transition": "fade"
+    },
+    {
+      "id": "summary",
+      "title": "The bass determines inversion",
+      "notes": {
+        "purpose": "Give a concise comparison for transfer.",
+        "talk": [
+          "Keep the chord members constant while changing the lowest note.",
+          "Ask students to identify the bass before naming an inversion."
+        ],
+        "transition": "Invite a transfer example."
+      },
+      "objects": [
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            96,
+            55,
+            1090,
+            75
+          ],
+          "text": "The bass determines inversion"
+        },
+        {
+          "id": "bass-block",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            100,
+            180,
+            105,
+            85
+          ],
+          "fill": "accent",
+          "stroke": "none"
+        },
+        {
+          "id": "bass-letter",
+          "type": "text",
+          "style": "body",
+          "box": [
+            100,
+            191,
+            105,
+            55
+          ],
+          "size": 36,
+          "bold": true,
+          "align": "center",
+          "color": "paper",
+          "text": "C"
+        },
+        {
+          "id": "bass-label",
+          "type": "text",
+          "style": "body",
+          "box": [
+            235,
+            195,
+            600,
+            55
+          ],
+          "text": "Bass note in the example"
+        },
+        {
+          "id": "comparison",
+          "type": "table",
+          "box": [
+            100,
+            320,
+            1000,
+            220
+          ],
+          "size": 24,
+          "header": true,
+          "rows": [
+            [
+              "Bass chord member",
+              "Inversion"
+            ],
+            [
+              "Root",
+              "Root position"
+            ],
+            [
+              "Third",
+              "First inversion"
+            ],
+            [
+              "Fifth",
+              "Second inversion"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,9 @@ from collections import defaultdict
 import numpy as np
 from music21 import converter, chord, note
 
-DEFAULT_INDEX=Path("~/.local/share/caplin-form-tutor/repertoire/index.json").expanduser()
+DEFAULT_INDEX = Path(os.environ.get(
+    "CAPLIN_REPERTOIRE_INDEX", "~/.local/share/caplin-form-tutor/repertoire/index.json"
+)).expanduser()
 SCHEMA=1
 
 def score_entry(path, source=None):

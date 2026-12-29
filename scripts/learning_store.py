@@ -19,35 +19,24 @@ AUDIO_VIDEO_SUFFIXES = {".m4a", ".mp3", ".wav", ".aac", ".flac", ".mp4", ".mov",
 
 
 def default_store_root(domain: str | None = None) -> Path:
-    if domain == "caplin":
-        configured = os.environ.get("CAPLIN_TUTOR_STORE")
-        return Path(configured).expanduser() if configured else Path.home() / ".local/share/caplin-form-tutor"
-    if domain == "pedagogy":
-        configured = os.environ.get("THEORY_PEDAGOGY_STORE")
-        return Path(configured).expanduser() if configured else Path.home() / ".local/share/theory-pedagogy-assistant"
-    for env_key in ("CAPLIN_PEDAGOGY_STUDIO_STORE", "THEORY_PEDAGOGY_STORE", "CAPLIN_TUTOR_STORE"):
-        configured = os.environ.get(env_key)
-        if configured:
-            return Path(configured).expanduser()
-    return Path.home() / ".local/share/caplin-theory-pedagogy-studio"
+    shared = os.environ.get("CAPLIN_PEDAGOGY_STUDIO_STORE")
+    if shared:
+        return Path(shared).expanduser()
+    key = {"caplin": "CAPLIN_TUTOR_STORE", "pedagogy": "THEORY_PEDAGOGY_STORE"}.get(domain)
+    configured = os.environ.get(key) if key else None
+    return Path(configured).expanduser() if configured else Path.home() / ".local/share/caplin-theory-pedagogy-studio"
 
 
 def default_all_store_roots(domain: str = "all") -> list[Path]:
-    if domain == "caplin":
-        return [default_store_root("caplin")]
-    if domain == "pedagogy":
-        return [default_store_root("pedagogy")]
-    candidates = [
-        default_store_root(None),
-        Path.home() / ".local/share/theory-pedagogy-assistant",
-        Path.home() / ".local/share/caplin-form-tutor",
-    ]
-    seen: list[Path] = []
-    for p in candidates:
-        rp = p.expanduser()
-        if rp not in seen:
-            seen.append(rp)
-    return seen
+    # Existing recipients can opt into their legacy stores explicitly; never
+    # discover a course or learned-data folder merely because it exists.
+    candidates = [default_store_root(domain if domain != "all" else None)]
+    keys = ("CAPLIN_TUTOR_STORE", "THEORY_PEDAGOGY_STORE") if domain == "all" else (("CAPLIN_TUTOR_STORE",) if domain == "caplin" else ("THEORY_PEDAGOGY_STORE",))
+    for key in keys:
+        configured = os.environ.get(key)
+        if configured:
+            candidates.append(Path(configured).expanduser())
+    return list(dict.fromkeys(candidates))
 
 
 def _sha256(path: Path) -> str:

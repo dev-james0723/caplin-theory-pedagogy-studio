@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "path": "runtime-sources/simon-skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf",
+      "sha256": "e2f68daf0e72777a8cf58bc83de1b98634b251e537ddbfca24b0ae50d1802da2",
+      "size": 22220806,
+      "url": "https://raw.githubusercontent.com/dev-james0723/simon-skills/3ad0a25127c17da48a0e869c9efbf4136c40848b/skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf"
+    }
+  ]
+}

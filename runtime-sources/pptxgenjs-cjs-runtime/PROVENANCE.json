@@ -1,0 +1,25 @@
+{
+  "upstream_project": "https://github.com/gitbrent/PptxGenJS",
+  "version": "4.0.1",
+  "upstream_release": "https://github.com/gitbrent/PptxGenJS/releases/tag/v4.0.1",
+  "upstream_commit_tag": "v4.0.1",
+  "observed_source": "Existing locally installed PptxGenJS 4.0.1 runtime distribution; no network fetch was made.",
+  "license": "MIT",
+  "upstream_files": {
+    "dist/pptxgen.cjs.js": {
+      "upstream_path": "dist/pptxgen.cjs.js",
+      "bytes": 516944,
+      "sha256": "873d182a8e2e1c0b5e522ef146117936b96b9b2024667bd4c1de59e2b031d27a"
+    },
+    "LICENSE": {
+      "upstream_path": "LICENSE",
+      "bytes": 1081,
+      "sha256": "7a2bfe96150786ed1908b8e63f98ebab88875c1e79e28faff6649e0f11f77e52"
+    },
+    "UPSTREAM-PACKAGE.json": {
+      "upstream_path": "package.json",
+      "bytes": 2265,
+      "sha256": "a4fc694898ef6f7da4c5840b799b593a0a74e9e05b7490b2ac5ee144762db477"
+    }
+  }
+}

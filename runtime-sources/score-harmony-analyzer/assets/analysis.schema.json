@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/score-harmony-analyzer/analysis.schema.json",
+  "title": "Score Harmony Analyzer output",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "analysis_version",
+    "source",
+    "status",
+    "key",
+    "summary",
+    "harmonic_events",
+    "cadence_candidates",
+    "review_queue"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "analysis_version": {"type": "string"},
+    "source": {"type": "object"},
+    "status": {
+      "type": "object",
+      "required": ["pipeline", "omr", "human_verified", "analysis_scope"],
+      "properties": {
+        "pipeline": {"enum": ["complete_symbolic", "review_required"]},
+        "omr": {"enum": ["not_required", "completed_unchecked", "human_verified"]},
+        "human_verified": {"type": "boolean"},
+        "analysis_scope": {
+          "enum": ["harmonic_content_detected", "insufficient_harmonic_content"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "key": {
+      "type": "object",
+      "required": ["label", "source", "evidence_score", "confidence_band"]
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "raw_harmonic_events",
+        "structural_harmonic_events",
+        "resolved_structural_harmonic_events",
+        "cadence_candidates",
+        "high_evidence_cadence_candidates"
+      ]
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "harmonic_events": {"type": "array", "items": {"$ref": "#/$defs/harmony"}},
+    "cadence_candidates": {"type": "array", "items": {"$ref": "#/$defs/cadence"}},
+    "review_queue": {"type": "array", "items": {"type": "object"}},
+    "confidence_note": {"type": "string"}
+  },
+  "$defs": {
+    "harmony": {
+      "type": "object",
+      "required": [
+        "event_id", "measure", "beat", "pitches", "roman", "structural",
+        "evidence_score", "confidence_band", "decision_status"
+      ],
+      "properties": {
+        "event_id": {"type": "string", "pattern": "^h[0-9]{5}$"},
+        "evidence_score": {"type": "number", "minimum": 0, "maximum": 0.95},
+        "confidence_band": {"enum": ["high", "medium", "low"]},
+        "decision_status": {"enum": ["provisional", "unresolved"]}
+      }
+    },
+    "cadence": {
+      "type": "object",
+      "required": [
+        "cadence_id", "type", "arrival_event_id", "measure", "progression",
+        "evidence_score", "confidence_band", "decision_status"
+      ],
+      "properties": {
+        "cadence_id": {"type": "string", "pattern": "^c[0-9]{4}$"},
+        "type": {"enum": ["PAC", "IAC", "HC", "DC", "PC"]},
+        "evidence_score": {"type": "number", "minimum": 0, "maximum": 0.95},
+        "confidence_band": {"enum": ["high", "medium", "low"]},
+        "decision_status": {"const": "provisional"}
+      }
+    }
+  }
+}

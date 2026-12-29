@@ -3,6 +3,7 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -44,22 +45,24 @@ class AudioScoreListenerContractTests(unittest.TestCase):
         self.assertIn("automatic_music_transcription", report)
         self.assertIn("piece_identification", report)
         google = report["piece_identification"]["google_semantic"]
-        self.assertTrue(google["enabled_by_default"])
+        self.assertFalse(google["enabled_by_default"])
         self.assertTrue(google["external_transfer_required"])
-        self.assertIn("configured", google)
+        self.assertIsNone(google["configured"])
+        self.assertFalse(google["credential_probe_performed"])
         self.assertIn("alignment", report)
         self.assertIn("score_harmony_analyzer", report)
-        self.assertTrue(report["policy"]["remote_upload_enabled"])
+        self.assertFalse(report["policy"]["remote_upload_enabled"])
         self.assertFalse(report["policy"]["doctor_sends_audio"])
         self.assertFalse(report["policy"]["paid_provider_enabled"])
         self.assertFalse(report["policy"]["audio_reconstruction_is_verified_score"])
 
-    def test_concrete_pipeline_defaults_to_google_with_local_override(self):
+    def test_concrete_pipeline_defaults_to_local_with_external_opt_in(self):
         pipeline = (ROOT / "scripts" / "lecture_audio_pipeline.py").read_text(
             encoding="utf-8"
         )
         self.assertIn("allow_external_google: bool = DEFAULT_GOOGLE_AUDIO_ENABLED", pipeline)
         self.assertIn("--local-only", pipeline)
+        self.assertIn("--allow-external-google", pipeline)
         self.assertIn("_segment", pipeline)
         self.assertIn("_basic_pitch", pipeline)
         self.assertIn("_align_known_score", pipeline)
@@ -67,20 +70,26 @@ class AudioScoreListenerContractTests(unittest.TestCase):
         self.assertIn("--music-range", pipeline)
 
     def test_google_identifier_respects_local_only(self):
-        proc = subprocess.run(
-            [
-                sys.executable,
-                str(ROOT / "scripts" / "audio_score_listener.py"),
-                "--identify-piece",
-                "/tmp/caplin-never-upload.wav",
-                "--local-only",
-            ],
-            check=False,
-            capture_output=True,
-            text=True,
-        )
-        self.assertEqual(proc.returncode, 3)
-        self.assertIn("local-only", proc.stderr)
+        for option in ([], ["--local-only"]):
+            with self.subTest(option=option):
+                proc = subprocess.run(
+                    [sys.executable, str(ROOT / "scripts" / "audio_score_listener.py"),
+                     "--identify-piece", "/tmp/caplin-never-upload.wav", *option],
+                    check=False, capture_output=True, text=True,
+                )
+                self.assertEqual(proc.returncode, 3)
+                self.assertIn("local-only", proc.stderr)
+
+    def test_credentials_are_probed_only_on_request(self):
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import audio_score_listener as listener
+        with patch.object(listener, "_google_api_key_source", return_value="mock") as lookup:
+            self.assertFalse(listener._google_semantic_status()["credential_probe_performed"])
+            lookup.assert_not_called()
+            status = listener._google_semantic_status(probe_credentials=True)
+            lookup.assert_called_once_with()
+        self.assertTrue(status["configured"])
+        self.assertTrue(status["credential_probe_performed"])
 
     def test_reference_uses_piece_identity_before_amt(self):
         text = (
@@ -94,7 +103,7 @@ class AudioScoreListenerContractTests(unittest.TestCase):
 
     def test_release_version_is_3_6_0_rc3(self):
         text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-        self.assertIn('version: "1.0.0"', text)
+        self.assertIn('version: "1.1.0"', text)
         self.assertIn("3.6.0-rc3", text)
 
 

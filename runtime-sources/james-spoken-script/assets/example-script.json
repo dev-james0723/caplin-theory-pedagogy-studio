@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "title": "A small pilot with a clear decision",
+  "language": "en-US",
+  "sections": [
+    {
+      "label": "The proposal",
+      "timing": "0:00–0:45; explanation planning estimate only",
+      "paragraphs": [
+        {
+          "segments": [
+            { "role": "speech", "text": "I’d start with a small pilot. " },
+            { "role": "filler", "text": "Well, " },
+            { "role": "speech", "text": "small enough that we can change course when we learn something. We could choose one task and try it with one team. That gives us a concrete example to discuss before making a bigger commitment." }
+          ]
+        },
+        {
+          "segments": [
+            { "role": "emphasis", "text": "The decision is, " },
+            { "role": "filler", "text": "you know, " },
+            { "role": "emphasis", "text": "whether the pilot answers the question. " },
+            { "role": "speech", "text": "I’d define what would make it useful before we start. Then the review has a clear focus, and we can decide what to change." }
+          ]
+        },
+        {
+          "segments": [
+            { "role": "cue", "text": "Look up; leave a little space" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Invite a response",
+      "timing": "0:45–1:00; question plus brief response allowance; 25% of this planning budget",
+      "paragraphs": [
+        {
+          "segments": [
+            { "role": "audience", "text": "What would, " },
+            { "role": "filler", "text": "um, " },
+            { "role": "audience", "text": "make this useful for your team?" }
+          ]
+        },
+        {
+          "segments": [
+            { "role": "cue", "text": "Allow a brief response, then continue; no reply is required" }
+          ]
+        },
+        {
+          "segments": [
+            { "role": "speech", "text": "The next step is to choose one practical criterion for the pilot." }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

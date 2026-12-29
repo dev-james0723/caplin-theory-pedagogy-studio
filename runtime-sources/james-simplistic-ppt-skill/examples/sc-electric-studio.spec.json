@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "title": "Listening and looking · visual sample",
+  "style": "opensource",
+  "theme": "sc-electric-studio",
+  "slides": [
+    {
+      "id": "electric-cover",
+      "title": "Listen and look",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "banner",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            1280,
+            145
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "banner-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            78,
+            53,
+            1060,
+            54
+          ],
+          "size": 26,
+          "text": "FIELD NOTES  /  01",
+          "color": "accentOn"
+        },
+        {
+          "id": "hero",
+          "type": "text",
+          "style": "title",
+          "box": [
+            76,
+            213,
+            1100,
+            130
+          ],
+          "size": 78,
+          "text": "Listen and look."
+        },
+        {
+          "id": "sub",
+          "type": "text",
+          "style": "body",
+          "box": [
+            80,
+            375,
+            1020,
+            85
+          ],
+          "size": 30,
+          "text": "A clear path from sound to score."
+        },
+        {
+          "id": "rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            78,
+            564,
+            1120,
+            1
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 1
+        }
+      ]
+    },
+    {
+      "id": "electric-idea",
+      "title": "Start with a question",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "banner",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            1280,
+            145
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "banner-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            78,
+            53,
+            1060,
+            54
+          ],
+          "size": 26,
+          "text": "FIELD NOTES  /  02",
+          "color": "accentOn"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            76,
+            218,
+            1100,
+            100
+          ],
+          "size": 57,
+          "text": "Start with a question."
+        },
+        {
+          "id": "body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            80,
+            362,
+            1010,
+            100
+          ],
+          "size": 32,
+          "text": "Hear the detail before naming it."
+        }
+      ]
+    },
+    {
+      "id": "electric-compare",
+      "title": "Two ways to notice",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "banner",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            1280,
+            145
+          ],
+          "fill": "accent",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "banner-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            78,
+            53,
+            1060,
+            54
+          ],
+          "size": 26,
+          "text": "FIELD NOTES  /  03",
+          "color": "accentOn"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            76,
+            190,
+            1100,
+            84
+          ],
+          "size": 47,
+          "text": "Two ways to notice"
+        },
+        {
+          "id": "divider",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            638,
+            315,
+            1,
+            260
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 1
+        },
+        {
+          "id": "l-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            80,
+            316,
+            450,
+            30
+          ],
+          "size": 17,
+          "text": "LISTEN"
+        },
+        {
+          "id": "r-label",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            700,
+            316,
+            450,
+            30
+          ],
+          "size": 17,
+          "text": "READ"
+        },
+        {
+          "id": "l-body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            80,
+            374,
+            480,
+            100
+          ],
+          "size": 30,
+          "text": "What do you hear?"
+        },
+        {
+          "id": "r-body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            700,
+            374,
+            480,
+            100
+          ],
+          "size": 30,
+          "text": "What does the score show?"
+        }
+      ]
+    }
+  ]
+}

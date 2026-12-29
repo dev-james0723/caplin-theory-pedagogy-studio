@@ -2,10 +2,9 @@ import Foundation
 import AVFoundation
 struct Demo:Decodable { let label:String; let notes:[[Int]]; let seconds:Double }
 struct Scene:Decodable { let id:String; let cues:[String]; let demo:Demo? }
-let root=URL(fileURLWithPath:CommandLine.arguments[1])
-let scenes=try JSONDecoder().decode([Scene].self,from:Data(contentsOf:root.appendingPathComponent("lesson-data.json")))
-let out=root.appendingPathComponent("audio-source")
-try FileManager.default.createDirectory(at:out,withIntermediateDirectories:true)
+guard CommandLine.arguments.count>1 else {
+ FileHandle.standardError.write(Data("Usage: swift voice-and-music.swift LESSON [SCENE ...] or --doctor\n".utf8)); exit(2)
+}
 let requestedVoice=ProcessInfo.processInfo.environment["MOCHI_VOICE_ID"] ?? "com.apple.siri.natural.Nora"
 let installedVoices=AVSpeechSynthesisVoice.speechVoices()
 guard let voice=installedVoices.first(where:{$0.identifier==requestedVoice}) ?? AVSpeechSynthesisVoice(identifier:requestedVoice) else {
@@ -15,6 +14,11 @@ if requestedVoice=="com.apple.siri.natural.Nora" && voice.quality.rawValue<2 {
  FileHandle.standardError.write(Data("Nora enhanced quality not available\n".utf8)); exit(3)
 }
 print("Voice",voice.identifier,"quality",voice.quality.rawValue)
+if CommandLine.arguments[1]=="--doctor" { exit(0) }
+let root=URL(fileURLWithPath:CommandLine.arguments[1])
+let scenes=try JSONDecoder().decode([Scene].self,from:Data(contentsOf:root.appendingPathComponent("lesson-data.json")))
+let out=root.appendingPathComponent("audio-source")
+try FileManager.default.createDirectory(at:out,withIntermediateDirectories:true)
 let synth=AVSpeechSynthesizer()
 func speak(_ text:String,_ dest:URL) throws {
  if FileManager.default.fileExists(atPath:dest.path) { throw NSError(domain:"MochiFreshRevisionRequired",code:1) }

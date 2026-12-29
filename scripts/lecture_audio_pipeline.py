@@ -26,6 +26,8 @@ from audio_score_listener import (
     corroborate_piece_identification,
     doctor,
     identify_piece_google,
+    local_segmenter_model_path,
+    SEGMENTER_MODEL_NAME,
 )
 
 
@@ -76,13 +78,34 @@ def _segment(audio_path: Path, runtime_root: Path) -> list[dict[str, object]]:
     python = runtime_root / "segmenter" / ".venv" / "bin" / "python"
     if not python.exists():
         raise RuntimeError("inaSpeechSegmenter runtime is unavailable")
+    model_path = local_segmenter_model_path()
+    if not model_path.is_file():
+        raise RuntimeError("inaSpeechSegmenter offline model missing; provision it during setup")
     code = r'''
 import json, sys
-from inaSpeechSegmenter import Segmenter
-result = Segmenter(detect_gender=False)(sys.argv[1])
+from pathlib import Path
+from inaSpeechSegmenter import segmenter
+
+model_path = Path(sys.argv[2]).resolve(strict=True)
+model_name = sys.argv[3]
+root_default = Path("/root/.keras/inaSpeechSegmenter") / model_name
+if root_default.is_file() and root_default.resolve() != model_path:
+    raise RuntimeError("inaSpeechSegmenter would select a different root model; use its matching installed path")
+
+# The pinned inaSpeechSegmenter release calls Keras get_file during model
+# initialization. Keras can otherwise attempt a network download when its
+# default cache is missing or read-only. Bind only the expected installed
+# model to this child process; never fetch audio or model weights at inference.
+def local_model_only(fname, *args, **kwargs):
+    if fname != model_name:
+        raise RuntimeError("unexpected model requested by inaSpeechSegmenter")
+    return str(model_path)
+
+segmenter.get_file = local_model_only
+result = segmenter.Segmenter(detect_gender=False)(sys.argv[1])
 print("CAPLIN_SEGMENTS=" + json.dumps(result))
 '''
-    proc = _run([str(python), "-c", code, str(audio_path)], timeout=240)
+    proc = _run([str(python), "-c", code, str(audio_path), str(model_path), SEGMENTER_MODEL_NAME], timeout=240)
     if proc.returncode != 0:
         raise RuntimeError(f"segmentation failed: {proc.stderr.strip()[-500:]}")
     marker = next(
@@ -233,7 +256,15 @@ def _basic_pitch(
     csv_candidates = sorted(region_dir.glob("*_basic_pitch.csv"))
     midi_candidates = sorted(region_dir.glob("*_basic_pitch.mid"))
     if not csv_candidates:
-        return {"available": False, "reason": "Basic Pitch emitted no note-event CSV"}
+        # Basic Pitch's CLI can catch an inference exception and still exit 0.
+        # Keep the actual child diagnostics instead of admitting an empty run.
+        return {
+            "available": False,
+            "reason": "Basic Pitch emitted no note-event CSV",
+            "process_returncode": proc.returncode,
+            "stdout_tail": proc.stdout[-1200:],
+            "stderr_tail": proc.stderr[-1200:],
+        }
 
     notes = []
     with csv_candidates[0].open(newline="", encoding="utf-8-sig") as handle:
@@ -408,7 +439,7 @@ def analyze(
         if not known_score.is_file():
             raise ValueError("known score does not exist")
 
-    capabilities = doctor(runtime_root)
+    capabilities = doctor(runtime_root, probe_google=allow_external_google)
     ffmpeg = capabilities["ffmpeg"]["path"]
     if not ffmpeg:
         raise RuntimeError("ffmpeg is unavailable")

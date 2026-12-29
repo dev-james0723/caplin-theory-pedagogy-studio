@@ -1,0 +1,493 @@
+{
+  "version": 1,
+  "title": "Listening and looking · visual sample",
+  "style": "opensource",
+  "theme": "sc-notebook-tabs",
+  "slides": [
+    {
+      "id": "notebook-cover",
+      "title": "Listening notebook",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "edge",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            48,
+            720
+          ],
+          "fill": "inkTint",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-mint",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            90,
+            110,
+            115
+          ],
+          "fill": "#98d4bb",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-lavender",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            215,
+            110,
+            115
+          ],
+          "fill": "#c7b8ea",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-pink",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            340,
+            110,
+            115
+          ],
+          "fill": "#f4b8c5",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-one",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            130,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "01"
+        },
+        {
+          "id": "tab-two",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            255,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "02"
+        },
+        {
+          "id": "tab-three",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            380,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "03"
+        },
+        {
+          "id": "meta",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            105,
+            64,
+            950,
+            28
+          ],
+          "size": 16,
+          "text": "A STUDY IN LISTENING"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            105,
+            187,
+            970,
+            130
+          ],
+          "size": 68,
+          "text": "Listening notebook"
+        },
+        {
+          "id": "body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            108,
+            356,
+            880,
+            80
+          ],
+          "size": 30,
+          "text": "A quiet page for one good question."
+        },
+        {
+          "id": "rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            105,
+            574,
+            985,
+            1
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 1
+        },
+        {
+          "id": "footer",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            105,
+            600,
+            900,
+            25
+          ],
+          "size": 15,
+          "text": "FIELD NOTE  /  01"
+        }
+      ]
+    },
+    {
+      "id": "notebook-idea",
+      "title": "Before the answer",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "edge",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            48,
+            720
+          ],
+          "fill": "inkTint",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-mint",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            90,
+            110,
+            115
+          ],
+          "fill": "#98d4bb",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-lavender",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            215,
+            110,
+            115
+          ],
+          "fill": "#c7b8ea",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-pink",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            340,
+            110,
+            115
+          ],
+          "fill": "#f4b8c5",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-one",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            130,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "01"
+        },
+        {
+          "id": "tab-two",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            255,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "02"
+        },
+        {
+          "id": "tab-three",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            380,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "03"
+        },
+        {
+          "id": "meta",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            105,
+            64,
+            950,
+            28
+          ],
+          "size": 16,
+          "text": "LISTEN  /  OBSERVE"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            105,
+            166,
+            960,
+            105
+          ],
+          "size": 52,
+          "text": "Before the answer"
+        },
+        {
+          "id": "body",
+          "type": "text",
+          "style": "body",
+          "box": [
+            108,
+            306,
+            925,
+            100
+          ],
+          "size": 32,
+          "text": "Give the listener space to notice."
+        },
+        {
+          "id": "rule",
+          "type": "shape",
+          "geometry": "line",
+          "box": [
+            105,
+            478,
+            985,
+            1
+          ],
+          "fill": "none",
+          "stroke": "ink",
+          "stroke_width": 1
+        }
+      ]
+    },
+    {
+      "id": "notebook-table",
+      "title": "Questions to keep",
+      "surface": "paper",
+      "notes": {
+        "purpose": "Demonstrate this visual structure with editable objects.",
+        "talk": [
+          "Example text is illustrative, not a course claim."
+        ],
+        "transition": "Continue to the next visual example."
+      },
+      "objects": [
+        {
+          "id": "edge",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            0,
+            0,
+            48,
+            720
+          ],
+          "fill": "inkTint",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-mint",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            90,
+            110,
+            115
+          ],
+          "fill": "#98d4bb",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-lavender",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            215,
+            110,
+            115
+          ],
+          "fill": "#c7b8ea",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-pink",
+          "type": "shape",
+          "geometry": "rect",
+          "box": [
+            1170,
+            340,
+            110,
+            115
+          ],
+          "fill": "#f4b8c5",
+          "stroke": "none",
+          "stroke_width": 0
+        },
+        {
+          "id": "tab-one",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            130,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "01"
+        },
+        {
+          "id": "tab-two",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            255,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "02"
+        },
+        {
+          "id": "tab-three",
+          "type": "text",
+          "style": "mono",
+          "box": [
+            1190,
+            380,
+            70,
+            30
+          ],
+          "size": 16,
+          "text": "03"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "style": "title",
+          "box": [
+            105,
+            60,
+            950,
+            90
+          ],
+          "size": 48,
+          "text": "Questions to keep"
+        },
+        {
+          "id": "questions",
+          "type": "table",
+          "box": [
+            105,
+            205,
+            985,
+            260
+          ],
+          "rows": [
+            [
+              "Listen",
+              "Look"
+            ],
+            [
+              "What sounds stable?",
+              "What does the score show?"
+            ],
+            [
+              "What changes?",
+              "Where can we see it?"
+            ]
+          ],
+          "header": true,
+          "size": 22
+        }
+      ]
+    }
+  ]
+}

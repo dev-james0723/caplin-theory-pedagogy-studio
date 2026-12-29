@@ -1,0 +1,31 @@
+/* Fargo Wealth · KYC Workbench — English minimal edition
+   Editorial white style. PPTX-safe: no gradients; text in <p>/<h*>; bg/border on <div>. */
+:root{
+  --ink:#1A1A1A;
+  --soft:#555555;
+  --muted:#8C8C8C;
+  --red:#C8102E;
+  --red-deep:#A00C24;
+  --red-pale:#FBE9EC;
+  --line:#E4E2DE;
+  --box:#F4F3F1;
+  --ink-panel:#1C1C1C;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  width:1280px;height:720px;position:relative;overflow:hidden;
+  background:#FFFFFF;
+  color:var(--ink);
+  font-family:Arial,"Helvetica Neue",Helvetica,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.serif{ font-family:Georgia,"Times New Roman",serif; }
+
+/* content-slide header */
+.bar{ position:absolute; background:var(--red); }
+.kick{ position:absolute; font-size:13px; letter-spacing:.20em; color:var(--red); font-weight:700; }
+.h1{ position:absolute; font-family:Georgia,"Times New Roman",serif; color:var(--ink); font-weight:400; }
+
+/* tiny centered page number */
+.pg{ position:absolute; bottom:26px; left:0; width:1280px; text-align:center; }
+.pg p{ font-size:12px; letter-spacing:.10em; color:#B8B8B8; }

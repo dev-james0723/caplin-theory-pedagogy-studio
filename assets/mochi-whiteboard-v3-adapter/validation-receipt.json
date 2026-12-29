@@ -1,5 +1,4 @@
 {
-  "validation_workspace": "/Users/jamesau0723/.local/share/caplin-mochi-runtime/validation-20261129-104109",
   "pilot": {
     "status": "technical_pilot_pass_visual_frame_review_complete",
     "duration": 17.333333,
@@ -53,8 +52,8 @@
     "perceptual_review": "validation_unavailable",
     "note": "Visual/perceptual claims are reviewer attestations, not inferred from media checks. This gate is not final music validation."
   },
-  "backup": "/Users/jamesau0723/.local/share/caplin-mochi-runtime/backups/20261129-103654-026482",
-  "uai_learning": "saved_and_readback; candidate tier, projected and read back",
   "codex_cli": "not invoked",
-  "full_previous_lesson": "not regenerated"
+  "full_previous_lesson": "not regenerated",
+  "historical_receipt": true,
+  "scope_note": "Historical pre-v1.1.0 author-host evidence; does not establish a fresh recipient pilot."
 }

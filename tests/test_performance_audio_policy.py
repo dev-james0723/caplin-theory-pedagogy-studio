@@ -19,9 +19,10 @@ class Response:
 
 class PerformancePolicy(unittest.TestCase):
     def test_defaults_and_local_only(self):
-        self.assertTrue(inspect.signature(pipeline.analyze).parameters["allow_external_google"].default)
-        with patch.object(listener.urlrequest, "urlopen") as send:
+        self.assertFalse(inspect.signature(pipeline.analyze).parameters["allow_external_google"].default)
+        with patch.object(listener, "_google_api_key") as key, patch.object(listener.urlrequest, "urlopen") as send:
             with self.assertRaises(ValueError): listener.identify_piece_google(Path("/no.wav"), allow_external=False)
+            key.assert_not_called()
             send.assert_not_called()
     def test_timestamped_semantic_observations(self):
         with tempfile.TemporaryDirectory() as d:
@@ -39,8 +40,9 @@ class PerformancePolicy(unittest.TestCase):
             path=Path(d)/"test.wav"; path.touch()
             for enabled, configured, expected in [(True,False,"not_configured"),(False,True,"local_only")]:
                 caps={"ffmpeg":{"path":"/bin/true"},"piece_identification":{"google_semantic":{"configured":configured}}}
-                with patch.object(pipeline,"doctor",return_value=caps), patch.object(pipeline,"_normalize_audio"), patch.object(pipeline,"_segment",return_value=[region]), patch.object(pipeline,"_extract_region"), patch.object(pipeline,"_basic_pitch",return_value={}), patch.object(pipeline,"identify_piece_google") as call:
+                with patch.object(pipeline,"doctor",return_value=caps) as doctor, patch.object(pipeline,"_normalize_audio"), patch.object(pipeline,"_segment",return_value=[region]), patch.object(pipeline,"_extract_region"), patch.object(pipeline,"_basic_pitch",return_value={}), patch.object(pipeline,"identify_piece_google") as call:
                     m=pipeline.analyze(path,Path(d)/expected,allow_external_google=enabled)
+                    self.assertEqual(doctor.call_args.kwargs["probe_google"], enabled)
                     call.assert_not_called()
                     self.assertFalse(m["policy"]["google_external_transfer_used"])
                     self.assertEqual(m["policy"]["google_audio_status"],expected)

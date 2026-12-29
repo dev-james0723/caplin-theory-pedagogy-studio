@@ -1,0 +1,19 @@
+{
+  "source": "James UI Arsenal",
+  "references": [
+    {
+      "entity_id": "page:4345d1aee49f0d687076",
+      "source_url": "https://liquidglass.onemorethink.dev/docs",
+      "desktop_evidence": "asset:e883c6845ae43349ffae92b828808b3f7eb02ca3e96f795c16c9df92649821d7",
+      "mobile_evidence": "asset:e00ff72de9fa53c6614d29ce1878e67156c657dfc3d3fb49d3d4492ca30cbb6e",
+      "design_influence": "Compact navigation and responsive documentation hierarchy with a clear content-first layout and contextual copy affordances."
+    },
+    {
+      "entity_id": "web:9cd5ccb7c593fb325ca2",
+      "source_url": "https://www.usehallmark.com",
+      "desktop_evidence": "asset:a96b62951cc308223b976b1a12889408b07dab8adf6a02fc5b0ed6ba8afe35fe",
+      "design_influence": "Editorial serif headline contrast, restrained warm paper palette and clear illustrative focus."
+    }
+  ],
+  "implementation": "Original HTML/CSS/JS. No source screenshots, logo, code, or fonts redistributed. Actual five Mochi poses copied from the owner-provided Studio v1.1.0 package, with asset provenance recorded separately."
+}

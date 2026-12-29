@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>P10 · RM vs AI</title>
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+  .rbar{ position:absolute; left:64px; top:52px; width:4px; height:78px; background:var(--red); }
+  .kick{ left:82px; top:54px; }
+  .htitle{ position:absolute; left:80px; top:76px; font-family:Georgia,serif; font-size:36px; font-weight:400; color:var(--ink); }
+  .ctx{ position:absolute; left:64px; top:150px; width:1152px; }
+  .ctx p{ font-size:13.5px; line-height:1.4; color:var(--muted); }
+  .ctx p b{ color:var(--soft); font-weight:700; }
+
+  .tbl{ position:absolute; left:64px; top:190px; width:1152px; }
+  .trow{ display:grid; grid-template-columns:130px 505px 517px; }
+  .hd p{ font-size:12.5px; font-weight:700; letter-spacing:.10em; color:var(--ink); padding:10px 16px; }
+  .hd p.ai{ color:var(--red); }
+  .r{ height:72px; }
+  .r.b{ background:#F7F6F3; }
+  .r .dim{ font-size:14px; font-weight:700; color:var(--ink); padding:9px 14px; }
+  .r .rm{ font-size:12.4px; line-height:1.4; color:var(--muted); padding:8px 16px 8px 14px; }
+  .r .ai{ font-size:12.4px; line-height:1.4; color:var(--soft); padding:8px 16px 8px 14px; }
+  .r .rm b{ color:var(--red-deep); font-weight:700; }
+  .r .ai b{ color:var(--ink); font-weight:700; }
+  .hairline{ position:absolute; left:64px; width:1152px; height:0; border-top:1px solid var(--line); }
+  .take{ position:absolute; left:64px; top:632px; width:1152px; }
+  .take p{ font-size:14px; line-height:1.4; color:var(--soft); }
+  .take p b{ color:var(--ink); font-weight:700; }
+</style>
+</head>
+<body>
+  <div class="rbar"></div>
+  <p class="kick">03 · PROOF</p>
+  <p class="htitle">Same client — two write-ups, side by side</p>
+  <div class="ctx"><p>Anonymized case: founder of an East-China stationery OEM exporter — a single wealth source: a mid-size factory he has controlled <b>20+ years, ~RMB 700M revenue, 270+ staff</b>.</p></div>
+
+  <div class="tbl">
+    <div class="trow hd">
+      <p>DIMENSION</p><p>RM WRITE-UP</p><p class="ai">AI WRITE-UP</p>
+    </div>
+    <div class="trow r">
+      <p class="dim">Ownership<br>look-through</p>
+      <p class="rm">Same-year holdings written three ways across body / summary / detail — <b>three figures that disagree</b>.</p>
+      <p class="ai">Rebuilt <b>year by year</b> from the real cap table — one consistent figure everywhere.</p>
+    </div>
+    <div class="trow r b">
+      <p class="dim">Dividend<br>estimate</p>
+      <p class="rm">Assumes a <b>fixed 90% payout</b> every year since founding — self-consistent, but no peer basis.</p>
+      <p class="ai">Revenue → net profit → payout <b>derived step by step</b>, each anchored to peers — a defensible range.</p>
+    </div>
+    <div class="trow r">
+      <p class="dim">Dividend<br>reconciliation</p>
+      <p class="rm">Treats ~RMB 34M declared dividends as cash in hand; <b>misses</b> that only ~RMB 4.5M was paid.</p>
+      <p class="ai">Flags the <b>~RMB 30M gap</b> as "dividends payable" — a clarification item, with follow-ups.</p>
+    </div>
+    <div class="trow r b">
+      <p class="dim">Peer<br>benchmarking</p>
+      <p class="rm">Only scales a brand leader by headcount (dodging that OEM margins are ~half the leader's).</p>
+      <p class="ai">Same-city / same-vintage / same-OEM listed peers, <b>verified on multiple metrics</b>.</p>
+    </div>
+    <div class="trow r">
+      <p class="dim">Auditability</p>
+      <p class="rm">"Plausible" throughout.</p>
+      <p class="ai">Every claim <b>tagged</b> (verified / client-stated / estimated) + an open-items list.</p>
+    </div>
+  </div>
+
+  <div class="take"><p>Same material. The RM spent real effort yet still left <b>figures that disagree</b> and a <b>RMB 30M gap unseen</b>; AI delivers finer, consistent, audit-ready output — faster.</p></div>
+
+  <div class="pg"><p>10</p></div>
+</body>
+</html>

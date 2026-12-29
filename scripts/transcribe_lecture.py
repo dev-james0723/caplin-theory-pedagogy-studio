@@ -4,7 +4,7 @@
 Run through scripts/tpa so the dedicated runtime is used:
     scripts/tpa transcribe_lecture.py lecture.m4a -o out_dir [--model small] [--language en]
 
-Audio never leaves this Mac. The model is loaded from the local cache with the
+Audio stays on the local device. The model is loaded from the local cache with the
 Hugging Face hub forced offline; a missing model is reported, not downloaded.
 Speech timestamps can span musical demonstrations: use artifact_lab.py
 map-lecture to separate speech from music before citing a musical excerpt.
@@ -18,7 +18,9 @@ import sys
 import time
 from pathlib import Path
 
-RUNTIME = Path.home() / ".local/share/theory-pedagogy-assistant-runtime"
+RUNTIME = Path(os.environ.get(
+    "CAPLIN_THEORY_RUNTIME_ROOT", "~/.local/share/theory-pedagogy-assistant-runtime"
+)).expanduser()
 os.environ.setdefault("HF_HOME", str(RUNTIME / "hf-cache"))
 os.environ["HF_HUB_OFFLINE"] = "1"
 os.environ.setdefault("HF_HUB_DISABLE_TELEMETRY", "1")
@@ -38,7 +40,7 @@ def transcribe(source: Path, output: Path, model_name: str, language: str | None
     if output.exists():
         return {"state": "failed", "error": f"refusing to overwrite existing output: {output}"}
     try:
-        model = WhisperModel(model_name, device="cpu", compute_type="int8")
+        model = WhisperModel(os.path.expanduser(model_name), device="cpu", compute_type="int8", local_files_only=True)
     except Exception as error:  # model absent from the offline cache
         return {"state": "validation_unavailable",
                 "reason": f"local model '{model_name}' unavailable offline ({type(error).__name__}); nothing was downloaded"}
@@ -63,7 +65,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("source", type=Path)
     parser.add_argument("-o", "--output", type=Path, required=True)
-    parser.add_argument("--model", default="small")
+    parser.add_argument("--model", default=os.environ.get("CAPLIN_ASR_MODEL", "small"),
+                        help="Locally cached model name or path to a verified model directory")
     parser.add_argument("--language")
     args = parser.parse_args()
     result = transcribe(args.source.expanduser().resolve(), args.output.expanduser().resolve(), args.model, args.language)

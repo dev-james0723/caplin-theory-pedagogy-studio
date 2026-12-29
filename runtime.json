@@ -1,23 +1,14 @@
 {
   "schema_version": 1,
-  "installation_revision": "2026-11-18.5",
-  "framework_root": "/Users/jamesau0723/Projects/tutor-framework-theory-pedagogy-runtime-fix-20261118",
+  "installation_revision": "2026-12-29-portable-1.1.0",
+  "framework_root": "~/.local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework",
   "framework_repository": "https://github.com/dev-james0723/tutor-framework",
-  "tracking_ref": "feat/global-music-theory-super-skill-20261002 (PR #4 squash-merged 2026-11-18)",
   "framework_commit": "4962379278ade82269e72fe901cfde51c73ca688",
   "framework_tree": "0627f83a80a6becff61ec00732e3fc08cb91bbf5",
-  "merged_pr": 4,
-  "ci_run_id": 37415319606,
-  "ci_head_commit": "e0e31dbbca1441cb55ed0b9464b3b3065c2ebe21",
-  "ci_tree_matches_framework": false,
-  "adapter_origin": "Previously untracked framework cli.py, promoted into installed skill",
-  "adapter_origin_sha256": "929ef21864c5abde2ddd620d3e441b6d90a788fd647d929802fa5457e223f2a4",
-  "notes": "Merged PR #4 (engraving tempo, absolute onsets, attributes once per part) on top of 878dafa. Roll back by restoring previous_pin.",
-  "host_note": "M3 Max path. Kingston keeps its own runtime.json pointing at /Users/ouxianxing/...; restored on M3 Max 2026-11-18 from GitHub at the pinned commit (tree hash verified).",
-  "python_runtime": "/Users/jamesau0723/.local/share/theory-pedagogy-assistant-runtime/.venv/bin/python",
-  "previous_pin": {
-    "framework_root": "/Users/jamesau0723/Projects/tutor-framework-theory-pedagogy-runtime-878dafa",
-    "framework_commit": "878dafad425256f601488bc0d467ad2241daa5d6",
-    "framework_tree": "d4a84d5107c03341920f8d92d430c37289209080"
-  }
+  "python_runtime": "~/.local/share/theory-pedagogy-assistant-runtime/.venv/bin/python",
+  "notes": "Recipe for recipient-local configuration; verify pinned checkout and runtime before use.",
+  "assignment_framework_root": "~/.local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework-assignment",
+  "assignment_framework_commit": "8a4635e5cbef4058444a906e27d606cb952e4ecb",
+  "assignment_framework_tree": "2f145e0da7f523bdba3ee9d50986fa2aedd02e42",
+  "assignment_patch": "assignment-engine-portability.patch"
 }

@@ -6,16 +6,18 @@
 
 ## Install v1.2.0
 
+[Install the official ChatGPT/Codex desktop Plugin](https://chatgpt.com/plugins/plugins_6b33b5a018a48191b2bdb7fa840373d4) · [Pinned v1.2.0 source](https://github.com/kynlo-labs/kynlo-music-theory-studio/tree/v1.2.0)
+
 **Share this repository and the [English Setup Prompt](setup/SETUP_PROMPT.md) or [繁體中文 Setup Prompt](setup/SETUP_PROMPT.zh-Hant.md).** The setup skill guides full desktop installation, opens the illustrated [interactive learning guide](guide/index.html), configures the local runtimes and asks the user to enter their own optional Google Gemini key securely in their Terminal.
 
-For a published GitHub release, register its marketplace and install the Studio:
+Alternatively, register the official versioned GitHub marketplace and install the Studio:
 
 ```sh
 codex plugin marketplace add kynlo-labs/kynlo-music-theory-studio --ref v1.2.0
 codex plugin add kynlo-music-theory-studio@kynlo-labs-studio
 ```
 
-If the release tag has not been created yet, use `--ref main` only after verifying that main contains the v1.2.0 manifest. In desktop Codex or ChatGPT, select the installed plugin and paste the setup prompt. The setup agent downloads the repository, verifies its manifest, opens the tutorial, installs source companions and follows [the runtime installation guide](setup/runtime-installation.md). Advanced components require their platform-specific local runtimes; full Mochi video generation requires compatible macOS and a verified pilot. Optional Gemini audio uses the recipient's own key and explicit recording authorization.
+The v1.2.0 tag pins the verified release commit `6ee5aba7280be18324e700b130f2b53f9ed5e9ec`. In desktop Codex or ChatGPT, select the installed plugin and paste the setup prompt. The setup agent downloads the repository, verifies its manifest, opens the tutorial, installs source companions and follows [the runtime installation guide](setup/runtime-installation.md). Advanced components require their platform-specific local runtimes; full Mochi video generation requires compatible macOS and a verified pilot. Optional Gemini audio uses the recipient's own key and explicit recording authorization.
 
 ### Cross-client one-click local setup
 

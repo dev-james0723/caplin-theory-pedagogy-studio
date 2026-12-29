@@ -45,16 +45,16 @@
     },
     {
       "source": "README.md",
-      "size": 9163,
-      "sha256": "3a0b6c10fc89dd6739a7dda5e8b6e14c732c6b95b511fd5e232836443ea43449",
+      "size": 9359,
+      "sha256": "7dc50abdeefa7725b2a31d80b4f0389dcd7adc8d0ef09d94764fe2afdfd74432",
       "executable": false,
       "package": "studio",
       "target": "README.md"
     },
     {
       "source": "README.zh-Hant.md",
-      "size": 5119,
-      "sha256": "47c06607d89039e49a8270bde9ffafb5320a65dafcea5754a1b6ecc208186e5e",
+      "size": 5333,
+      "sha256": "2899b16a2047c1980c606ffceb576d8336fde9c845252308ab439d849cc728e4",
       "executable": false,
       "package": "studio",
       "target": "README.zh-Hant.md"
@@ -3317,14 +3317,14 @@
     },
     {
       "source": "setup/SETUP_PROMPT.md",
-      "size": 3948,
-      "sha256": "c2197b0ed0f382327c953460b4fc87cc2028e61d1155f1f451c967b2787ce42c",
+      "size": 4962,
+      "sha256": "939ff82cb153315b5d46afaf12efce8a121c69eea85c7413e03642908fc02b4e",
       "executable": false
     },
     {
       "source": "setup/SETUP_PROMPT.zh-Hant.md",
-      "size": 3717,
-      "sha256": "45d387c7ebd346fb051505f5b4c50417ebc0fe917815f3c41b24c52310bb833a",
+      "size": 4009,
+      "sha256": "cab341fcfa8a4b719cf6f65f6206d70d7d9d28bbf43f5754b1b408ac4ddce62c",
       "executable": false
     },
     {

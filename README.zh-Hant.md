@@ -6,6 +6,8 @@
 
 ## 安裝 v1.2.0
 
+[安裝正式 ChatGPT/Codex 桌面版 Plugin](https://chatgpt.com/plugins/plugins_6b33b5a018a48191b2bdb7fa840373d4) · [v1.2.0 固定原始碼](https://github.com/kynlo-labs/kynlo-music-theory-studio/tree/v1.2.0)
+
 分享本 GitHub repository 連同 [繁體中文 Setup Prompt](setup/SETUP_PROMPT.zh-Hant.md) 或 [英文 Setup Prompt](setup/SETUP_PROMPT.md)。用戶可在 Codex 登記 marketplace 並安裝 `kynlo-music-theory-studio@kynlo-labs-studio`，然後在本機對話執行 Setup skill。安裝程序會開啟 [互動式 HTML 教材](guide/index.html)，介紹九個功能及 Mochi Video 用法，並引導用戶以自己的 Google Gemini API key 進行選擇性的音訊分析。
 
 跨平台設定：先執行 `python3 -B setup/install_hosts.py --host codex --host claude-code --host perplexity-computer` 查看計劃；獲用戶授權後，只對所選平台加上 `--install`。支援官方 CLI 的 Codex 和 Claude Code 會自動登記及核對 Plugin。Perplexity Computer 請使用其官方帳號匯入及本機裝置授權，必要時按 [指引](setup/perplexity-computer.md) 完成確認。

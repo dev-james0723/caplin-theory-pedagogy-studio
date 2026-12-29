@@ -22,10 +22,10 @@ class PerplexityHostTests(unittest.TestCase):
         self.plugin.mkdir(parents=True)
         (self.plugin / "plugin.json").write_text(json.dumps({
             "name": host.PLUGIN_NAME,
-            "version": "1.1.1",
+            "version": "1.2.0",
             "description": "Studio portable plugin",
         }), encoding="utf-8")
-        for name in ("setup", "caplin-studio"):
+        for name in ("setup", "kynlo-studio"):
             skill = self.plugin / "skills" / name / "SKILL.md"
             skill.parent.mkdir(parents=True)
             skill.write_text(f'---\nname: {name}\ndescription: "A Studio workflow."\n---\n\n# Skill\n', encoding="utf-8")
@@ -34,14 +34,14 @@ class PerplexityHostTests(unittest.TestCase):
     def test_missing_cli_still_reports_exact_manual_import(self, _):
         result = host.inspect_perplexity(self.root)
         self.assertEqual(result["status"], "manual_handoff_required")
-        self.assertEqual(result["plugin_version"], "1.1.1")
-        self.assertEqual(result["release_plugin_folder_url"], f"{host.REPOSITORY_URL}/tree/v1.1.1/{host.PLUGIN_PATH}")
+        self.assertEqual(result["plugin_version"], "1.2.0")
+        self.assertEqual(result["release_plugin_folder_url"], f"{host.REPOSITORY_URL}/tree/v1.2.0/{host.PLUGIN_PATH}")
         self.assertEqual(result["plugin_folder_url"], f"{host.REPOSITORY_URL}/tree/main/{host.PLUGIN_PATH}")
         self.assertEqual(result["publication_status"], "not_checked")
         self.assertFalse(result["account_imported"])
         self.assertFalse(result["cli_available"])
         self.assertTrue(result["package"]["uncompressed_bytes"] > 0)
-        self.assertEqual(set(result["package"]["skill_names"]), {"setup", "caplin-studio"})
+        self.assertEqual(set(result["package"]["skill_names"]), {"setup", "kynlo-studio"})
 
     @patch.object(host.shutil, "which", return_value="/path/to/perplexity")
     @patch.object(host.subprocess, "run")
@@ -106,9 +106,9 @@ class PerplexityHostTests(unittest.TestCase):
         self.assertEqual(result["archive"]["status"], "verified_created")
         self.assertEqual(result["archive"]["sha256"], hashlib.sha256(archive.read_bytes()).hexdigest())
         with zipfile.ZipFile(archive) as contents:
-            self.assertEqual(set(contents.namelist()), {"plugin.json", "skills/setup/SKILL.md", "skills/caplin-studio/SKILL.md"})
+            self.assertEqual(set(contents.namelist()), {"plugin.json", "skills/setup/SKILL.md", "skills/kynlo-studio/SKILL.md"})
             self.assertIsNone(contents.testzip())
-            self.assertEqual(json.loads(contents.read("plugin.json"))["version"], "1.1.1")
+            self.assertEqual(json.loads(contents.read("plugin.json"))["version"], "1.2.0")
 
     @patch.object(host.shutil, "which", return_value=None)
     def test_archive_does_not_overwrite_existing_output_or_source(self, _):
@@ -129,7 +129,7 @@ class PerplexityHostTests(unittest.TestCase):
     @patch.object(host.shutil, "which")
     def test_invalid_package_refuses_to_probe_or_upload(self, which):
         p = self.plugin / "plugin.json"
-        p.write_text('{"name":"unrelated", "version":"1.1.1"}')
+        p.write_text('{"name":"unrelated", "version":"1.2.0"}')
         result = host.inspect_perplexity(self.root)
         self.assertEqual(result["status"], "blocked_package_invalid")
         which.assert_not_called()
@@ -194,7 +194,7 @@ class PerplexityHostTests(unittest.TestCase):
         self.assertLessEqual(result["package"]["file_count"], host.MAX_FILES)
         self.assertLessEqual(result["package"]["uncompressed_bytes"], host.MAX_BYTES)
         self.assertIn("setup", result["package"]["skill_names"])
-        self.assertIn("caplin-studio", result["package"]["skill_names"])
+        self.assertIn("kynlo-studio", result["package"]["skill_names"])
 
 
 if __name__ == "__main__":

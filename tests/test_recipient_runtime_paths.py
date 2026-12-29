@@ -33,7 +33,7 @@ class RecipientRuntimePaths(unittest.TestCase):
                     model_loader = Mock(return_value=model)
                     fake_modules = {"librosa": SimpleNamespace(load=load),
                                     "faster_whisper": SimpleNamespace(WhisperModel=model_loader)}
-                    with patch.dict(os.environ, {"CAPLIN_ASR_MODEL": str(model_dir)}), patch.dict(sys.modules, fake_modules):
+                    with patch.dict(os.environ, {"KYNLO_ASR_MODEL": str(model_dir)}), patch.dict(sys.modules, fake_modules):
                         spec = importlib.util.spec_from_file_location("recipient_transcribe", ROOT / "scripts" / "transcribe_lecture.py")
                         transcribe = importlib.util.module_from_spec(spec)
                         spec.loader.exec_module(transcribe)
@@ -55,7 +55,7 @@ class RecipientRuntimePaths(unittest.TestCase):
             notes.write_text("[]")
             proc = subprocess.run([sys.executable, "-B", str(ROOT / "scripts" / "repertoire_fingerprint.py"),
                                    "search", "--notes", str(notes)],
-                                  env=dict(os.environ, CAPLIN_REPERTOIRE_INDEX=str(index)),
+                                  env=dict(os.environ, KYNLO_REPERTOIRE_INDEX=str(index)),
                                   capture_output=True, text=True, check=True)
             result = json.loads(proc.stdout)
             self.assertEqual(1, result["catalogue_size"])

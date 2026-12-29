@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Personal Error Model and Professor Evidence Model for Caplin & Theory Pedagogy Studio."""
+"""Personal Error Model and Professor Evidence Model for Kynlo Labs — Music Theory Studio."""
 from __future__ import annotations
 
 import re

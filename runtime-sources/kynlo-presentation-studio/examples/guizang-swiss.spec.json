@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "title": "Listening, score, question",
+  "style": "swiss",
+  "theme": "ikb",
+  "slides": [
+    {
+      "id": "swiss-index", "title": "Listening, score, question", "surface": "accent", "design_reference": "S01",
+      "notes": {"purpose": "Introduce the three parts of the teaching sequence.", "talk": ["Use the index to orient the audience without providing the answer."], "transition": "Turn to the first distinction."},
+      "objects": [
+        {"id":"top-meta","type":"text","style":"mono","box":[70,50,900,30],"size":16,"text":"KYNLO LABS / PRESENTATION  /  SWISS"},
+        {"id":"number-one","type":"text","style":"title","box":[76,145,150,85],"size":57,"text":"01"},
+        {"id":"title-one","type":"text","style":"title","box":[255,145,880,85],"size":64,"text":"Listening"},
+        {"id":"rule-one","type":"shape","geometry":"line","box":[76,252,1100,1],"stroke":"accentOn","stroke_width":1},
+        {"id":"number-two","type":"text","style":"title","box":[76,285,150,85],"size":57,"text":"02"},
+        {"id":"title-two","type":"text","style":"title","box":[255,285,880,85],"size":64,"text":"Score"},
+        {"id":"rule-two","type":"shape","geometry":"line","box":[76,392,1100,1],"stroke":"accentOn","stroke_width":1},
+        {"id":"number-three","type":"text","style":"title","box":[76,425,150,85],"size":57,"text":"03"},
+        {"id":"title-three","type":"text","style":"title","box":[255,425,880,85],"size":64,"text":"Question"}
+      ]
+    },
+    {
+      "id": "swiss-split", "title": "Sound and notation", "surface": "ink", "design_reference": "S03",
+      "notes": {"purpose": "Place the listening and score views side by side.", "talk": ["Start with what the audience hears, then connect it to notation."], "transition": "Compare the two observations."},
+      "objects": [
+        {"id":"right-panel","type":"shape","geometry":"rect","box":[640,0,640,720],"fill":"paperTint","stroke":"none"},
+        {"id":"left-title","type":"text","style":"title","box":[72,235,500,190],"size":80,"text":"Sound"},
+        {"id":"right-title","type":"text","style":"title","box":[710,165,500,84],"size":48,"color":"ink","text":"Notation"},
+        {"id":"right-body","type":"text","style":"body","box":[710,280,470,160],"size":28,"color":"ink","text":"Look for the musical detail that supports the observation."}
+      ]
+    },
+    {
+      "id": "swiss-compare", "title": "Two perspectives", "surface": "paper", "design_reference": "S08",
+      "notes": {"purpose": "Compare listening and reading without cluttering a score.", "talk": ["Ask for an observation in each column."], "transition": "Return to the unmarked example."},
+      "objects": [
+        {"id":"heading","type":"text","style":"title","box":[72,60,1080,82],"size":48,"text":"Two perspectives"},
+        {"id":"divider","type":"shape","geometry":"line","box":[640,205,1,330],"stroke":"ink","stroke_width":1},
+        {"id":"left-label","type":"text","style":"mono","box":[78,205,470,35],"size":17,"text":"LISTEN"},
+        {"id":"left-body","type":"text","style":"body","box":[78,275,470,120],"size":30,"text":"What sounds stable?"},
+        {"id":"right-label","type":"text","style":"mono","box":[700,205,470,35],"size":17,"text":"READ"},
+        {"id":"right-body","type":"text","style":"body","box":[700,275,470,120],"size":30,"text":"What does the score show?"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "kynlo-music-theory-studio",
+  "displayName": "Kynlo Labs — Music Theory Studio",
+  "version": "1.2.0",
+  "description": "Classical form tutoring, evidence-grounded music theory pedagogy, and guided setup for local score, audio, learning-pack and teaching-artifact workflows.",
+  "author": {
+    "name": "Kynlo Labs"
+  },
+  "homepage": "https://github.com/kynlo-labs/kynlo-music-theory-studio",
+  "repository": "https://github.com/kynlo-labs/kynlo-music-theory-studio",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "music theory",
+    "classical form",
+    "pedagogy",
+    "MusicXML",
+    "tutoring"
+  ]
+}

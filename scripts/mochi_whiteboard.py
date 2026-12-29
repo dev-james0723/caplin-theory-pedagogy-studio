@@ -6,7 +6,7 @@ C=pathlib.Path(__file__).resolve().parents[1]
 A=C/'assets/mochi-whiteboard-v3-adapter'
 packaged_whiteboard=C.parents[2]/'setup/references/runtime-sources/simon-skills/whiteboard-video'
 W=pathlib.Path(os.environ.get('MOCHI_WHITEBOARD_SOURCE', str(packaged_whiteboard if packaged_whiteboard.is_dir() else H/'.codex/skills/whiteboard-video'))).expanduser().resolve()
-R=pathlib.Path(os.environ.get('MOCHI_RUNTIME_ROOT', str(H/'.local/share/caplin-mochi-runtime/whiteboard-v3'))).expanduser().resolve()
+R=pathlib.Path(os.environ.get('MOCHI_RUNTIME_ROOT', str(H/'.local/share/kynlo-mochi-runtime/whiteboard-v3'))).expanduser().resolve()
 M=json.loads((A/'baseline.json').read_text())
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def matches(p, expected):return p.is_file() and sha(p)==expected

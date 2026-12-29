@@ -19,7 +19,7 @@ import time
 from pathlib import Path
 
 RUNTIME = Path(os.environ.get(
-    "CAPLIN_THEORY_RUNTIME_ROOT", "~/.local/share/theory-pedagogy-assistant-runtime"
+    "KYNLO_THEORY_RUNTIME_ROOT", "~/.local/share/theory-pedagogy-assistant-runtime"
 )).expanduser()
 os.environ.setdefault("HF_HOME", str(RUNTIME / "hf-cache"))
 os.environ["HF_HUB_OFFLINE"] = "1"
@@ -65,7 +65,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("source", type=Path)
     parser.add_argument("-o", "--output", type=Path, required=True)
-    parser.add_argument("--model", default=os.environ.get("CAPLIN_ASR_MODEL", "small"),
+    parser.add_argument("--model", default=os.environ.get("KYNLO_ASR_MODEL", "small"),
                         help="Locally cached model name or path to a verified model directory")
     parser.add_argument("--language")
     args = parser.parse_args()

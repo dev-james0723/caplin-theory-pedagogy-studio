@@ -1,11 +1,11 @@
 # 複製到支援本機操作的 AI 助手使用
 
-請在我的電腦安裝及設定 **James Au 的 Caplin Theory Pedagogy Studio（Caplin 曲式及音樂理論教學工作室）**，包括原有的 Caplin Classical Form Tutor、Theory Pedagogy Assistant，以及 Studio Plugin。
+請在我的電腦安裝及設定 **Kynlo Labs 的 Kynlo Labs — Music Theory Studio（曲式及音樂理論教學工作室）**，包括原有的 Classical Form Tutor、Theory Pedagogy Assistant，以及 Studio Plugin。
 
-官方 GitHub repository：https://github.com/dev-james0723/caplin-theory-pedagogy-studio
+官方 GitHub repository：https://github.com/kynlo-labs/kynlo-music-theory-studio
 
-1. 檢查我的作業系統、CPU 架構、Terminal、磁碟空間及現有安裝。下載官方 v1.1.1 release；如果 release tag 尚未建立，先確認公開 `main` 確實是 v1.1.1，再下載及核對 Git commit 和 source manifest。保留原有檔案、設定與學習資料。
-2. 先確認我使用的 AI 助手及其本機操作能力。Codex 可用 `codex plugin marketplace add dev-james0723/caplin-theory-pedagogy-studio --ref v1.1.1`，再執行 `codex plugin add caplin-theory-pedagogy-studio@caplin-theory-studio`；如果未建立 tag，只有核實 main 為 v1.1.1 後才用 `--ref main`。Claude Code 或 Perplexity Computer 請按第 6 步設定我選擇的平台。ChatGPT 桌面版可使用已公開的官方目錄或已核對的 repository marketplace。開啟本機對話並執行 Studio Setup skill；若目前只有雲端對話，請引導我進入支援的本機運行環境。
+1. 檢查我的作業系統、CPU 架構、Terminal、磁碟空間及現有安裝。下載官方 v1.2.0 release；如果 release tag 尚未建立，先確認公開 `main` 確實是 v1.2.0，再下載及核對 Git commit 和 source manifest。保留原有檔案、設定與學習資料。
+2. 先確認我使用的 AI 助手及其本機操作能力。Codex 可用 `codex plugin marketplace add kynlo-labs/kynlo-music-theory-studio --ref v1.2.0`，再執行 `codex plugin add kynlo-music-theory-studio@kynlo-labs-studio`；如果未建立 tag，只有核實 main 為 v1.2.0 後才用 `--ref main`。Claude Code 或 Perplexity Computer 請按第 6 步設定我選擇的平台。ChatGPT 桌面版可使用已公開的官方目錄或已核對的 repository marketplace。開啟本機對話並執行 Studio Setup skill；若目前只有雲端對話，請引導我進入支援的本機運行環境。
 3. 在已核對的 repository 根目錄先執行 `python3 -B setup/install_sources.py`，再執行 `python3 -B setup/install_sources.py --install --only guide --open-guide --guide-language zh-Hant-HK`，在進行安裝期間直接打開互動式 HTML 教材。請以繁體中文介紹九個功能、可複製的操作 prompts，以及 Mochi Video 圖解。完成安裝後再為我打開教材。
 4. 執行完整 source installer，並根據 `setup/runtime-installation.md` 設定兩個固定版本的 Tutor Framework、MuseScore/Audiveris、獨立 Python 和 Node 環境、本機語音與音樂模型、Basic Pitch、可編輯 PPTX 和講稿工具，以及相容作業系統上的 Mochi 語音和瀏覽器 runtime。只使用已核實的官方依賴來源，保留適用的授權及來源註明。
 5. 每一步都向我展示適用於實際 shell 的 Terminal 指令。遇到系統權限、安裝程式或需要我親自輸入 API key 時，帶我完成操作。Google Gemini Audio Understanding 請用 https://aistudio.google.com/apikey 申請我自己的 key；教我在本機 Terminal 私密輸入，例如 Bash 可用 `printf 'Gemini API key: '; IFS= read -r -s GEMINI_API_KEY; printf '\n'; export GEMINI_API_KEY`。不要要求我在對話貼上 key，也不要顯示或儲存明文憑證。只有在我授權後才用短原創音訊做實際 provider 測試，並在獲得同意後才使用外部音訊分析或收費服務。

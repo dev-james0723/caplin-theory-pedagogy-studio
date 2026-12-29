@@ -12,12 +12,12 @@ from learning_store import ingest_resource
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Ingest a Caplin or Theory Pedagogy learning resource.")
+    parser = argparse.ArgumentParser(description="Ingest a form-analysis or Theory Pedagogy learning resource.")
     parser.add_argument("source", help="path to the source file")
     parser.add_argument("--title", required=True, help="logical resource title")
     parser.add_argument("--source-type", default="course-material")
     parser.add_argument("--authority", default="course-material")
-    parser.add_argument("--domain", choices=["studio", "caplin", "pedagogy"], default="studio")
+    parser.add_argument("--domain", choices=["studio", "form", "pedagogy"], default="studio")
     parser.add_argument("--text-file", help="optional transcript/extracted text file")
     parser.add_argument("--store", help="override persistent store path")
     parser.add_argument("--course-date", help="optional course date metadata")

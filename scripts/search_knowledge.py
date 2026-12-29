@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Unified search across bundled Caplin knowledge maps, Theory Pedagogy private KB, and learned resources."""
+"""Unified search across bundled form study maps, Theory Pedagogy private KB, and learned resources."""
 from __future__ import annotations
 
 import argparse
@@ -93,7 +93,7 @@ def kb_reference_files(kb_root=None) -> list[Path]:
 
 def reference_files(kb_root=None, domain: str = "all") -> list[Path]:
     out: list[Path] = []
-    if domain in ("all", "caplin") and kb_root is None:
+    if domain in ("all", "form") and kb_root is None:
         out.extend(caplin_reference_files())
     if domain in ("all", "pedagogy"):
         out.extend(kb_reference_files(kb_root))
@@ -154,7 +154,7 @@ def rank(query: str, learned_store=None, kb_root=None, domain: str = "all") -> l
     needles = terms_for(query)
     candidates: list[Passage] = []
 
-    if domain in ("all", "caplin") and kb_root is None:
+    if domain in ("all", "form") and kb_root is None:
         for path in caplin_reference_files():
             candidates.extend(passages(path, authority="reference-theory", split_lists=True))
 
@@ -211,13 +211,13 @@ def rank(query: str, learned_store=None, kb_root=None, domain: str = "all") -> l
 
 def main() -> int:
     p = argparse.ArgumentParser(
-        description="Search Caplin knowledge maps, Theory Pedagogy private KB, and learned resources."
+        description="Search form study maps, Theory Pedagogy private KB, and learned resources."
     )
     p.add_argument("query", nargs="?")
     p.add_argument("--limit", type=int, default=8)
     p.add_argument("--store")
     p.add_argument("--kb")
-    p.add_argument("--domain", choices=["all", "caplin", "pedagogy"], default="all")
+    p.add_argument("--domain", choices=["all", "form", "pedagogy"], default="all")
     p.add_argument("--list-files", action="store_true")
     a = p.parse_args()
     if a.list_files:

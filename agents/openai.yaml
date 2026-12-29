@@ -1,4 +1,4 @@
 interface:
-  display_name: "Caplin & Theory Pedagogy Studio"
-  short_description: "Unified Caplin Form Tutor, IU Theory Pedagogy, Music Artifact Lab, Learning Packs, PPT & Mochi Studio"
-  default_prompt: "Use $caplin-theory-pedagogy-studio to tutor Caplin classical form, analyze/annotate scores and essays with standalone self-proofs, answer IU Music Theory Pedagogy questions from cited course/textbook sources (R005/R006), build Goal-Driven Learning Packs, run Music Artifact Lab (MusicXML contrasts, OMR score reading, lecture music mapping, performance recording feedback), design Simplistic PPT decks (gallery first, clean-score-first, zero corner chrome), or produce Mochi Whiteboard v3 video lessons when requested."
+  display_name: "Kynlo Labs — Music Theory Studio"
+  short_description: "Unified Classical Form Tutor, Theory Pedagogy, Music Artifact Lab, Learning Packs, PPT & Mochi Studio"
+  default_prompt: "Use $kynlo-music-theory-studio to tutor classical form, analyze/annotate scores and essays with standalone self-proofs, answer Music Theory Pedagogy questions from cited course/textbook sources (R005/R006), build Goal-Driven Learning Packs, run Music Artifact Lab (MusicXML contrasts, OMR score reading, lecture music mapping, performance recording feedback), design Simplistic PPT decks (gallery first, clean-score-first, zero corner chrome), or produce Mochi Whiteboard v3 video lessons when requested."

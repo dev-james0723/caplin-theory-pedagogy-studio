@@ -18,7 +18,7 @@ sys.path.insert(0, str(SKILL / "scripts"))
 import audio_score_listener as listener
 import lecture_audio_pipeline as pipeline
 
-HISTORIC = (Path.home() / ".local/share/caplin-form-tutor/e2e-tests"
+HISTORIC = (Path.home() / ".local/share/kynlo-form-tutor/e2e-tests"
             / "2026-09-28-Wcjlm9Q29ec/regression-v3.2")
 SOURCE = HISTORIC / "input/example1-0951.860-1019.620.wav"
 OUTPUT = Path.home() / "Downloads/caplin-lecture-test/mock-gemini-2026-10-11"

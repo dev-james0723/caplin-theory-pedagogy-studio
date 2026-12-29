@@ -1,5 +1,5 @@
 {
-  "skill_name": "caplin-theory-pedagogy-studio",
+  "skill_name": "kynlo-music-theory-studio",
   "evals": [
     {
       "id": 1,
@@ -105,13 +105,13 @@
     },
     {
       "id": 10,
-      "prompt": "根據 IU Theory Pedagogy syllabus 同 Canvas，Theory fundamentals exam 有咩要求？同埋 R005 Open Music Theory 同 R006 Hutchinson 點樣教 cadential 6/4？",
+      "prompt": "根據 Theory Pedagogy syllabus 同 Canvas，Theory fundamentals exam 有咩要求？同埋 R005 Open Music Theory 同 R006 Hutchinson 點樣教 cadential 6/4？",
       "expected_output": "Separates [課程材料], [外部來源], and [解釋/推論]; checks syllabus vs Canvas conflicts; searches all R005 and R006 chunks; cites exact files/sections without inventing a new syllabus."
     },
     {
       "id": 11,
       "prompt": "用 Music Artifact Lab 生成 tonicization vs modulation 嘅對比例譜，再幫我整一份教學 PPT，講稿要有自然口語同藍色 filler words。",
-      "expected_output": "Runs artifact_lab.py generate-example for MusicXML contrasts (labelled AI-created pedagogy, never course evidence), shows Presentation Studio visual template gallery before building, enforces JAMES-PPT-NO-CORNER-CHROME and clean-score-first, and applies james-spoken-script 70/30 balance with blue fillers."
+      "expected_output": "Runs artifact_lab.py generate-example for MusicXML contrasts (labelled AI-created pedagogy, never course evidence), shows Presentation Studio visual template gallery before building, enforces KYNLO-PPT-NO-CORNER-CHROME and clean-score-first, and applies kynlo-spoken-script 70/30 balance with blue fillers."
     }
   ]
 }

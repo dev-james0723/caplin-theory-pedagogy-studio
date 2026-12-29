@@ -1,5 +1,5 @@
 {
-  "repository": "~/.local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework",
+  "repository": "~/.local/share/kynlo-music-theory-studio/runtime/tutor-framework",
   "python": "~/.local/share/theory-pedagogy-assistant-runtime/.venv/bin/python",
   "release_commit": "4962379278ade82269e72fe901cfde51c73ca688"
 }

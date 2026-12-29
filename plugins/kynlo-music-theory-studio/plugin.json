@@ -1,0 +1,58 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kynlo-music-theory-studio",
+  "version": "1.2.0",
+  "description": "Classical form tutoring, evidence-grounded music theory pedagogy, and guided setup for local score, audio, learning-pack and teaching-artifact workflows.",
+  "author": {
+    "name": "Kynlo Labs"
+  },
+  "repository": "https://github.com/kynlo-labs/kynlo-music-theory-studio",
+  "keywords": [
+    "music theory",
+    "classical form",
+    "pedagogy",
+    "MusicXML",
+    "tutoring"
+  ],
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "onboardingSkill": "./skills/setup/SKILL.md",
+      "interface": {
+        "displayName": "Kynlo Labs Music Theory Studio",
+        "shortDescription": "Music theory learning studio",
+        "longDescription": "Kynlo Labs — Music Theory Studio. Study classical form and music theory through guided, evidence-based tutoring. Analyze your music scores, develop learning packs, prepare presentations, and work with local score, audio and whiteboard lesson tools on a supported desktop computer. The Setup skill guides local installation and dependency checks. Some artifact workflows require separately installed runtimes and compatible operating systems. Optional external audio analysis requires your own authorized provider credentials and recording consent.",
+        "developerName": "Kynlo Labs",
+        "category": "Education & Research",
+        "websiteURL": "https://github.com/kynlo-labs/kynlo-music-theory-studio",
+        "supportURL": "https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/SUPPORT.md",
+        "privacyPolicyURL": "https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/kynlo-labs/kynlo-music-theory-studio/blob/main/TERMS.md",
+        "defaultPrompt": [
+          "Set up Kynlo Labs — Music Theory Studio on my computer and verify each component.",
+          "Guide me through the difference between a sentence and a period.",
+          "Help me analyze my score and prepare a learning pack."
+        ],
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "prompts": [
+          "Set up the Studio tools on this computer and identify which workflows are available.",
+          "Teach me the differences among a sentence theme, a period theme, and a hybrid. Ask me questions before giving the answer.",
+          "Create an original short MusicXML exercise about cadences and explain the evidence for its form.",
+          "Use the notes I provide to prepare a study pack. Keep it session-only.",
+          "Prepare an editable teaching presentation based on my original score; begin by showing available presentation styles.",
+          "Analyze my authorized local recording without transferring it to an external provider."
+        ],
+        "commerce": false,
+        "commerce_description": "Studio is free. It does not sell products, initiate subscriptions, or process payments. Optional user-authorized third-party services are governed separately."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Reintroduces the music theory and pedagogy workflows under Kynlo Labs, with a bilingual guide and opt-in local setup for Codex and Claude Code, and portable Perplexity Computer import guidance. Perplexity account import and local-device authorization may require user confirmation."
+      }
+    }
+  },
+  "license": "AGPL-3.0-only"
+}

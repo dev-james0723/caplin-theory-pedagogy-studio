@@ -30,8 +30,8 @@ from urllib import request as urlrequest
 
 DEFAULT_RUNTIME_ROOT = Path(
     os.environ.get(
-        "CAPLIN_AUDIO_RUNTIME_ROOT",
-        "~/.local/share/caplin-form-tutor/audio-score-runtime",
+        "KYNLO_AUDIO_RUNTIME_ROOT",
+        "~/.local/share/kynlo-form-tutor/audio-score-runtime",
     )
 ).expanduser()
 SEGMENTER_MODEL_NAME = "keras_speech_music_noise_cnn.hdf5"
@@ -40,28 +40,28 @@ SEGMENTER_MODEL_NAME = "keras_speech_music_noise_cnn.hdf5"
 def local_segmenter_model_path() -> Path:
     """The recipient-installed offline speech/music/noise model."""
     return Path(os.environ.get(
-        "CAPLIN_SEGMENTER_MODEL", str(Path.home() / ".keras/inaSpeechSegmenter" / SEGMENTER_MODEL_NAME)
+        "KYNLO_SEGMENTER_MODEL", str(Path.home() / ".keras/inaSpeechSegmenter" / SEGMENTER_MODEL_NAME)
     )).expanduser().resolve()
 
 
 DEFAULT_GOOGLE_AUDIO_MODEL = os.environ.get(
-    "CAPLIN_GOOGLE_AUDIO_MODEL", "gemini-3.8-flash"
+    "KYNLO_GOOGLE_AUDIO_MODEL", "gemini-3.8-flash"
 )
 DEFAULT_GOOGLE_AUDIO_ENABLED = False
 MAX_INLINE_AUDIO_BYTES = 18_000_000
 GOOGLE_FALLBACK_AUDIO_MODELS = tuple(
     item.strip()
     for item in os.environ.get(
-        "CAPLIN_GOOGLE_AUDIO_FALLBACK_MODELS",
+        "KYNLO_GOOGLE_AUDIO_FALLBACK_MODELS",
         "gemini-3.6-flash,gemini-3-flash-preview",
     ).split(",")
     if item.strip()
 )
 GOOGLE_KEYCHAIN_SERVICE = os.environ.get(
-    "CAPLIN_GOOGLE_KEYCHAIN_SERVICE", "caplin-google-gemini-api"
+    "KYNLO_GOOGLE_KEYCHAIN_SERVICE", "kynlo-google-gemini-api"
 )
 GOOGLE_KEYCHAIN_ACCOUNT = os.environ.get(
-    "CAPLIN_GOOGLE_KEYCHAIN_ACCOUNT", "caplin-form-tutor"
+    "KYNLO_GOOGLE_KEYCHAIN_ACCOUNT", "kynlo-form-tutor"
 )
 
 

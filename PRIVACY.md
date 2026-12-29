@@ -1,12 +1,12 @@
 # Privacy policy
 
-**Caplin Theory Pedagogy Studio v1.1.1**
+**Kynlo Labs — Music Theory Studio v1.2.0**
 
-Publisher: James Au
+Publisher: Kynlo Labs (a brand of Kynlo Limited)
 
 ## Scope
 
-Caplin Theory Pedagogy Studio is a desktop-only music theory and education plugin. Its Studio workflow uses the recipient's supported local ChatGPT/Codex, Claude Code or Perplexity Computer environment and tools on the recipient's computer. This policy explains the data handled by Studio. OpenAI and the optional third-party providers have their own privacy notices and service terms.
+Kynlo Labs — Music Theory Studio is a desktop-only music theory and education plugin. Its Studio workflow uses the recipient's supported local ChatGPT/Codex, Claude Code or Perplexity Computer environment and tools on the recipient's computer. This policy explains the data handled by Studio. OpenAI and the optional third-party providers have their own privacy notices and service terms.
 
 ## Information used and why
 
@@ -30,4 +30,4 @@ Studio's saved outputs and retained learning records are files on the user's com
 
 ## Support and privacy inquiries
 
-[GitHub Issues](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/issues) is the project's public support and inquiry channel. Issue reports and comments are handled by GitHub and may be public. Share only the minimal, redacted details needed to report a problem. For a sensitive privacy concern, post a general request for a suitable follow-up channel without including personal or confidential information. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+[GitHub Issues](https://github.com/kynlo-labs/kynlo-music-theory-studio/issues) is the project's public support and inquiry channel. Issue reports and comments are handled by GitHub and may be public. Share only the minimal, redacted details needed to report a problem. For a sensitive privacy concern, post a general request for a suitable follow-up channel without including personal or confidential information. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).

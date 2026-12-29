@@ -1,6 +1,6 @@
 # Install Studio for Perplexity Computer
 
-Perplexity supports custom plugins in the portable Agent Plugins format. Studio's two skills, `caplin-studio` and `setup`, live in its compact plugin folder. The complete runtime source is downloaded and verified in the recipient's local environment.
+Perplexity supports custom plugins in the portable Agent Plugins format. Studio's two skills, `kynlo-studio` and `setup`, live in its compact plugin folder. The complete runtime source is downloaded and verified in the recipient's local environment.
 
 ## Import into your Perplexity account
 
@@ -8,8 +8,8 @@ Perplexity's [custom plugin import documentation](https://www.perplexity.ai/help
 
 1. Open [Perplexity Plugins](https://www.perplexity.ai/plugins).
 2. Choose **Add custom → Import plugin from GitHub**.
-3. Paste the public Studio plugin folder URL. For v1.1.1, use [the versioned plugin folder](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/tree/v1.1.1/plugins/caplin-theory-pedagogy-studio) after that tag has been published. If using [the plugin folder on main](https://github.com/dev-james0723/caplin-theory-pedagogy-studio/tree/main/plugins/caplin-theory-pedagogy-studio), verify its manifest reports the version you intend to install. The local adapter checks the package it has in hand; it cannot certify that a GitHub release is live.
-4. Open the installed plugin and confirm that `caplin-studio` and `setup` appear on its page and the plugin is listed under **Installed**.
+3. Paste the public Studio plugin folder URL. For v1.2.0, use [the versioned plugin folder](https://github.com/kynlo-labs/kynlo-music-theory-studio/tree/v1.2.0/plugins/kynlo-music-theory-studio) after that tag has been published. If using [the plugin folder on main](https://github.com/kynlo-labs/kynlo-music-theory-studio/tree/main/plugins/kynlo-music-theory-studio), verify its manifest reports the version you intend to install. The local adapter checks the package it has in hand; it cannot certify that a GitHub release is live.
+4. Open the installed plugin and confirm that `kynlo-studio` and `setup` appear on its page and the plugin is listed under **Installed**.
 
 For a ZIP upload instead, run the following commands from the verified repository on your own computer. The inspect operation checks the portable manifest, skill names and files against the documented limits. Add `--install` only when you want the local archive created.
 

@@ -13,7 +13,7 @@ def _resolve_runtime(root: Path, config: dict) -> tuple[Path, Path, str | None]:
         os.environ.get("TUTOR_FRAMEWORK_ROOT"),
         config.get("repository"),
         str(Path.home() / "Projects/tutor-framework-theory-pedagogy-runtime-fix-20261118"),
-        str(Path.home() / "Projects/tutor-framework-caplin-v36-20261021"),
+        str(Path.home() / "Projects/tutor-framework-form-v36-20261021"),
         str(Path.home() / "Projects/tutor-framework"),
     ]
     py_candidates = [
@@ -55,7 +55,7 @@ def main(argv=None):
     root = Path(__file__).resolve().parents[1]
     config_file = root / "learning-pack-runtime.json"
     if not config_file.is_file():
-        print("Caplin Learning Pack runtime is not configured. Run the repository deployment tool.", file=sys.stderr)
+        print("Studio Learning Pack runtime is not configured. Run the repository deployment tool.", file=sys.stderr)
         return 2
     try:
         config = json.loads(config_file.read_text(encoding="utf-8"))
@@ -70,7 +70,7 @@ def main(argv=None):
         environment = {**os.environ, "PYTHONPATH": str(repository / "src"), "PYTHONDONTWRITEBYTECODE": "1"}
         return subprocess.run(command, env=environment, check=False).returncode
     except (OSError, ValueError, TypeError, KeyError) as error:
-        print("Caplin Learning Pack blocked: " + str(error), file=sys.stderr)
+        print("Studio Learning Pack blocked: " + str(error), file=sys.stderr)
         return 2
 
 

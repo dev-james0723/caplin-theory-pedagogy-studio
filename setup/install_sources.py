@@ -17,20 +17,20 @@ FRAMEWORK_SHA = "4962379278ade82269e72fe901cfde51c73ca688"
 FRAMEWORK_TREE = "0627f83a80a6becff61ec00732e3fc08cb91bbf5"
 ASSIGNMENT_SHA = "8a4635e5cbef4058444a906e27d606cb952e4ecb"
 ASSIGNMENT_TREE = "2f145e0da7f523bdba3ee9d50986fa2aedd02e42"
-FONT_URL = "https://raw.githubusercontent.com/dev-james0723/simon-skills/3ad0a25127c17da48a0e869c9efbf4136c40848b/skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf"
+FONT_URL = "https://raw.githubusercontent.com/kynlo-labs/simon-skills/3ad0a25127c17da48a0e869c9efbf4136c40848b/skills/whiteboard-video/assets/fonts/Xiaolai-Regular.ttf"
 FONT_SHA = "e2f68daf0e72777a8cf58bc83de1b98634b251e537ddbfca24b0ae50d1802da2"
 FONT_SIZE = 22220806
 
 DESTINATIONS = {
-    "studio": ".agents/skills/caplin-theory-pedagogy-studio",
+    "studio": ".agents/skills/kynlo-music-theory-studio",
     "score-harmony-analyzer": ".codex/skills/score-harmony-analyzer",
-    "james-simplistic-ppt-skill": ".agents/skills/james-simplistic-ppt-skill",
-    "james-spoken-script": ".agents/skills/james-spoken-script",
+    "kynlo-presentation-studio": ".agents/skills/kynlo-presentation-studio",
+    "kynlo-spoken-script": ".agents/skills/kynlo-spoken-script",
     "whiteboard-video": ".codex/skills/whiteboard-video",
     "video-common": ".codex/skills/video-common",
-    "pptxgenjs-cjs-runtime": ".local/share/caplin-theory-pedagogy-studio/runtime/pptxgenjs-cjs-runtime",
-    "mochi-node-lock": ".local/share/caplin-mochi-runtime/whiteboard-v3",
-    "guide": ".local/share/caplin-theory-pedagogy-studio/guide",
+    "pptxgenjs-cjs-runtime": ".local/share/kynlo-music-theory-studio/runtime/pptxgenjs-cjs-runtime",
+    "mochi-node-lock": ".local/share/kynlo-mochi-runtime/whiteboard-v3",
+    "guide": ".local/share/kynlo-music-theory-studio/guide",
 }
 
 
@@ -162,8 +162,8 @@ def main() -> int:
     try:
         manifest = verify_manifest()
         home = args.home.expanduser().resolve()
-        framework = (args.framework_root or home / ".local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework").expanduser().absolute()
-        assignment = (args.assignment_framework_root or home / ".local/share/caplin-theory-pedagogy-studio/runtime/tutor-framework-assignment").expanduser().absolute()
+        framework = (args.framework_root or home / ".local/share/kynlo-music-theory-studio/runtime/tutor-framework").expanduser().absolute()
+        assignment = (args.assignment_framework_root or home / ".local/share/kynlo-music-theory-studio/runtime/tutor-framework-assignment").expanduser().absolute()
         interpreter = (args.python or home / ".local/share/theory-pedagogy-assistant-runtime/.venv/bin/python").expanduser().absolute()
         selected = list(dict.fromkeys(args.only or DESTINATIONS))
         results = [install_package(manifest, name, home, framework, interpreter, assignment, args.font_source) for name in selected] if args.install else []

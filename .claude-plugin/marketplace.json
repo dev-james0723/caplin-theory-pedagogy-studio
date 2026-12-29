@@ -1,14 +1,14 @@
 {
-  "name": "caplin-theory-studio",
+  "name": "kynlo-labs-studio",
   "owner": {
-    "name": "James Au"
+    "name": "Kynlo Labs"
   },
-  "description": "Caplin Theory Pedagogy Studio for classical form and music theory education.",
-  "version": "1.1.1",
+  "description": "Kynlo Labs \u2014 Music Theory Studio for classical form and music theory education.",
+  "version": "1.2.0",
   "plugins": [
     {
-      "name": "caplin-theory-pedagogy-studio",
-      "source": "./plugins/caplin-theory-pedagogy-studio",
+      "name": "kynlo-music-theory-studio",
+      "source": "./plugins/kynlo-music-theory-studio",
       "description": "Music theory tutoring and guided setup for local score, audio, learning-pack and teaching-artifact workflows.",
       "category": "education"
     }

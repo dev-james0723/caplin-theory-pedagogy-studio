@@ -7,8 +7,8 @@ import tempfile
 import unittest
 
 ROOT=Path(__file__).resolve().parents[1]
-MODULE=Path(os.environ.get('JAMES_SIMPLISTIC_PPT_ROOT',str(Path.home()/'.agents/skills/james-simplistic-ppt-skill'))).resolve()
-NODE=os.environ.get('JAMES_NODE','node')
+MODULE=Path(os.environ.get('KYNLO_PRESENTATION_ROOT',str(ROOT/'runtime-sources/kynlo-presentation-studio'))).resolve()
+NODE=os.environ.get('KYNLO_NODE','node')
 
 
 class PresentationStudioTests(unittest.TestCase):

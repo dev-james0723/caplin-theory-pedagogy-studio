@@ -1,1 +1,1 @@
-"""Unified scripts package for caplin-theory-pedagogy-studio."""
+"""Unified scripts package for kynlo-music-theory-studio."""
